@@ -8,9 +8,9 @@
     "id": 1,
     "name": "K M Rifat Ul Alom",
     "shortName": "K M Rifat",
-    "headline": "I build web platforms that teams *actually ship* — from database to deploy.",
-    "role": "Technical Lead & Full-stack Engineer",
-    "bio": "Ten years building web platforms — medical software, SaaS products and real-time systems in Django and Laravel. Former CTO at Mediusware, Tech Lead at Debutify, founder of Binary Castle.",
+    "headline": "I build AI products that *actually ship* — agents, MCP servers and LLM features inside real software.",
+    "role": "Senior AI Engineer · AI Agents, MCP & LLM Apps",
+    "bio": "Senior engineer with 9+ years of experience building SaaS and ERP products, now focused on AI-native software: AI agents, MCP servers and LLM features inside real products. Co-founder and lead AI engineer at BinaryCastle, where I built Ghuri AI, PDFSifter, Ghuri Commerce, GoGarage and the open-source GhuriJS framework. Product Manager & Tech Lead at RedCircle Digital, shipping Shopify apps with a small team working alongside AI agents. Former CTO at Mediusware and Tech Lead at Debutify.",
     "location": "Dhaka, Bangladesh · Remote",
     "email": "kmrifat@gmail.com",
     "isAvailable": true,
@@ -21,39 +21,72 @@
         "url": "https://github.com/kmrifat"
       },
       {
+        "label": "GhuriJS",
+        "url": "https://github.com/ghurijs"
+      },
+      {
         "label": "LinkedIn",
         "url": "https://www.linkedin.com/in/kmrifat/"
       },
       {
-        "label": "CodeCanyon",
-        "url": "https://codecanyon.net/user/kmrifat"
+        "label": "BinaryCastle",
+        "url": "https://binarycastle.net"
       },
       {
-        "label": "Binary Castle",
-        "url": "https://github.com/binary-castle"
+        "label": "CodeCanyon",
+        "url": "https://codecanyon.net/user/kmrifat"
       }
     ],
     "stats": [
       {
-        "value": "10+",
-        "label": "years shipping web platforms"
+        "value": "9+",
+        "label": "years shipping software"
       },
       {
-        "value": "16",
-        "label": "products in the catalogue"
+        "value": "4",
+        "label": "AI products built"
+      },
+      {
+        "value": "4",
+        "label": "Shopify apps on the App Store"
       },
       {
         "value": "273",
         "label": "CodeCanyon sales, 4.71★"
-      },
-      {
-        "value": "78★",
-        "label": "StoreKeeper, still my top repo"
       }
     ],
     "resumeUrl": ""
   },
   "experiences": [
+    {
+      "id": 8,
+      "title": "Product Manager & Tech Lead (Contract)",
+      "organization": "RedCircle Digital",
+      "organizationUrl": "https://apps.shopify.com/partners/redcircle-production",
+      "location": "Remote",
+      "startDate": "2026-06-01",
+      "endDate": null,
+      "summary": "AI-native startup building apps for the Shopify ecosystem. I lead product and engineering for a team of three working alongside AI agents.",
+      "highlights": [
+        "Turn the owner's ideas into product specs and design a platform-agnostic architecture: Shopify-first, built to extend to Wix and WordPress",
+        "Orchestrate AI agents across planning, design (Figma via Figma MCP), development, testing and release with Claude Code",
+        "Ship and maintain three Shopify App Store apps: MyFit Size Recommender, CookieType GDPR Cookie Banner and AccessYes Accessibility",
+        "Building an MCP server for the next version of MyFit"
+      ],
+      "technologies": [
+        "hono",
+        "django",
+        "prisma",
+        "typescript",
+        "react",
+        "shopify",
+        "shopify-admin-api",
+        "mcp",
+        "claude-code"
+      ],
+      "isPublished": true,
+      "order": 0
+    },
     {
       "id": 1,
       "title": "Founder",
@@ -83,6 +116,45 @@
       ],
       "isPublished": true,
       "order": 0
+    },
+    {
+      "id": 7,
+      "title": "Co-founder & Lead AI Engineer",
+      "organization": "BinaryCastle",
+      "organizationUrl": "https://binarycastle.net",
+      "location": "Helsinki, Finland · Remote",
+      "startDate": "2025-06-01",
+      "endDate": null,
+      "summary": "Co-founder of a software studio building AI-native products. I own architecture and engineering end to end — LLM pipelines, AI agents and MCP servers, backend, web, mobile and deployment — while my co-founder runs operations.",
+      "highlights": [
+        "Built Ghuri AI, a central AI assistant service used inside Ghuri Commerce and GoGarage: Claude agents act through each product's MCP tools as the signed-in user, and every write waits for the user's approval",
+        "Built PDFSifter, an AI SaaS that extracts structured data from unstructured PDFs, trained with 3–10 example pairs, with per-value confidence scores and human review of low-confidence fields",
+        "Built Ghuri Commerce, an AI-first e-commerce platform where merchants build and run their store by chatting in Bangla or English, with an MCP server for Claude, ChatGPT, Claude Code and Codex",
+        "Built GoGarage, a Bangla-first garage management SaaS where owners run jobs, work orders and payments by talking to an AI agent",
+        "Created GhuriJS, an open-source \"Django for TypeScript\" on Hono and Drizzle for Cloudflare Workers, with @ghuri/agents and @ghuri/mcp packages",
+        "Built OnShoot, a Shopify app for AI model and product photoshoots for fashion and beauty merchants"
+      ],
+      "technologies": [
+        "vercel-ai-sdk",
+        "hono",
+        "celery",
+        "django",
+        "python",
+        "django-rest-framework",
+        "postgresql",
+        "drizzle",
+        "pgvector",
+        "nuxt",
+        "typescript",
+        "cloudflare-workers",
+        "claude-api",
+        "kotlin-multiplatform",
+        "flutter",
+        "mcp",
+        "claude-code"
+      ],
+      "isPublished": true,
+      "order": 1
     },
     {
       "id": 6,
@@ -222,12 +294,36 @@
       "order": 0
     },
     {
+      "id": 38,
+      "name": "Vercel AI SDK",
+      "slug": "vercel-ai-sdk",
+      "group": "backend",
+      "showInStack": true,
+      "order": 0
+    },
+    {
+      "id": 41,
+      "name": "Hono",
+      "slug": "hono",
+      "group": "backend",
+      "showInStack": true,
+      "order": 1
+    },
+    {
       "id": 2,
       "name": "PHP",
       "slug": "php",
       "group": "backend",
       "showInStack": true,
       "order": 1
+    },
+    {
+      "id": 48,
+      "name": "Celery",
+      "slug": "celery",
+      "group": "backend",
+      "showInStack": true,
+      "order": 2
     },
     {
       "id": 10,
@@ -286,12 +382,52 @@
       "order": 31
     },
     {
+      "id": 44,
+      "name": "PostgreSQL",
+      "slug": "postgresql",
+      "group": "data",
+      "showInStack": true,
+      "order": 0
+    },
+    {
+      "id": 43,
+      "name": "Drizzle ORM",
+      "slug": "drizzle",
+      "group": "data",
+      "showInStack": true,
+      "order": 1
+    },
+    {
+      "id": 45,
+      "name": "pgvector",
+      "slug": "pgvector",
+      "group": "data",
+      "showInStack": true,
+      "order": 2
+    },
+    {
+      "id": 49,
+      "name": "Redis",
+      "slug": "redis",
+      "group": "data",
+      "showInStack": true,
+      "order": 3
+    },
+    {
       "id": 5,
       "name": "MySQL",
       "slug": "mysql",
       "group": "data",
       "showInStack": true,
       "order": 4
+    },
+    {
+      "id": 47,
+      "name": "Nuxt",
+      "slug": "nuxt",
+      "group": "frontend",
+      "showInStack": true,
+      "order": 1
     },
     {
       "id": 3,
@@ -366,6 +502,46 @@
       "order": 40
     },
     {
+      "id": 42,
+      "name": "Cloudflare Workers",
+      "slug": "cloudflare-workers",
+      "group": "infra",
+      "showInStack": true,
+      "order": 0
+    },
+    {
+      "id": 50,
+      "name": "DigitalOcean",
+      "slug": "digitalocean",
+      "group": "infra",
+      "showInStack": true,
+      "order": 1
+    },
+    {
+      "id": 35,
+      "name": "Claude API",
+      "slug": "claude-api",
+      "group": "integrations",
+      "showInStack": true,
+      "order": 0
+    },
+    {
+      "id": 39,
+      "name": "OpenRouter",
+      "slug": "openrouter",
+      "group": "integrations",
+      "showInStack": true,
+      "order": 1
+    },
+    {
+      "id": 40,
+      "name": "Google Gemini",
+      "slug": "gemini",
+      "group": "integrations",
+      "showInStack": true,
+      "order": 2
+    },
+    {
       "id": 9,
       "name": "Shopify",
       "slug": "shopify",
@@ -430,6 +606,14 @@
       "order": 30
     },
     {
+      "id": 46,
+      "name": "Kotlin Multiplatform",
+      "slug": "kotlin-multiplatform",
+      "group": "mobile",
+      "showInStack": true,
+      "order": 0
+    },
+    {
       "id": 6,
       "name": "Flutter",
       "slug": "flutter",
@@ -444,37 +628,131 @@
       "group": "mobile",
       "showInStack": true,
       "order": 6
+    },
+    {
+      "id": 36,
+      "name": "MCP (Model Context Protocol)",
+      "slug": "mcp",
+      "group": "tools",
+      "showInStack": true,
+      "order": 0
+    },
+    {
+      "id": 37,
+      "name": "Claude Code",
+      "slug": "claude-code",
+      "group": "tools",
+      "showInStack": true,
+      "order": 1
     }
   ],
   "projects": [
     {
-      "id": 13,
-      "name": "Dr Assistant Pro",
-      "slug": "dr-assistant-pro",
-      "tagline": "A pro software for prescription and apoointment mangement",
-      "summary": "Designed for doctors and medical diagnosis centre where many doctors are open chamber to visit the patient. By this software doctors can share their patient with each other, they an able to see the patient medical history such as prescriptions, medical report data, diagnosis status.",
+      "id": 23,
+      "name": "Ghuri AI",
+      "slug": "ghuri-ai",
+      "tagline": "One AI assistant service, embedded in every Ghuri product — Claude agents that act through each product's MCP tools",
+      "summary": "Every product we build needs an AI assistant that can actually *do the work*, not just answer questions. Ghuri AI is one shared service: a product embeds a chat (web widget or mobile library), and the assistant works inside that product by calling the product's own MCP tools as the signed-in user.",
       "kind": "product",
-      "category": "other",
-      "role": "",
-      "experience": 1,
+      "category": "saas",
+      "role": "Architect & lead engineer",
+      "experience": 7,
       "startDate": null,
       "endDate": null,
-      "periodLabel": "CodeCanyon",
+      "periodLabel": "Live · 2026",
       "technologies": [
-        "laravel",
-        "mysql",
-        "vue-js",
-        "bootstrap"
+        "vercel-ai-sdk",
+        "hono",
+        "postgresql",
+        "drizzle",
+        "typescript",
+        "cloudflare-workers",
+        "claude-api",
+        "kotlin-multiplatform",
+        "mcp"
       ],
-      "colorPrimary": "#0F766E",
-      "colorSecondary": "#5EEAD4",
+      "colorPrimary": "#BB5A2B",
+      "colorSecondary": "#FBEFE8",
       "coverUrl": null,
-      "liveUrl": "http://dap-demo.bcmedico.com/",
+      "liveUrl": "https://ai.ghuri.org",
       "repoUrl": "",
       "outcomes": [
         {
-          "value": "28",
-          "label": "CodeCanyon sales"
+          "value": "2",
+          "label": "products running on it"
+        },
+        {
+          "value": "567",
+          "label": "automated tests"
+        },
+        {
+          "value": "Web + mobile",
+          "label": "widget and KMP library"
+        }
+      ],
+      "stars": 0,
+      "isFeatured": true,
+      "isPublished": true,
+      "order": 0,
+      "sections": [
+        {
+          "id": 57,
+          "heading": "How a chat turn works",
+          "body": "1. **Session** — the product's server opens a session for the user with its app key and passes the user's product token, stored sealed.\n2. **Agent** — Ghuri AI lists the product's MCP tools and builds the agent from the app's profile: instructions, MCP URL, read and write tools, model.\n3. **Stream** — the answer streams back to the web widget or mobile app (SSE).\n4. **Approve** — read tools run directly; write tools pause for the user's approve / deny card before anything changes.\n5. **Meter** — every turn records tokens and cost per organization; long chats hand over to a new conversation.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 58,
+          "heading": "Built so an agent can be trusted with real actions",
+          "body": "- **Confirmed writes** — changes need the user's approval by default.\n- **Secrets stay secret** — the user's product token is never logged or returned to the client.\n- **SSRF protection** — MCP and webhook URLs are treated as untrusted, with a URL guard and capped responses.\n- **Prompt-injection order** — platform rules always come before partner-supplied instructions.\n- **Tenant isolation** — every query is scoped to the caller's app, tenant and user.\n- **Bounded conversations** — a token window with handover keeps cost and context predictable.",
+          "imageUrl": null,
+          "order": 1
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 24,
+      "name": "PDFSifter",
+      "slug": "pdfsifter",
+      "tagline": "AI SaaS that turns unstructured PDFs into structured data — trained by example, with confidence scores and human review",
+      "summary": "Businesses receive data locked in scans, forms and reports in many layouts, some handwritten. Prompt-only extraction gave different results depending on how each user worded the request, so PDFSifter learns from examples instead.",
+      "kind": "product",
+      "category": "saas",
+      "role": "Founder & lead engineer",
+      "experience": 7,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Live",
+      "technologies": [
+        "django",
+        "python",
+        "django-rest-framework",
+        "postgresql",
+        "pgvector",
+        "claude-api",
+        "openrouter",
+        "gemini",
+        "markitdown"
+      ],
+      "colorPrimary": "#2F5597",
+      "colorSecondary": "#DCE6F5",
+      "coverUrl": null,
+      "liveUrl": "https://pdfsifter.com",
+      "repoUrl": "",
+      "outcomes": [
+        {
+          "value": "88%",
+          "label": "accuracy on a 10-pair validation set (up from 76%)"
+        },
+        {
+          "value": "3–10",
+          "label": "example pairs to train an extractor"
+        },
+        {
+          "value": "0–100",
+          "label": "confidence score on every value"
         }
       ],
       "stars": 0,
@@ -483,125 +761,112 @@
       "order": 1,
       "sections": [
         {
-          "id": 40,
-          "heading": "Introduction",
-          "body": "It's a Pro version of Doctor Assistant Software where Dr Assistant does not supports Multi Doctor here the Pro version in support Multiple doctors and administration.",
+          "id": 59,
+          "heading": "From prompts to examples",
+          "body": "PDFSifter was my first LLM product. Version 1 relied on prompts alone, and results depended on how each user worded the request.\n\nI rebuilt it so users **teach** the extractor: upload 3 input files with the expected output, see the accuracy, then add up to 10 pairs to improve it. The system writes its own extraction instructions from those examples.\n\nIn real use, values below a confidence threshold go to a reviewer. Their corrections are stored as vectors (pgvector) and retrieved on later extractions, so accuracy keeps improving with use instead of depending on prompt wording.",
           "imageUrl": null,
           "order": 0
         },
         {
-          "id": 41,
-          "heading": "My Role & Responsibility",
-          "body": "It's one of my software that's i'm selling in envato , codecanyon.\nI've built it from the sketch to deployment. \n- I have done the database design\n- The front end design using scss\n- Role and permission management design \n- Write php based installer for non tech person to install this software to web server",
+          "id": 63,
+          "heading": "Highlights",
+          "body": "- Every value gets a 0–100 confidence score with its source page and quote\n- Low-confidence values go to human review; corrections improve later extractions\n- OCR for scans, REST API, signed webhooks, CSV/Excel/JSON export\n- Stack: Python, Django REST Framework, Claude, Gemini via OpenRouter, Microsoft MarkItDown, pgvector",
           "imageUrl": null,
           "order": 1
-        },
-        {
-          "id": 42,
-          "heading": "Outcomes",
-          "body": "I've solved over 30 copy of it",
-          "imageUrl": null,
-          "order": 2
-        },
-        {
-          "id": 43,
-          "heading": "Features",
-          "body": "- **Multi Doctor**: It's support multiple doctors in a hood\n- **Administration**: It's support admin, assistant and moderator. the admin can control the operations of users.\n- **Patient Refer**: Doctor can refer the patient to another doctor with or without sharing their prescriptions\n- **Paper like Prescription**: Support paper like prescription so doctors don't need to spend time on learning curve\n- **Patient Portal**: Patient can register and track their medical history (no way to loss prescription any more)\n- **Appointment**: Patient / Doctors can create / cancel an Appointment by themself.\nthey can pick there suitable time by checking the available appointment calendar.\n- **Multi Language**: Support Multi Language, and admin can add new language by just couple of step.\n- **Prescription Template**: Prescription template can be use in real prescription to rapidly generate prescription.\n- **Reports**: Highly customize report generation which can be export in excel and pdf.\n- **SEO enable**: It has SEO enable SSR feature that can be use to rank the site in any Search Engine.",
-          "imageUrl": null,
-          "order": 99
         }
       ],
       "screenshots": []
     },
     {
-      "id": 15,
-      "name": "Localrydes",
-      "slug": "localrydes",
-      "tagline": "Vienna based car reservation SaaS software",
-      "summary": "A Car reservation SaaS software which is build to make a bridge for the tourist who come across to Europe and looking for a reliable car reservation service by comparing the services, features the vehicle have and price. \n\nAlso it's support the car owner to put their own price by the service (where uber fix the price over the fleet).",
-      "kind": "client",
-      "category": "saas",
-      "role": "",
-      "experience": 5,
+      "id": 25,
+      "name": "Ghuri Commerce",
+      "slug": "ghuri-commerce",
+      "tagline": "AI-first headless e-commerce for Bangladesh — build and run your store by chatting, in Bangla or English",
+      "summary": "Many Bangladeshi sellers run their business on Facebook and find e-commerce tools too technical. Ghuri Commerce lets them build, edit and run a store by asking an AI agent, and exposes the whole store to AI assistants through MCP.",
+      "kind": "product",
+      "category": "ecommerce",
+      "role": "Co-founder & lead engineer",
+      "experience": 7,
       "startDate": null,
       "endDate": null,
-      "periodLabel": "",
+      "periodLabel": "Launching 2026",
       "technologies": [
-        "laravel",
-        "mysql",
-        "vue-js",
-        "stripe",
-        "google-map"
+        "hono",
+        "drizzle",
+        "typescript",
+        "cloudflare-workers",
+        "claude-api",
+        "kotlin-multiplatform",
+        "mcp"
       ],
-      "colorPrimary": "#3730A3",
-      "colorSecondary": "#A5B4FC",
+      "colorPrimary": "#E8891B",
+      "colorSecondary": "#FFF1DE",
       "coverUrl": null,
-      "liveUrl": "https://localrydes.com/",
+      "liveUrl": "https://ghuricommerce.com",
       "repoUrl": "",
-      "outcomes": [],
+      "outcomes": [
+        {
+          "value": "3",
+          "label": "languages: Bangla, Banglish, English"
+        },
+        {
+          "value": "MCP",
+          "label": "run the store from Claude, ChatGPT or Codex"
+        }
+      ],
       "stars": 0,
       "isFeatured": true,
       "isPublished": true,
       "order": 2,
       "sections": [
         {
-          "id": 48,
-          "heading": "Introduction",
-          "body": "It was my first ever remote job.\nI was joined as a Team Lead and i have build this software from the sketch to finish with an wonderful small team.",
+          "id": 60,
+          "heading": "Highlights",
+          "body": "- Merchants build and edit their storefront by chatting with an AI agent in Bangla, Banglish or English\n- Vision AI turns a product photo into a listing; AI handles SEO and AEO\n- MCP server so stores can be run from Claude, ChatGPT, Claude Code or Codex\n- Native apps with Kotlin Multiplatform; backend on GhuriJS",
           "imageUrl": null,
           "order": 0
-        },
-        {
-          "id": 49,
-          "heading": "My Role",
-          "body": "As a team lead,\nMy responsibility was to talk to the project owner the CEO of the company to get the project details, after then i split the requirements into tasks and put the task into jira. \n\nThe conversation was happened twice in a week, the first conversation was for task/features and second conversation was for the update / progress upon the features.",
-          "imageUrl": null,
-          "order": 1
-        },
-        {
-          "id": 50,
-          "heading": "What have i achieved",
-          "body": "As my boss was come to me with 50% of idea so after implementing some of the features it's getting change almost every week after showing the outcomes to him. \n\nSo i learned Agile Methodologies to handle the tasks, which is boost up my team and we can make the thing done. We have lunched the software in one year.",
-          "imageUrl": null,
-          "order": 2
-        },
-        {
-          "id": 51,
-          "heading": "Features",
-          "body": "- **City Tour**: City Tour\n- **Airport Transfer**: Airport Transfer\n- **Chauffeur Service**: Chauffeur Service\n- **Hourly & Daily Disposal**: Hourly & Daily Disposal\n- **SaaS**: It's a software as a service for car owner who can register their car by their price not the platform price.\n- **Currency Converter**: The system support several currency by currency converter api\n- **Multi Language**: Support multi language in entire website and in email as well.\n- **Stripe Connect**: We have used Stripe Connect Api for marketplace payment to disburse payment between the localrydes and localrydes partners (who registered the fleet)",
-          "imageUrl": null,
-          "order": 99
         }
       ],
       "screenshots": []
     },
     {
-      "id": 12,
-      "name": "Restulator",
-      "slug": "restulator",
-      "tagline": "A complete Restaurant management  system which live kitchen",
-      "summary": "Inspired by a local kitchen and converted their kitchen from paper to digital. previously they use paper to take the order by the waiter and send it to kitchen. \nAfter this software the kitchen automatically get instant notification that they have a dish to cook.\nAlso it's notified the waiter that the dish is cooked and ready to deliver to the table.",
+      "id": 26,
+      "name": "GoGarage",
+      "slug": "gogarage",
+      "tagline": "Bangla-first garage management SaaS — owners run jobs, work orders and payments by talking to an AI agent",
+      "summary": "Garage owners in Bangladesh are busy and not technical. Instead of learning menus, they ask the GoGarage assistant and it creates work orders, records payments and pulls reports for them.",
       "kind": "product",
-      "category": "other",
-      "role": "",
-      "experience": 1,
+      "category": "saas",
+      "role": "Lead engineer",
+      "experience": 7,
       "startDate": null,
       "endDate": null,
-      "periodLabel": "CodeCanyon",
+      "periodLabel": "Launching 2026",
       "technologies": [
-        "laravel",
-        "vue-js",
-        "pusher"
+        "celery",
+        "django",
+        "python",
+        "redis",
+        "nuxt",
+        "digitalocean",
+        "claude-api",
+        "bkash",
+        "flutter",
+        "mcp"
       ],
-      "colorPrimary": "#B45309",
-      "colorSecondary": "#FCD34D",
+      "colorPrimary": "#5F6650",
+      "colorSecondary": "#EEF0E8",
       "coverUrl": null,
-      "liveUrl": "http://restulator.binarycastle.net/",
+      "liveUrl": "https://gogarage.app",
       "repoUrl": "",
       "outcomes": [
         {
-          "value": "97",
-          "label": "CodeCanyon sales"
+          "value": "AI-first",
+          "label": "owners chat instead of learning menus"
+        },
+        {
+          "value": "Web + mobile",
+          "label": "Nuxt and Flutter"
         }
       ],
       "stars": 0,
@@ -610,82 +875,195 @@
       "order": 3,
       "sections": [
         {
-          "id": 37,
-          "heading": "Intro",
-          "body": "I built this software at 2017 and updated it till 2018,\nIt was my first software where i use Laravel Broadcasting and Pusher.\nI've learnt Private Channel and Channel Authentication for this project.",
+          "id": 61,
+          "heading": "Highlights",
+          "body": "- AI chat that creates work orders, handles payments and pulls reports, powered by Ghuri AI\n- MCP server for the product's tools\n- Async LLM pipeline on a separate Celery queue with per-tenant rate limiting\n- Multi-tenant Django backend, Nuxt web app, Flutter mobile app, bKash subscription billing",
           "imageUrl": null,
           "order": 0
-        },
-        {
-          "id": 38,
-          "heading": "My Role & Responsibilities",
-          "body": "This project has been done by me as a solo developer form Backend to Frontend. \nI've designed the database first then started the backend part first to achieve the gole in time. \nThings i've done in order\n\n- Designed the database \n- Implemented Laravel Broadcasting and Pusher Api\n- Develop entire application by all my own\n- Deploy the software in cPanel\n- Keep maintain and supported to the sold items",
-          "imageUrl": null,
-          "order": 1
-        },
-        {
-          "id": 39,
-          "heading": "Features",
-          "body": "- **Easy to install**: It has a build in php installer for non tech person to install in web server.\n- **Live Kitchen**: Real time dish management between waiter, admin and kitchen so everyone know the state of the dish.\n- **Inventory**: Stock and Inventory management system for Restaurant of Restaurant's way.\n- **Dish Management**: Dish with recipe, price, image and dish type.\n- **Order Management**: Waiter submit the order to admin for approve, approved order goes to kitchen screen to cook.\n- **Kitchen Management**: Manage kitchen to whom can cook, whom to change the status of dish.\n- **Waiter Management**: Allocate waiter by table to determine which waiter will be at which table.\n- **Income report**: Calculate income by number of paid sell\n- **Expense Report**: Generate from the stock and date\n- **Dish Report**: Weekly and Yearly Dish report to change the order or Dish and mark which dish is popular.\n- **Waiter Report**: Helps to identify  the best waiter  by the report.\n- **Kitchen Report**: Exportable kitchen report to improve kitchen performance",
-          "imageUrl": null,
-          "order": 99
         }
       ],
       "screenshots": []
     },
     {
-      "id": 8,
-      "name": "Django Job Board",
-      "slug": "django-job-board",
-      "tagline": "Automatic Job Circular and Recruitment System in Django and Django Rest Framework",
-      "summary": "An open source collaboration on Python, Django. This job board is not just a place where you can how the available vacancies but also you can manage the applicant. \nIt has assessment module to find the best candidate by MCQ, Coding Challenge and Viva. \nYou can create your own assessment to sort your best candidate",
-      "kind": "client",
-      "category": "other",
-      "role": "",
-      "experience": 3,
+      "id": 27,
+      "name": "GhuriJS",
+      "slug": "ghurijs",
+      "tagline": "Open-source \"Django for TypeScript\" on Hono and Drizzle — with AI-agent and MCP packages built in",
+      "summary": "I wanted Django's productivity — models, QuerySets, migrations, admin — on the edge. GhuriJS brings that style to TypeScript on Cloudflare Workers, and every app built on it can be used by AI agents.",
+      "kind": "open_source",
+      "category": "tooling",
+      "role": "Author",
+      "experience": 7,
       "startDate": null,
       "endDate": null,
       "periodLabel": "",
       "technologies": [
-        "django",
-        "django-rest-framework",
-        "django-q",
-        "mysql",
-        "vue-js"
+        "vercel-ai-sdk",
+        "hono",
+        "drizzle",
+        "typescript",
+        "cloudflare-workers",
+        "mcp"
       ],
-      "colorPrimary": "#166534",
-      "colorSecondary": "#86EFAC",
+      "colorPrimary": "#262626",
+      "colorSecondary": "#E8891B",
       "coverUrl": null,
-      "liveUrl": "https://job.mediusware.com/",
-      "repoUrl": "",
-      "outcomes": [],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/ghurijs",
+      "outcomes": [
+        {
+          "value": "MIT",
+          "label": "open source"
+        },
+        {
+          "value": "2",
+          "label": "products built on it"
+        }
+      ],
       "stars": 0,
       "isFeatured": true,
       "isPublished": true,
       "order": 4,
       "sections": [
         {
-          "id": 25,
-          "heading": "Introduction",
-          "body": "Started this project to help the HR for remind the candidates that they have an assessment nearby. \nThis project started under Mediusware Ltd. then it's turn into community support and get Open Source.",
+          "id": 62,
+          "heading": "Highlights",
+          "body": "- Models, QuerySets, migrations, admin, REST and GraphQL in TypeScript\n- Runs on Cloudflare Workers (D1, R2, KV) and moves to Postgres/Node without a rewrite\n- `@ghuri/agents` turns models and viewsets into agent tools; `@ghuri/mcp` exposes them as an MCP server\n- Powers Ghuri Commerce and Ghuri AI",
           "imageUrl": null,
           "order": 0
-        },
-        {
-          "id": 26,
-          "heading": "My Role",
-          "body": "I was the solo developer to plan, design and develop this entire application. \nInitially it was part of the Mediusware HR then it's became a part of Open Source Community. \nMy role was \n- Plan\n- Design the Database\n- Implemented Django Admin\n- implemented Django Rest framework to Develop APIs\n- Implemented Swagger UI for REST API documentation\n- Pack into PyPIP to enable others to use it in there django application",
-          "imageUrl": null,
-          "order": 1
-        },
-        {
-          "id": 27,
-          "heading": "Features",
-          "body": "- **MCQ Assessment**: \n- **Coding Challenge**: \n- **Reminder Mail**: \n- **SMS Reminder**: \n- **Auto email after pass**: \n- **Enable Next Step Once Pass**: ",
-          "imageUrl": null,
-          "order": 99
         }
       ],
+      "screenshots": []
+    },
+    {
+      "id": 28,
+      "name": "OnShoot",
+      "slug": "onshoot",
+      "tagline": "Shopify app for bulk AI model and product photoshoots for fashion and beauty merchants",
+      "summary": "Fashion and beauty merchants need on-model and lifestyle photos for every product, which is slow and expensive to shoot. OnShoot generates them with AI, in bulk, straight from the merchant's Shopify catalogue.",
+      "kind": "product",
+      "category": "ecommerce",
+      "role": "Lead engineer",
+      "experience": 7,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Shopify App Store",
+      "technologies": [
+        "shopify",
+        "shopify-admin-api"
+      ],
+      "colorPrimary": "#15171B",
+      "colorSecondary": "#9A9DA3",
+      "coverUrl": null,
+      "liveUrl": "https://apps.shopify.com/onshoot-bulk-ai-photoshoot",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 5,
+      "sections": [],
+      "screenshots": []
+    },
+    {
+      "id": 29,
+      "name": "MyFit Size Recommender Quiz",
+      "slug": "myfit",
+      "tagline": "Shopify app that recommends the right size with a quick fit quiz",
+      "summary": "Wrong sizes drive returns for apparel stores. MyFit asks shoppers a few questions and recommends the size most likely to fit. The next version adds an MCP server so merchants can manage it from AI assistants.",
+      "kind": "client",
+      "category": "ecommerce",
+      "role": "Product Manager & Tech Lead",
+      "experience": 8,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Shopify App Store",
+      "technologies": [
+        "hono",
+        "django",
+        "prisma",
+        "shopify",
+        "shopify-admin-api",
+        "mcp"
+      ],
+      "colorPrimary": "#15171B",
+      "colorSecondary": "#9A9DA3",
+      "coverUrl": null,
+      "liveUrl": "https://apps.shopify.com/myfit-size-recommender-quiz",
+      "repoUrl": "",
+      "outcomes": [
+        {
+          "value": "5.0★",
+          "label": "6 reviews on the Shopify App Store"
+        }
+      ],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 6,
+      "sections": [],
+      "screenshots": []
+    },
+    {
+      "id": 30,
+      "name": "CookieType GDPR Cookie Banner",
+      "slug": "cookietype",
+      "tagline": "GDPR/CCPA cookie consent banner for Shopify with Google Consent Mode v2 — the right banner for each visitor's region",
+      "summary": "Consent rules differ by country and region — for example, only some US states require a \"Do not sell or share my personal information\" option. CookieType applies the right rules per visitor, with a design system for the banner and a cookie scanner. Built Shopify-first, designed to extend to Wix and WordPress.",
+      "kind": "client",
+      "category": "ecommerce",
+      "role": "Product Manager & Tech Lead",
+      "experience": 8,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Shopify App Store",
+      "technologies": [
+        "postgresql",
+        "cloudflare-workers",
+        "shopify",
+        "shopify-admin-api"
+      ],
+      "colorPrimary": "#15171B",
+      "colorSecondary": "#9A9DA3",
+      "coverUrl": null,
+      "liveUrl": "https://apps.shopify.com/cookietype-gdpr-cookie-banner",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 7,
+      "sections": [],
+      "screenshots": []
+    },
+    {
+      "id": 31,
+      "name": "AccessYes Accessibility ADA",
+      "slug": "accessyes",
+      "tagline": "Shopify app that improves storefront accessibility with an ADA & WCAG-friendly widget",
+      "summary": "",
+      "kind": "client",
+      "category": "ecommerce",
+      "role": "Product Manager & Tech Lead",
+      "experience": 8,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Shopify App Store",
+      "technologies": [
+        "shopify",
+        "shopify-admin-api"
+      ],
+      "colorPrimary": "#15171B",
+      "colorSecondary": "#9A9DA3",
+      "coverUrl": null,
+      "liveUrl": "https://apps.shopify.com/accessyes-web-accessibility",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 8,
+      "sections": [],
       "screenshots": []
     },
     {
@@ -1242,6 +1620,247 @@
           "id": 36,
           "heading": "Features",
           "body": "- **Class Management**: Hello\n- **Online Exam**: \n- **Admission Management**: \n- **Payment & Due**: \n- **Live Class**: \n- **Teacher Panel**: \n- **Administration**: \n- **Accounts**: ",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 13,
+      "name": "Dr Assistant Pro",
+      "slug": "dr-assistant-pro",
+      "tagline": "A pro software for prescription and apoointment mangement",
+      "summary": "Designed for doctors and medical diagnosis centre where many doctors are open chamber to visit the patient. By this software doctors can share their patient with each other, they an able to see the patient medical history such as prescriptions, medical report data, diagnosis status.",
+      "kind": "product",
+      "category": "other",
+      "role": "",
+      "experience": 1,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "CodeCanyon",
+      "technologies": [
+        "laravel",
+        "mysql",
+        "vue-js",
+        "bootstrap"
+      ],
+      "colorPrimary": "#0F766E",
+      "colorSecondary": "#5EEAD4",
+      "coverUrl": null,
+      "liveUrl": "http://dap-demo.bcmedico.com/",
+      "repoUrl": "",
+      "outcomes": [
+        {
+          "value": "28",
+          "label": "CodeCanyon sales"
+        }
+      ],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 20,
+      "sections": [
+        {
+          "id": 40,
+          "heading": "Introduction",
+          "body": "It's a Pro version of Doctor Assistant Software where Dr Assistant does not supports Multi Doctor here the Pro version in support Multiple doctors and administration.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 41,
+          "heading": "My Role & Responsibility",
+          "body": "It's one of my software that's i'm selling in envato , codecanyon.\nI've built it from the sketch to deployment. \n- I have done the database design\n- The front end design using scss\n- Role and permission management design \n- Write php based installer for non tech person to install this software to web server",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 42,
+          "heading": "Outcomes",
+          "body": "I've solved over 30 copy of it",
+          "imageUrl": null,
+          "order": 2
+        },
+        {
+          "id": 43,
+          "heading": "Features",
+          "body": "- **Multi Doctor**: It's support multiple doctors in a hood\n- **Administration**: It's support admin, assistant and moderator. the admin can control the operations of users.\n- **Patient Refer**: Doctor can refer the patient to another doctor with or without sharing their prescriptions\n- **Paper like Prescription**: Support paper like prescription so doctors don't need to spend time on learning curve\n- **Patient Portal**: Patient can register and track their medical history (no way to loss prescription any more)\n- **Appointment**: Patient / Doctors can create / cancel an Appointment by themself.\nthey can pick there suitable time by checking the available appointment calendar.\n- **Multi Language**: Support Multi Language, and admin can add new language by just couple of step.\n- **Prescription Template**: Prescription template can be use in real prescription to rapidly generate prescription.\n- **Reports**: Highly customize report generation which can be export in excel and pdf.\n- **SEO enable**: It has SEO enable SSR feature that can be use to rank the site in any Search Engine.",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 15,
+      "name": "Localrydes",
+      "slug": "localrydes",
+      "tagline": "Vienna based car reservation SaaS software",
+      "summary": "A Car reservation SaaS software which is build to make a bridge for the tourist who come across to Europe and looking for a reliable car reservation service by comparing the services, features the vehicle have and price. \n\nAlso it's support the car owner to put their own price by the service (where uber fix the price over the fleet).",
+      "kind": "client",
+      "category": "saas",
+      "role": "",
+      "experience": 5,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "laravel",
+        "mysql",
+        "vue-js",
+        "stripe",
+        "google-map"
+      ],
+      "colorPrimary": "#3730A3",
+      "colorSecondary": "#A5B4FC",
+      "coverUrl": null,
+      "liveUrl": "https://localrydes.com/",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 21,
+      "sections": [
+        {
+          "id": 48,
+          "heading": "Introduction",
+          "body": "It was my first ever remote job.\nI was joined as a Team Lead and i have build this software from the sketch to finish with an wonderful small team.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 49,
+          "heading": "My Role",
+          "body": "As a team lead,\nMy responsibility was to talk to the project owner the CEO of the company to get the project details, after then i split the requirements into tasks and put the task into jira. \n\nThe conversation was happened twice in a week, the first conversation was for task/features and second conversation was for the update / progress upon the features.",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 50,
+          "heading": "What have i achieved",
+          "body": "As my boss was come to me with 50% of idea so after implementing some of the features it's getting change almost every week after showing the outcomes to him. \n\nSo i learned Agile Methodologies to handle the tasks, which is boost up my team and we can make the thing done. We have lunched the software in one year.",
+          "imageUrl": null,
+          "order": 2
+        },
+        {
+          "id": 51,
+          "heading": "Features",
+          "body": "- **City Tour**: City Tour\n- **Airport Transfer**: Airport Transfer\n- **Chauffeur Service**: Chauffeur Service\n- **Hourly & Daily Disposal**: Hourly & Daily Disposal\n- **SaaS**: It's a software as a service for car owner who can register their car by their price not the platform price.\n- **Currency Converter**: The system support several currency by currency converter api\n- **Multi Language**: Support multi language in entire website and in email as well.\n- **Stripe Connect**: We have used Stripe Connect Api for marketplace payment to disburse payment between the localrydes and localrydes partners (who registered the fleet)",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 12,
+      "name": "Restulator",
+      "slug": "restulator",
+      "tagline": "A complete Restaurant management  system which live kitchen",
+      "summary": "Inspired by a local kitchen and converted their kitchen from paper to digital. previously they use paper to take the order by the waiter and send it to kitchen. \nAfter this software the kitchen automatically get instant notification that they have a dish to cook.\nAlso it's notified the waiter that the dish is cooked and ready to deliver to the table.",
+      "kind": "product",
+      "category": "other",
+      "role": "",
+      "experience": 1,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "CodeCanyon",
+      "technologies": [
+        "laravel",
+        "vue-js",
+        "pusher"
+      ],
+      "colorPrimary": "#B45309",
+      "colorSecondary": "#FCD34D",
+      "coverUrl": null,
+      "liveUrl": "http://restulator.binarycastle.net/",
+      "repoUrl": "",
+      "outcomes": [
+        {
+          "value": "97",
+          "label": "CodeCanyon sales"
+        }
+      ],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 22,
+      "sections": [
+        {
+          "id": 37,
+          "heading": "Intro",
+          "body": "I built this software at 2017 and updated it till 2018,\nIt was my first software where i use Laravel Broadcasting and Pusher.\nI've learnt Private Channel and Channel Authentication for this project.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 38,
+          "heading": "My Role & Responsibilities",
+          "body": "This project has been done by me as a solo developer form Backend to Frontend. \nI've designed the database first then started the backend part first to achieve the gole in time. \nThings i've done in order\n\n- Designed the database \n- Implemented Laravel Broadcasting and Pusher Api\n- Develop entire application by all my own\n- Deploy the software in cPanel\n- Keep maintain and supported to the sold items",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 39,
+          "heading": "Features",
+          "body": "- **Easy to install**: It has a build in php installer for non tech person to install in web server.\n- **Live Kitchen**: Real time dish management between waiter, admin and kitchen so everyone know the state of the dish.\n- **Inventory**: Stock and Inventory management system for Restaurant of Restaurant's way.\n- **Dish Management**: Dish with recipe, price, image and dish type.\n- **Order Management**: Waiter submit the order to admin for approve, approved order goes to kitchen screen to cook.\n- **Kitchen Management**: Manage kitchen to whom can cook, whom to change the status of dish.\n- **Waiter Management**: Allocate waiter by table to determine which waiter will be at which table.\n- **Income report**: Calculate income by number of paid sell\n- **Expense Report**: Generate from the stock and date\n- **Dish Report**: Weekly and Yearly Dish report to change the order or Dish and mark which dish is popular.\n- **Waiter Report**: Helps to identify  the best waiter  by the report.\n- **Kitchen Report**: Exportable kitchen report to improve kitchen performance",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 8,
+      "name": "Django Job Board",
+      "slug": "django-job-board",
+      "tagline": "Automatic Job Circular and Recruitment System in Django and Django Rest Framework",
+      "summary": "An open source collaboration on Python, Django. This job board is not just a place where you can how the available vacancies but also you can manage the applicant. \nIt has assessment module to find the best candidate by MCQ, Coding Challenge and Viva. \nYou can create your own assessment to sort your best candidate",
+      "kind": "client",
+      "category": "other",
+      "role": "",
+      "experience": 3,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "django",
+        "django-rest-framework",
+        "django-q",
+        "mysql",
+        "vue-js"
+      ],
+      "colorPrimary": "#166534",
+      "colorSecondary": "#86EFAC",
+      "coverUrl": null,
+      "liveUrl": "https://job.mediusware.com/",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 23,
+      "sections": [
+        {
+          "id": 25,
+          "heading": "Introduction",
+          "body": "Started this project to help the HR for remind the candidates that they have an assessment nearby. \nThis project started under Mediusware Ltd. then it's turn into community support and get Open Source.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 26,
+          "heading": "My Role",
+          "body": "I was the solo developer to plan, design and develop this entire application. \nInitially it was part of the Mediusware HR then it's became a part of Open Source Community. \nMy role was \n- Plan\n- Design the Database\n- Implemented Django Admin\n- implemented Django Rest framework to Develop APIs\n- Implemented Swagger UI for REST API documentation\n- Pack into PyPIP to enable others to use it in there django application",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 27,
+          "heading": "Features",
+          "body": "- **MCQ Assessment**: \n- **Coding Challenge**: \n- **Reminder Mail**: \n- **SMS Reminder**: \n- **Auto email after pass**: \n- **Enable Next Step Once Pass**: ",
           "imageUrl": null,
           "order": 99
         }
