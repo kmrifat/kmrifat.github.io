@@ -1,0 +1,49 @@
+---
+import { CATEGORY_LABELS, KIND_LABELS, techNames, type Project } from '../lib/site-data';
+import Icon from './Icon.astro';
+
+interface Props {
+  project: Project;
+  index: number;
+}
+const { project, index } = Astro.props;
+const lead = techNames(project.technologies.slice(0, 1))[0];
+---
+
+<a
+  href={`/projects/${project.slug}/`}
+  class="group reveal border-line bg-surface flex flex-col gap-2 rounded-2xl border p-5 transition-colors hover:border-[color-mix(in_oklab,var(--ink)_25%,var(--line))]"
+  data-project={project.slug}
+  data-category={project.category}
+  data-kind={project.kind}
+>
+  <span class="text-faint flex items-center justify-between font-mono text-[11px]">
+    <span class="flex items-center gap-2">
+      <span class="size-2 rounded-full" style={`background:${project.colorPrimary}`}></span>
+      {String(index).padStart(2, '0')}
+    </span>
+    {
+      project.kind === 'open_source' && project.stars > 0 ? (
+        <span class="flex items-center gap-1">
+          <Icon name="star" size={12} /> {project.stars}
+        </span>
+      ) : (
+        <Icon
+          name="arrow-up-right"
+          size={14}
+          class="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+        />
+      )
+    }
+  </span>
+  <span class="text-ink text-[15px] font-semibold">{project.name}</span>
+  <span class="text-muted line-clamp-2 text-[13px] leading-snug">{project.tagline}</span>
+  <span class="text-accent mt-auto pt-1 font-mono text-[11px]">
+    {
+      lead ??
+        (project.kind === 'open_source'
+          ? KIND_LABELS.open_source
+          : CATEGORY_LABELS[project.category])
+    }
+  </span>
+</a>

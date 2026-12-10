@@ -10,23 +10,23 @@ import LegacyHashRedirect from '../components/LegacyHashRedirect.astro';
 <Base title="Page not found" noindex>
   <LegacyHashRedirect slot="head" />
 
-  <section class="py-24 sm:py-32">
-    <p class="font-mono text-sm text-[var(--brand)]">404</p>
-    <h1 class="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">This page doesn't exist</h1>
-    <p class="mt-4 max-w-xl text-[var(--text-muted)]">
+  <section class="container-page py-24 sm:py-32">
+    <p class="text-accent font-mono text-sm">404</p>
+    <h1 class="display text-ink mt-4 text-4xl sm:text-5xl">This page doesn't exist</h1>
+    <p class="text-muted mt-4 max-w-xl">
       The link may be out of date. The site was rebuilt in 2026 and some older URLs have moved.
     </p>
 
     <div class="mt-8 flex flex-wrap gap-3">
       <a
         href="/projects/"
-        class="rounded-lg bg-[var(--brand)] px-5 py-3 text-sm font-medium text-white transition-opacity hover:opacity-90"
+        class="bg-accent text-accent-ink rounded-full px-5 py-3 text-sm font-semibold transition-opacity hover:opacity-90"
       >
-        Browse projects
+        See all work
       </a>
       <a
         href="/"
-        class="rounded-lg border border-[var(--border-subtle)] px-5 py-3 text-sm font-medium transition-colors hover:bg-[var(--surface-sunken)]"
+        class="border-line bg-surface text-ink rounded-full border px-5 py-3 text-sm font-semibold"
       >
         Go home
       </a>

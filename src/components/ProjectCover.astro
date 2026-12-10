@@ -1,0 +1,65 @@
+---
+/**
+ * A project's cover: its own two colours, with the cover image when it has
+ * one, or a drawn app window when it does not (every project has a look,
+ * even before screenshots exist).
+ */
+import type { Project } from '../lib/site-data';
+
+interface Props {
+  project: Project;
+  class?: string;
+  /** Larger chrome for the case-study hero. */
+  size?: 'card' | 'hero' | 'section';
+}
+const { project, class: className, size = 'card' } = Astro.props;
+const pad = size === 'hero' ? 'pl-[6%] pt-[6%] pr-[6%]' : 'pl-[9%] pt-[9%]';
+---
+
+<div
+  class:list={['relative flex flex-col justify-end overflow-hidden', pad, className]}
+  style={`background:linear-gradient(135deg, ${project.colorPrimary} 0%, ${project.colorSecondary} 100%)`}
+  aria-hidden="true"
+>
+  {
+    project.coverUrl ? (
+      <img
+        src={project.coverUrl}
+        alt=""
+        loading="lazy"
+        class:list={[
+          'w-full object-cover object-top shadow-[0_-8px_40px_rgba(0,0,0,0.2)]',
+          size === 'hero' ? 'rounded-t-xl' : 'rounded-tl-xl',
+        ]}
+      />
+    ) : (
+      <div
+        class:list={[
+          'flex h-full w-full flex-col overflow-hidden bg-white shadow-[0_-8px_40px_rgba(0,0,0,0.2)]',
+          size === 'hero' ? 'rounded-t-xl' : 'rounded-tl-xl',
+        ]}
+      >
+        <div class="flex h-6 shrink-0 items-center gap-1.5 bg-[#f3f4f6] px-3">
+          <span class="size-2 rounded-full bg-[#e5e7eb]" />
+          <span class="size-2 rounded-full bg-[#e5e7eb]" />
+          <span class="size-2 rounded-full bg-[#e5e7eb]" />
+        </div>
+        <div class="flex flex-1 gap-3 p-3.5">
+          <div class="w-[18%] rounded-md opacity-15" style={`background:${project.colorPrimary}`} />
+          <div class="flex flex-1 flex-col gap-2">
+            <div class="h-2.5 w-2/5 rounded bg-[#e5e7eb]" />
+            <div
+              class="h-[30%] rounded-lg opacity-35"
+              style={`background:${project.colorSecondary}`}
+            />
+            <div class="grid flex-1 grid-cols-3 gap-2">
+              <div class="rounded-lg bg-[#f3f4f6]" />
+              <div class="rounded-lg bg-[#f3f4f6]" />
+              <div class="rounded-lg bg-[#f3f4f6]" />
+            </div>
+          </div>
+        </div>
+      </div>
+    )
+  }
+</div>

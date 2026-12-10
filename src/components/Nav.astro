@@ -1,0 +1,103 @@
+---
+import { CV } from '../lib/site';
+import { profile } from '../lib/site-data';
+import Icon from './Icon.astro';
+import ThemeToggle from './ThemeToggle.astro';
+
+interface Props {
+  /** Case studies paint the bar in the project's colour. */
+  tone?: { background: string; ink: string };
+}
+const { tone } = Astro.props;
+
+// "K M Rifat" → "KR": first and last initials of the short name.
+const words = (profile.shortName || profile.name).split(/\s+/).filter(Boolean);
+const initials = (words[0][0] + (words.length > 1 ? words[words.length - 1][0] : '')).toUpperCase();
+
+const LINKS = [
+  { label: 'Work', href: '/#work' },
+  { label: 'Experience', href: '/#experience' },
+  { label: 'Stack', href: '/#stack' },
+  { label: 'Open source', href: '/#open-source' },
+  { label: 'Contact', href: '/#contact' },
+];
+---
+
+<header
+  class:list={[
+    'sticky top-0 z-40 border-b',
+    tone ? 'border-white/15' : 'border-line bg-page/85 backdrop-blur-md',
+  ]}
+  style={tone ? `background:${tone.background};color:${tone.ink}` : undefined}
+>
+  <nav class="container-page flex h-16 items-center justify-between gap-6" aria-label="Main">
+    <a href="/" class="flex items-center gap-2.5">
+      <span
+        class:list={[
+          'display grid size-8 place-items-center rounded-lg text-[13px] font-bold',
+          tone ? 'bg-white/15' : 'bg-ink text-page',
+        ]}
+        aria-hidden="true">{initials}</span
+      >
+      <span class="display text-[15px]">{profile.shortName || profile.name}</span>
+    </a>
+
+    <ul
+      class:list={[
+        'hidden items-center gap-8 text-sm font-medium md:flex',
+        tone ? 'opacity-85' : 'text-muted',
+      ]}
+    >
+      {
+        LINKS.map((l) => (
+          <li>
+            <a href={l.href} class="transition-colors hover:text-current hover:opacity-100">
+              {l.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="flex items-center gap-2">
+      {!tone && <ThemeToggle />}
+      <a
+        href={CV.file}
+        class:list={[
+          'hidden items-center gap-2 rounded-full px-4 py-2 text-sm font-medium sm:inline-flex',
+          tone ? 'bg-white/15' : 'bg-ink text-page',
+        ]}
+      >
+        <Icon name="download" size={14} /> Résumé
+      </a>
+      <details class="relative md:hidden">
+        <summary
+          class="grid size-9 cursor-pointer list-none place-items-center rounded-full [&::-webkit-details-marker]:hidden"
+          aria-label="Menu"
+        >
+          <Icon name="menu" size={20} />
+        </summary>
+        <div
+          class="border-line bg-surface text-ink absolute right-0 mt-2 w-56 rounded-2xl border p-2 shadow-xl"
+        >
+          {
+            LINKS.map((l) => (
+              <a
+                href={l.href}
+                class="hover:bg-page block rounded-lg px-3 py-2.5 text-sm font-medium"
+              >
+                {l.label}
+              </a>
+            ))
+          }
+          <a
+            href={CV.file}
+            class="hover:bg-page mt-1 flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-medium"
+          >
+            <Icon name="download" size={14} /> Résumé (PDF)
+          </a>
+        </div>
+      </details>
+    </div>
+  </nav>
+</header>

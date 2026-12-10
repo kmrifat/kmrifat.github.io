@@ -1,0 +1,62 @@
+{
+  "tech": [
+    "angular",
+    "bootstrap",
+    "django",
+    "django-channel",
+    "django-q",
+    "django-rest-framework",
+    "graphene-django",
+    "javafx",
+    "laravel",
+    "laravel-backpack",
+    "mysql",
+    "php",
+    "postgresql",
+    "pusher",
+    "python",
+    "react-js",
+    "react-native",
+    "selenium",
+    "tailwind",
+    "vue-js",
+    "webrtc"
+  ],
+  "category": [
+    "crawling",
+    "e-commerce",
+    "erp",
+    "hrm",
+    "lms",
+    "medical-software",
+    "open-source",
+    "package-development",
+    "reservation",
+    "saas",
+    "social-media-platform",
+    "video-calling-app"
+  ],
+  "api": [
+    "braincert",
+    "easyask-search-api",
+    "facebook-chat-api",
+    "facebook-graph",
+    "google-auth",
+    "google-map",
+    "mailgun",
+    "paypal",
+    "sms-api",
+    "sportdata-io",
+    "stripe"
+  ],
+  "tag": [
+    "appointment-software",
+    "aws-ec2",
+    "aws-route-53",
+    "digital-ocean",
+    "github-action",
+    "prescription-software",
+    "supervisor",
+    "ubuntu"
+  ]
+}

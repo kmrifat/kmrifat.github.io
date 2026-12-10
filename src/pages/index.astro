@@ -1,151 +1,368 @@
 ---
-import Base from '../layouts/Base.astro';
-import LegacyHashRedirect from '../components/LegacyHashRedirect.astro';
-import JourneyList from '../components/journey/JourneyList.astro';
-import JourneyCanvas from '../components/journey/JourneyCanvas';
-import HeroNetwork from '../components/hero/HeroNetwork.astro';
-import ProjectCard from '../components/ProjectCard.astro';
-import { getJourney, journeyPositions } from '../lib/journey';
-import { getProjects } from '../lib/content';
-import { cardStyles } from '../lib/card-styles';
-import { SITE, CV } from '../lib/site';
+import CaseCard from '../components/CaseCard.astro';
+import Icon from '../components/Icon.astro';
 import JsonLd from '../components/JsonLd.astro';
+import LegacyHashRedirect from '../components/LegacyHashRedirect.astro';
+import MiniCard from '../components/MiniCard.astro';
+import Base from '../layouts/Base.astro';
+import { emphasis, plain, yearRange } from '../lib/format';
 import { graph, personSchema, websiteSchema } from '../lib/jsonld';
-import { facets } from '../lib/content';
+import { markdown } from '../lib/markdown';
+import { CV } from '../lib/site';
+import {
+  experiences,
+  featuredProjects,
+  openSource,
+  otherWork,
+  profile,
+  projects,
+  stackGroups,
+  techNames,
+  workFilters,
+} from '../lib/site-data';
 
-const entries = await getJourney();
-const positions = journeyPositions(entries);
+const SOCIAL_ICONS: Record<string, string> = { github: 'github', linkedin: 'linkedin' };
+const iconFor = (label: string) => SOCIAL_ICONS[label.toLowerCase()];
 
-const nodes = entries.map((entry, index) => ({
-  t: positions[index]!,
-  accent: entry.data.accent,
-  featured: entry.data.featured,
-}));
+const also = otherWork.slice(0, 8);
+const topOpenSource = openSource.slice(0, 3);
+const githubLink = profile.links.find(
+  (l) => /github\.com\/[^/]+\/?$/.test(l.url) && /github/i.test(l.label),
+);
 
-const projects = await getProjects();
-const featured = projects.slice(0, 3);
-
-// knowsAbout is derived from the technologies actually used across the catalogue,
-// so it stays truthful as the project list changes.
-const knownTech = facets.technologies.filter((t) => t.count > 0).map((t) => t.name);
-const homeSchema = graph(personSchema(knownTech), websiteSchema());
+const schema = graph(
+  personSchema(
+    experiences,
+    stackGroups.flatMap((g) => g.items.map((t) => t.name)),
+  ),
+  websiteSchema(),
+);
 ---
 
-<Base description={SITE.description} fullWidth>
+<Base description={plain(profile.headline)} type="profile">
   <LegacyHashRedirect slot="head" />
-  <JsonLd slot="head" schema={homeSchema} />
+  <JsonLd slot="head" schema={schema} />
 
-  <!--
-    Hero.
-
-    Three layers, deliberately ordered:
-      1. `hero-wash` — a pure CSS gradient. Paints immediately, needs no JS, and
-         is what mobile, no-JS and reduced-motion visitors actually see. It also
-         guarantees the canvas is never the LCP element.
-      2. The WebGL particle field, faded in on top once hydrated.
-      3. A readability scrim, so the headline never fights the background.
-  -->
-  <section class="relative isolate overflow-hidden">
-    <div class="hero-wash pointer-events-none absolute inset-0 -z-20" aria-hidden="true"></div>
-
-    <div class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
-      <HeroNetwork />
+  <!-- Hero -->
+  <section class="container-page flex flex-col gap-9 pt-16 pb-16 sm:gap-10 sm:pt-24 sm:pb-20">
+    <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+      {
+        profile.isAvailable && (
+          <span class="bg-good-soft text-good inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-[13px] font-medium">
+            <span class="relative flex size-2">
+              <span class="bg-good absolute inline-flex size-full animate-ping rounded-full opacity-40 motion-reduce:hidden" />
+              <span class="bg-good relative inline-flex size-2 rounded-full" />
+            </span>
+            {profile.availabilityNote || 'Available for work'}
+          </span>
+        )
+      }
+      <span class="text-faint font-mono text-xs tracking-[0.08em] uppercase">
+        Portfolio / {new Date().getFullYear()}{profile.location && ` · ${profile.location}`}
+      </span>
     </div>
 
-    <div class="hero-scrim pointer-events-none absolute inset-0 -z-10" aria-hidden="true"></div>
-
-    <div class="mx-auto max-w-6xl px-4 py-24 sm:px-6 sm:py-32">
-      <p class="text-sm font-medium tracking-wide text-[var(--brand)] uppercase">{SITE.role}</p>
-      <h1 class="mt-4 max-w-3xl text-4xl font-bold tracking-tight text-balance sm:text-6xl">
-        {SITE.name}
+    <div class="flex flex-col gap-6">
+      <h1
+        class="display text-ink max-w-[16ch] text-[44px] leading-[1.04] sm:max-w-[20ch] sm:text-6xl lg:text-[76px] lg:leading-[1.02]"
+      >
+        {
+          emphasis(profile.headline).map((p) =>
+            p.em ? <span class="text-accent">{p.text}</span> : p.text,
+          )
+        }
       </h1>
-      <p class="mt-6 max-w-2xl text-lg text-pretty text-[var(--text-muted)]">
-        {SITE.description}
-      </p>
+      <div
+        class="prose-site text-muted max-w-[42rem] text-lg leading-relaxed sm:text-[19px]"
+        set:html={markdown(profile.bio)}
+      />
+    </div>
 
-      <div class="mt-10 flex flex-wrap gap-3">
+    <div class="flex flex-wrap items-center gap-3">
+      <a
+        href="#work"
+        class="bg-accent text-accent-ink inline-flex items-center gap-2 rounded-full px-5 py-3.5 text-[15px] font-semibold transition-opacity hover:opacity-90"
+      >
+        See selected work <Icon name="arrow-down" />
+      </a>
+      <a
+        href={CV.file}
+        class="border-line bg-surface text-ink inline-flex items-center gap-2 rounded-full border px-5 py-3.5 text-[15px] font-semibold transition-colors hover:border-[color-mix(in_oklab,var(--ink)_25%,var(--line))]"
+      >
+        <Icon name="download" /> Résumé (PDF)
+      </a>
+      <ul class="flex items-center gap-1 pl-2">
+        {
+          profile.links
+            .filter((l) => iconFor(l.label))
+            .map((l) => (
+              <li>
+                <a
+                  href={l.url}
+                  rel="me noopener"
+                  class="text-muted hover:bg-surface hover:text-ink grid size-10 place-items-center rounded-full transition-colors"
+                >
+                  <Icon name={iconFor(l.label)!} size={20} label={l.label} />
+                </a>
+              </li>
+            ))
+        }
+        {
+          profile.email && (
+            <li>
+              <a
+                href={`mailto:${profile.email}`}
+                class="text-muted hover:bg-surface hover:text-ink grid size-10 place-items-center rounded-full transition-colors"
+              >
+                <Icon name="mail" size={20} label="Email" />
+              </a>
+            </li>
+          )
+        }
+      </ul>
+    </div>
+
+    {
+      profile.stats.length > 0 && (
+        <dl class="border-line grid grid-cols-2 gap-x-6 gap-y-6 border-t pt-8 lg:grid-cols-4">
+          {profile.stats.map((s) => (
+            <div class="flex flex-col-reverse gap-1.5">
+              <dt class="text-muted text-sm">{s.label}</dt>
+              <dd class="display text-ink text-[34px] leading-none sm:text-[40px]">{s.value}</dd>
+            </div>
+          ))}
+        </dl>
+      )
+    }
+  </section>
+
+  <!-- Selected work -->
+  <section id="work" class="border-line border-t">
+    <div class="container-page flex flex-col gap-10 py-20 sm:py-24">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div class="flex flex-col gap-3">
+          <p class="eyebrow">Selected work</p>
+          <h2 class="display text-ink text-4xl sm:text-[44px]">
+            Products I led, built and shipped
+          </h2>
+        </div>
+        <ul class="flex flex-wrap gap-2">
+          <li>
+            <a
+              href="/projects/"
+              class="bg-ink text-page inline-block rounded-full px-3.5 py-2 text-[13px] font-medium"
+              >All {projects.length}</a
+            >
+          </li>
+          {
+            workFilters.slice(0, 5).map((f) => (
+              <li>
+                <a
+                  href={`/projects/?filter=${f.key}`}
+                  class="border-line bg-surface text-muted hover:text-ink inline-block rounded-full border px-3.5 py-2 text-[13px] font-medium transition-colors"
+                >
+                  {f.label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2">
+        {featuredProjects.map((p, i) => <CaseCard project={p} index={i + 1} />)}
+      </div>
+
+      {
+        also.length > 0 && (
+          <div class="flex flex-col gap-5 pt-6">
+            <div class="flex items-center justify-between">
+              <h3 class="display text-ink text-[22px]">Also shipped</h3>
+              <a
+                href="/projects/"
+                class="text-ink inline-flex items-center gap-1.5 text-sm font-semibold"
+              >
+                All work <Icon name="arrow-right" />
+              </a>
+            </div>
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {also.map((p, i) => (
+                <MiniCard project={p} index={featuredProjects.length + i + 1} />
+              ))}
+            </div>
+          </div>
+        )
+      }
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="border-line bg-surface border-y">
+    <div class="container-page grid gap-12 py-20 sm:py-24 lg:grid-cols-[300px_1fr] lg:gap-20">
+      <div class="flex flex-col gap-3 lg:sticky lg:top-28 lg:self-start">
+        <p class="eyebrow">Experience</p>
+        <h2 class="display text-ink text-4xl leading-[1.1] sm:text-[40px]">
+          A decade of leading builds
+        </h2>
+        <p class="text-muted text-[15px] leading-relaxed">
+          From a first product as a student to CTO. Every role, with the details, is in the résumé.
+        </p>
         <a
-          href="/projects/"
-          class="rounded-lg bg-[var(--brand)] px-5 py-3 text-sm font-medium text-white transition-opacity hover:opacity-90"
+          href={CV.page}
+          class="text-ink mt-2 inline-flex items-center gap-1.5 text-sm font-semibold"
+          >Read the résumé <Icon name="arrow-right" /></a
         >
-          Browse {projects.length} projects
-        </a>
-        <a
-          href="#journey"
-          class="rounded-lg border border-[var(--border-subtle)] px-5 py-3 text-sm font-medium transition-colors hover:bg-[var(--surface-sunken)]"
-        >
-          Scroll the journey
-        </a>
+      </div>
+      <ol class="flex flex-col">
+        {
+          experiences.map((e, i) => (
+            <li
+              class:list={[
+                'reveal flex flex-col gap-2 py-7 sm:flex-row sm:gap-8',
+                i > 0 && 'border-line border-t',
+              ]}
+            >
+              <span class="text-faint w-32 shrink-0 font-mono text-[13px]">
+                {yearRange(e.startDate, e.endDate)}
+              </span>
+              <div class="flex flex-col gap-2">
+                <h3 class="display text-ink text-[21px]">
+                  {e.title}{' '}
+                  <span class="text-muted font-sans font-normal">
+                    ·{' '}
+                    {e.organizationUrl ? (
+                      <a href={e.organizationUrl} rel="noopener" class="hover:text-ink">
+                        {e.organization}
+                      </a>
+                    ) : (
+                      e.organization
+                    )}
+                  </span>
+                </h3>
+                <p class="text-muted text-[15px] leading-relaxed">{e.summary}</p>
+                {e.technologies.length > 0 && (
+                  <ul class="flex flex-wrap gap-1.5 pt-1">
+                    {techNames(e.technologies.slice(0, 6)).map((t) => (
+                      <li class="bg-accent-soft text-accent rounded-full px-2.5 py-1 text-xs font-medium">
+                        {t}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <!-- Stack -->
+  <section id="stack" class="container-page flex flex-col gap-10 py-20 sm:py-24">
+    <div class="flex flex-col gap-3">
+      <p class="eyebrow">Stack</p>
+      <h2 class="display text-ink text-4xl sm:text-[40px]">What I work in</h2>
+    </div>
+    <div
+      class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-[repeat(auto-fit,minmax(180px,1fr))]"
+    >
+      {
+        stackGroups.map((g) => (
+          <div class="reveal border-line bg-surface flex flex-col gap-3.5 rounded-2xl border p-5">
+            <h3 class="text-faint font-mono text-xs tracking-[0.08em] uppercase">{g.label}</h3>
+            <ul class="flex flex-col gap-2.5">
+              {g.items.slice(0, 7).map((t) => (
+                <li class="text-ink flex items-center gap-2 text-[15px] font-medium">
+                  <span class="bg-accent size-1.5 rounded-full" />
+                  {t.name}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Open source -->
+  {
+    topOpenSource.length > 0 && (
+      <section id="open-source" class="container-page flex flex-col gap-8 pb-20 sm:pb-24">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <p class="eyebrow">Open source</p>
+            <h2 class="display text-ink text-4xl sm:text-[40px]">Things I give away</h2>
+          </div>
+          {githubLink && (
+            <a
+              href={githubLink.url}
+              rel="me noopener"
+              class="text-ink inline-flex items-center gap-1.5 text-sm font-semibold"
+            >
+              All repositories on GitHub <Icon name="arrow-up-right" />
+            </a>
+          )}
+        </div>
+        <div class="grid gap-4 md:grid-cols-3">
+          {topOpenSource.map((p) => (
+            <a
+              href={p.repoUrl || `/projects/${p.slug}/`}
+              rel="noopener"
+              class="reveal border-line bg-surface flex flex-col gap-3 rounded-2xl border p-6 transition-colors hover:border-[color-mix(in_oklab,var(--ink)_25%,var(--line))]"
+            >
+              <span class="flex items-center justify-between">
+                <span class="text-ink flex items-center gap-2 text-base font-semibold">
+                  <Icon name="github" size={18} /> {p.name}
+                </span>
+                {p.stars > 0 && (
+                  <span class="text-muted flex items-center gap-1 font-mono text-xs">
+                    <Icon name="star" size={14} /> {p.stars}
+                  </span>
+                )}
+              </span>
+              <span class="text-muted text-sm leading-relaxed">{p.tagline}</span>
+              <span class="text-faint mt-auto font-mono text-xs">
+                {techNames(p.technologies).join(' · ')}
+              </span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <!-- Contact -->
+  <section id="contact" class="container-page pb-20 sm:pb-24">
+    <div
+      class="bg-inverse flex flex-col gap-10 rounded-[28px] p-8 sm:p-12 lg:flex-row lg:items-center lg:justify-between lg:p-14"
+    >
+      <div class="flex max-w-2xl flex-col gap-4">
+        <p class="eyebrow">Contact</p>
+        <h2 class="display text-inverse-ink text-[34px] leading-[1.08] sm:text-[44px]">
+          Hiring a technical lead, or need a product built?
+        </h2>
+        <p class="text-inverse-ink/70 text-base leading-relaxed">
+          I reply within a day. The résumé has every role and the projects behind them.
+        </p>
+      </div>
+      <div class="flex w-full flex-col gap-3 sm:w-72">
+        {
+          profile.email && (
+            <a
+              href={`mailto:${profile.email}`}
+              class="bg-accent text-accent-ink inline-flex items-center justify-center gap-2 rounded-full px-5 py-3.5 text-[15px] font-semibold transition-opacity hover:opacity-90"
+            >
+              <Icon name="mail" /> Email me
+            </a>
+          )
+        }
         <a
           href={CV.file}
-          download={CV.filename}
-          class="inline-flex items-center gap-2 rounded-lg px-5 py-3 text-sm font-medium text-[var(--text-muted)] transition-colors hover:text-[var(--text-strong)]"
+          class="border-inverse-ink/30 text-inverse-ink hover:bg-inverse-ink/10 inline-flex items-center justify-center gap-2 rounded-full border px-5 py-3.5 text-[15px] font-semibold transition-colors"
         >
-          <svg viewBox="0 0 24 24" class="size-4" fill="none" aria-hidden="true">
-            <path
-              d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"
-              stroke="currentColor"
-              stroke-width="1.7"
-              stroke-linecap="round"
-              stroke-linejoin="round"></path>
-          </svg>
-          Download CV
+          <Icon name="download" /> Download résumé (PDF)
         </a>
       </div>
-    </div>
-  </section>
-
-  <!--
-    The timeline section.
-
-    Structure matters here: the <ol> sits in normal flow and provides all the
-    scroll height, while the canvas pins itself with CSS `position: sticky`.
-    Nothing pins with JavaScript, which is why no scroll library is needed and
-    why native scrolling, find-in-page and keyboard paging all keep working.
-  -->
-  <section id="journey" class="relative mx-auto max-w-6xl px-4 sm:px-6">
-    <header class="max-w-2xl py-10">
-      <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">The journey</h2>
-      <p class="mt-3 text-[var(--text-muted)]">
-        Ten years, eight chapters — from a student JavaFX project to running my own studio. Keep
-        scrolling, or <a href="/about/" class="text-[var(--brand)] hover:underline"
-          >read the text version</a
-        > instead.
-      </p>
-    </header>
-
-    <div class="relative lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-12">
-      <!--
-        Decorative only. Every word of the journey lives in the <ol> below, so
-        this layer is hidden from assistive technology entirely and never
-        receives pointer events.
-      -->
-      <div
-        class="pointer-events-none sticky top-16 hidden h-[calc(100dvh-4rem)] lg:block"
-        aria-hidden="true"
-        role="presentation"
-      >
-        <JourneyCanvas
-          client:media="(prefers-reduced-motion: no-preference) and (min-width: 1024px) and (pointer: fine)"
-          nodes={nodes}
-          target="[data-journey-list]"
-        />
-      </div>
-
-      <JourneyList entries={entries} class="py-8" />
-    </div>
-  </section>
-
-  <section class="mx-auto max-w-6xl px-4 py-20 sm:px-6">
-    <div class="flex flex-wrap items-end justify-between gap-4">
-      <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Recent work</h2>
-      <a href="/projects/" class="text-sm font-medium text-[var(--brand)] hover:underline">
-        All {projects.length} projects →
-      </a>
-    </div>
-
-    <div class={`mt-8 ${cardStyles.grid}`}>
-      {featured.map((project) => <ProjectCard project={project} />)}
     </div>
   </section>
 </Base>

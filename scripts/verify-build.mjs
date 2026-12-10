@@ -13,8 +13,6 @@ import { readFile, stat } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
-import { DEFAULT_PAGE_SIZE } from '../src/lib/pagination.mjs';
-
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
 
@@ -73,50 +71,44 @@ if (!sw) {
 
 // ------------------------------------------------------------ the catalogue
 
-const snapshot = await read(join(root, 'src/data/projects.json'));
+const snapshot = await read(join(root, 'src/data/site.json'));
+let site = null;
+try {
+  site = snapshot ? JSON.parse(snapshot) : null;
+} catch {
+  failures.push('src/data/site.json is not valid JSON');
+}
 
-if (snapshot) {
-  let expected = 0;
-  try {
-    const parsed = JSON.parse(snapshot);
-    expected = Array.isArray(parsed) ? parsed.length : (parsed.projects?.length ?? 0);
-  } catch {
-    failures.push('src/data/projects.json is not valid JSON');
-  }
-
-  if (expected === 0) {
-    failures.push(
-      'src/data/projects.json contains no projects — refusing to publish an empty catalogue',
-    );
-  }
-
-  const listing = await read(join(dist, 'projects/index.html'));
-  if (!listing) {
-    failures.push('dist/projects/index.html is missing but a project snapshot exists');
-  } else {
-    // The listing island is server-rendered, so the static HTML contains at most
-    // one page of cards. Anything fewer than that means the render broke.
-    const onFirstPage = Math.min(expected, DEFAULT_PAGE_SIZE);
-    const rendered = (listing.match(/data-project=/g) ?? []).length;
-
-    if (rendered === 0) {
-      failures.push('dist/projects/index.html rendered zero project cards');
-    } else if (rendered !== onFirstPage) {
-      failures.push(`dist/projects/index.html rendered ${rendered} cards, expected ${onFirstPage}`);
-    } else {
-      notes.push(`catalogue: ${rendered}/${expected} project cards in the static listing`);
-      if (expected > DEFAULT_PAGE_SIZE) {
-        // Not fatal — every project still has its own page in the sitemap — but
-        // it does mean the listing page no longer links to all of them.
-        notes.push(
-          `NOTE: ${expected - DEFAULT_PAGE_SIZE} project(s) are only reachable with JS enabled; ` +
-            'consider raising DEFAULT_PAGE_SIZE',
-        );
-      }
-    }
-  }
+const published = site?.projects ?? [];
+if (published.length === 0) {
+  failures.push('src/data/site.json has no projects — refusing to publish an empty site');
 } else {
-  notes.push('no content snapshot yet — skipping catalogue checks');
+  // Every project is listed on /projects/ (filtering only hides cards) and has its own page.
+  const listing = await read(join(dist, 'projects/index.html'));
+  const rendered = new Set(
+    [...(listing ?? '').matchAll(/data-project="([^"]+)"/g)].map((m) => m[1]),
+  );
+  if (!listing) failures.push('dist/projects/index.html is missing');
+  else if (rendered.size !== published.length)
+    failures.push(
+      `dist/projects/index.html lists ${rendered.size} projects, expected ${published.length}`,
+    );
+  else notes.push(`work list: ${rendered.size}/${published.length} projects`);
+
+  const missing = [];
+  for (const p of published)
+    if (!(await exists(join(dist, 'projects', p.slug, 'index.html')))) missing.push(p.slug);
+  if (missing.length) failures.push(`case-study pages missing for: ${missing.join(', ')}`);
+  else notes.push(`case studies: ${published.length} pages`);
+
+  const featured = published.filter((p) => p.isFeatured).length;
+  const homeCards = (home?.match(/data-project=/g) ?? []).length;
+  if (featured && homeCards < featured)
+    failures.push(`the home page shows ${homeCards} project cards, expected at least ${featured}`);
+}
+
+if (!(await read(join(dist, 'cv/index.html')))?.includes(site?.profile?.name ?? '\u0000')) {
+  failures.push('dist/cv/index.html is missing or does not carry the profile name');
 }
 
 // ------------------------------------------------------------------- report

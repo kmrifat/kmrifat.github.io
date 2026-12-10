@@ -12,6 +12,12 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "dev"],
       "port": 4321
+    },
+    {
+      "name": "portfolio-api",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "../portfolio-api", "run", "dev"],
+      "port": 8787
     }
   ]
 }

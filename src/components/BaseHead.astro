@@ -1,5 +1,7 @@
 ---
 import '@fontsource-variable/inter';
+import '@fontsource-variable/inter-tight';
+import '@fontsource-variable/jetbrains-mono';
 import '../styles/global.css';
 
 import { SITE } from '../lib/site';
@@ -36,7 +38,8 @@ const seo = resolveSeo(Astro.props, Astro.url);
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <link rel="manifest" href="/manifest.webmanifest" />
-<meta name="theme-color" content="#ff4500" />
+<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#0f1013" media="(prefers-color-scheme: dark)" />
 
 <link rel="sitemap" href="/sitemap-index.xml" />
 

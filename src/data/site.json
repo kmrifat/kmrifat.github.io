@@ -1,0 +1,1518 @@
+{
+  "profile": {
+    "id": 1,
+    "name": "K M Rifat Ul Alom",
+    "shortName": "K M Rifat",
+    "headline": "I build web platforms that teams *actually ship* — from database to deploy.",
+    "role": "Technical Lead & Full-stack Engineer",
+    "bio": "Ten years building web platforms — medical software, SaaS products and real-time systems in Django and Laravel. Former CTO at Mediusware, Tech Lead at Debutify, founder of Binary Castle.",
+    "location": "Dhaka, Bangladesh · Remote",
+    "email": "kmrifat@gmail.com",
+    "isAvailable": true,
+    "availabilityNote": "",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/kmrifat"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/kmrifat/"
+      },
+      {
+        "label": "CodeCanyon",
+        "url": "https://codecanyon.net/user/kmrifat"
+      },
+      {
+        "label": "Binary Castle",
+        "url": "https://github.com/binary-castle"
+      }
+    ],
+    "stats": [
+      {
+        "value": "10+",
+        "label": "years shipping web platforms"
+      },
+      {
+        "value": "16",
+        "label": "products in the catalogue"
+      },
+      {
+        "value": "273",
+        "label": "CodeCanyon sales, 4.71★"
+      },
+      {
+        "value": "78★",
+        "label": "StoreKeeper, still my top repo"
+      }
+    ],
+    "resumeUrl": ""
+  },
+  "experiences": [
+    {
+      "id": 1,
+      "title": "Founder",
+      "organization": "Binary Castle",
+      "organizationUrl": "https://binarycastle.net/",
+      "location": "",
+      "startDate": "2017-07-01",
+      "endDate": null,
+      "summary": "My own company, running since 2017 — the Envato products, client product work, a reusable Laravel and Vue platform stack, and an open-source Flutter design system.",
+      "highlights": [
+        "The four commercial Envato products — Dr. Assistant, Dr. Assistant PRO, xPOS and Restulator — are built and supported under Binary Castle",
+        "Dr Assistant Pro rebuilt as a SaaS, with a separate Laravel API and Vue frontend",
+        "bPass — a zero-knowledge password manager",
+        "bc-ui-flutter — a Flutter design system porting HeroUI Native 1:1 onto Material 3",
+        "A reusable Vue 3 platform stack — page builder, report builder, form and table libraries, admin panel and Laravel boilerplate",
+        "bMeet, a lightweight Google Meet alternative, and a restaurant management system"
+      ],
+      "technologies": [
+        "laravel",
+        "php",
+        "mysql",
+        "vue-js",
+        "typescript",
+        "tailwind-css",
+        "flutter",
+        "dart"
+      ],
+      "isPublished": true,
+      "order": 0
+    },
+    {
+      "id": 2,
+      "title": "Tech Lead",
+      "organization": "Debutify",
+      "organizationUrl": "https://debutify.com/reviews",
+      "location": "",
+      "startDate": "2022-10-01",
+      "endDate": "2023-04-01",
+      "summary": "Tech lead on Debutify Reviews, a Shopify review-management app for importing, collecting and displaying customer reviews at merchant scale.",
+      "highlights": [
+        "Led engineering on the review app — importing, customisable widgets, and discount-incentivised review requests",
+        "Wrote laravel-shopify, a package for building API-oriented Shopify apps, extracted from this work"
+      ],
+      "technologies": [
+        "laravel",
+        "php",
+        "vue-js",
+        "shopify"
+      ],
+      "isPublished": true,
+      "order": 1
+    },
+    {
+      "id": 3,
+      "title": "Chief Technology Officer",
+      "organization": "Mediusware Ltd",
+      "organizationUrl": "",
+      "location": "Dhaka, Bangladesh",
+      "startDate": "2020-10-01",
+      "endDate": "2022-09-01",
+      "summary": "Promoted to CTO after four months. Owned technical direction across the agency's client portfolio and built its internal ERP from scratch.",
+      "highlights": [
+        "Built the Mediusware ERP from scratch in Django — accounts, compliance, payroll, leave, loans, invoicing, assets, profit/loss and project management",
+        "Built Django Job Board, an automated recruiting system, and released it as an installable pip package",
+        "Added native Vue support inside Django admin for TripleChoice, a customisable mechanical-parts e-commerce platform",
+        "Set technical direction with project managers; tracked KPIs and technology budget"
+      ],
+      "technologies": [
+        "django",
+        "python",
+        "django-rest-framework",
+        "django-q",
+        "vue-js",
+        "react",
+        "angular"
+      ],
+      "isPublished": true,
+      "order": 2
+    },
+    {
+      "id": 4,
+      "title": "Senior Software Engineer",
+      "organization": "Mediusware Ltd",
+      "organizationUrl": "",
+      "location": "Dhaka, Bangladesh",
+      "startDate": "2020-05-01",
+      "endDate": "2020-09-01",
+      "summary": "Joined a Dhaka agency working mainly with US clients, across Django, Laravel, Vue, React and Angular.",
+      "highlights": [
+        "Took requirements directly from clients and turned them into tasks for the team",
+        "Maintained CI/CD with GitHub Actions, plus server setup and maintenance",
+        "Wrote both technical and user-facing project documentation"
+      ],
+      "technologies": [
+        "laravel",
+        "django",
+        "python",
+        "vue-js",
+        "react",
+        "angular"
+      ],
+      "isPublished": true,
+      "order": 3
+    },
+    {
+      "id": 5,
+      "title": "Technical Lead",
+      "organization": "Localrydes GmbH",
+      "organizationUrl": "",
+      "location": "Vienna, Austria (remote)",
+      "startDate": "2018-09-01",
+      "endDate": "2020-04-01",
+      "summary": "Led engineering on a Vienna-based car reservation SaaS where providers set their own transfer, daily and hourly pricing.",
+      "highlights": [
+        "Designed the product architecture for the Localrydes SaaS platform",
+        "Integrated Stripe Connect so bookings paid providers directly, with commission split automatically",
+        "Designed the entire database through Laravel migrations",
+        "Set up CI/CD with Bitbucket Pipelines, plus LAMP server setup and maintenance",
+        "Broke management requirements into tasks for the team and took the complex parts"
+      ],
+      "technologies": [
+        "laravel",
+        "mysql",
+        "vue-js",
+        "vuex",
+        "stripe"
+      ],
+      "isPublished": true,
+      "order": 4
+    }
+  ],
+  "stack": [
+    {
+      "id": 1,
+      "name": "Laravel",
+      "slug": "laravel",
+      "group": "backend",
+      "showInStack": true,
+      "order": 0
+    },
+    {
+      "id": 2,
+      "name": "PHP",
+      "slug": "php",
+      "group": "backend",
+      "showInStack": true,
+      "order": 1
+    },
+    {
+      "id": 10,
+      "name": "Django",
+      "slug": "django",
+      "group": "backend",
+      "showInStack": true,
+      "order": 9
+    },
+    {
+      "id": 11,
+      "name": "Python",
+      "slug": "python",
+      "group": "backend",
+      "showInStack": true,
+      "order": 10
+    },
+    {
+      "id": 12,
+      "name": "Django Rest Framework",
+      "slug": "django-rest-framework",
+      "group": "backend",
+      "showInStack": true,
+      "order": 11
+    },
+    {
+      "id": 13,
+      "name": "Django Q",
+      "slug": "django-q",
+      "group": "backend",
+      "showInStack": true,
+      "order": 12
+    },
+    {
+      "id": 20,
+      "name": "Laravel Backpack",
+      "slug": "laravel-backpack",
+      "group": "backend",
+      "showInStack": true,
+      "order": 19
+    },
+    {
+      "id": 23,
+      "name": "Django Channel",
+      "slug": "django-channel",
+      "group": "backend",
+      "showInStack": true,
+      "order": 22
+    },
+    {
+      "id": 32,
+      "name": "Java",
+      "slug": "java",
+      "group": "backend",
+      "showInStack": true,
+      "order": 31
+    },
+    {
+      "id": 5,
+      "name": "MySQL",
+      "slug": "mysql",
+      "group": "data",
+      "showInStack": true,
+      "order": 4
+    },
+    {
+      "id": 3,
+      "name": "Vue.js",
+      "slug": "vue-js",
+      "group": "frontend",
+      "showInStack": true,
+      "order": 2
+    },
+    {
+      "id": 4,
+      "name": "TypeScript",
+      "slug": "typescript",
+      "group": "frontend",
+      "showInStack": true,
+      "order": 3
+    },
+    {
+      "id": 8,
+      "name": "Tailwind CSS",
+      "slug": "tailwind-css",
+      "group": "frontend",
+      "showInStack": true,
+      "order": 7
+    },
+    {
+      "id": 14,
+      "name": "React",
+      "slug": "react",
+      "group": "frontend",
+      "showInStack": true,
+      "order": 13
+    },
+    {
+      "id": 15,
+      "name": "Angular",
+      "slug": "angular",
+      "group": "frontend",
+      "showInStack": true,
+      "order": 14
+    },
+    {
+      "id": 16,
+      "name": "Vuex",
+      "slug": "vuex",
+      "group": "frontend",
+      "showInStack": true,
+      "order": 15
+    },
+    {
+      "id": 28,
+      "name": "Bootstrap",
+      "slug": "bootstrap",
+      "group": "frontend",
+      "showInStack": true,
+      "order": 27
+    },
+    {
+      "id": 33,
+      "name": "Vue",
+      "slug": "vue",
+      "group": "frontend",
+      "showInStack": true,
+      "order": 32
+    },
+    {
+      "id": 9,
+      "name": "Shopify",
+      "slug": "shopify",
+      "group": "integrations",
+      "showInStack": true,
+      "order": 8
+    },
+    {
+      "id": 17,
+      "name": "Stripe",
+      "slug": "stripe",
+      "group": "integrations",
+      "showInStack": true,
+      "order": 16
+    },
+    {
+      "id": 22,
+      "name": "Selenium",
+      "slug": "selenium",
+      "group": "integrations",
+      "showInStack": true,
+      "order": 21
+    },
+    {
+      "id": 24,
+      "name": "WebRTC",
+      "slug": "webrtc",
+      "group": "integrations",
+      "showInStack": true,
+      "order": 23
+    },
+    {
+      "id": 26,
+      "name": "Mailgun",
+      "slug": "mailgun",
+      "group": "integrations",
+      "showInStack": true,
+      "order": 25
+    },
+    {
+      "id": 27,
+      "name": "Paypal",
+      "slug": "paypal",
+      "group": "integrations",
+      "showInStack": true,
+      "order": 26
+    },
+    {
+      "id": 30,
+      "name": "Pusher",
+      "slug": "pusher",
+      "group": "integrations",
+      "showInStack": true,
+      "order": 29
+    },
+    {
+      "id": 31,
+      "name": "Google Map",
+      "slug": "google-map",
+      "group": "integrations",
+      "showInStack": true,
+      "order": 30
+    },
+    {
+      "id": 6,
+      "name": "Flutter",
+      "slug": "flutter",
+      "group": "mobile",
+      "showInStack": true,
+      "order": 5
+    },
+    {
+      "id": 7,
+      "name": "Dart",
+      "slug": "dart",
+      "group": "mobile",
+      "showInStack": true,
+      "order": 6
+    }
+  ],
+  "projects": [
+    {
+      "id": 13,
+      "name": "Dr Assistant Pro",
+      "slug": "dr-assistant-pro",
+      "tagline": "A pro software for prescription and apoointment mangement",
+      "summary": "Designed for doctors and medical diagnosis centre where many doctors are open chamber to visit the patient. By this software doctors can share their patient with each other, they an able to see the patient medical history such as prescriptions, medical report data, diagnosis status.",
+      "kind": "product",
+      "category": "other",
+      "role": "",
+      "experience": 1,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "CodeCanyon",
+      "technologies": [
+        "laravel",
+        "mysql",
+        "vue-js",
+        "bootstrap"
+      ],
+      "colorPrimary": "#0F766E",
+      "colorSecondary": "#5EEAD4",
+      "coverUrl": null,
+      "liveUrl": "http://dap-demo.bcmedico.com/",
+      "repoUrl": "",
+      "outcomes": [
+        {
+          "value": "28",
+          "label": "CodeCanyon sales"
+        }
+      ],
+      "stars": 0,
+      "isFeatured": true,
+      "isPublished": true,
+      "order": 1,
+      "sections": [
+        {
+          "id": 40,
+          "heading": "Introduction",
+          "body": "It's a Pro version of Doctor Assistant Software where Dr Assistant does not supports Multi Doctor here the Pro version in support Multiple doctors and administration.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 41,
+          "heading": "My Role & Responsibility",
+          "body": "It's one of my software that's i'm selling in envato , codecanyon.\nI've built it from the sketch to deployment. \n- I have done the database design\n- The front end design using scss\n- Role and permission management design \n- Write php based installer for non tech person to install this software to web server",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 42,
+          "heading": "Outcomes",
+          "body": "I've solved over 30 copy of it",
+          "imageUrl": null,
+          "order": 2
+        },
+        {
+          "id": 43,
+          "heading": "Features",
+          "body": "- **Multi Doctor**: It's support multiple doctors in a hood\n- **Administration**: It's support admin, assistant and moderator. the admin can control the operations of users.\n- **Patient Refer**: Doctor can refer the patient to another doctor with or without sharing their prescriptions\n- **Paper like Prescription**: Support paper like prescription so doctors don't need to spend time on learning curve\n- **Patient Portal**: Patient can register and track their medical history (no way to loss prescription any more)\n- **Appointment**: Patient / Doctors can create / cancel an Appointment by themself.\nthey can pick there suitable time by checking the available appointment calendar.\n- **Multi Language**: Support Multi Language, and admin can add new language by just couple of step.\n- **Prescription Template**: Prescription template can be use in real prescription to rapidly generate prescription.\n- **Reports**: Highly customize report generation which can be export in excel and pdf.\n- **SEO enable**: It has SEO enable SSR feature that can be use to rank the site in any Search Engine.",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 15,
+      "name": "Localrydes",
+      "slug": "localrydes",
+      "tagline": "Vienna based car reservation SaaS software",
+      "summary": "A Car reservation SaaS software which is build to make a bridge for the tourist who come across to Europe and looking for a reliable car reservation service by comparing the services, features the vehicle have and price. \n\nAlso it's support the car owner to put their own price by the service (where uber fix the price over the fleet).",
+      "kind": "client",
+      "category": "saas",
+      "role": "",
+      "experience": 5,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "laravel",
+        "mysql",
+        "vue-js",
+        "stripe",
+        "google-map"
+      ],
+      "colorPrimary": "#3730A3",
+      "colorSecondary": "#A5B4FC",
+      "coverUrl": null,
+      "liveUrl": "https://localrydes.com/",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": true,
+      "isPublished": true,
+      "order": 2,
+      "sections": [
+        {
+          "id": 48,
+          "heading": "Introduction",
+          "body": "It was my first ever remote job.\nI was joined as a Team Lead and i have build this software from the sketch to finish with an wonderful small team.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 49,
+          "heading": "My Role",
+          "body": "As a team lead,\nMy responsibility was to talk to the project owner the CEO of the company to get the project details, after then i split the requirements into tasks and put the task into jira. \n\nThe conversation was happened twice in a week, the first conversation was for task/features and second conversation was for the update / progress upon the features.",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 50,
+          "heading": "What have i achieved",
+          "body": "As my boss was come to me with 50% of idea so after implementing some of the features it's getting change almost every week after showing the outcomes to him. \n\nSo i learned Agile Methodologies to handle the tasks, which is boost up my team and we can make the thing done. We have lunched the software in one year.",
+          "imageUrl": null,
+          "order": 2
+        },
+        {
+          "id": 51,
+          "heading": "Features",
+          "body": "- **City Tour**: City Tour\n- **Airport Transfer**: Airport Transfer\n- **Chauffeur Service**: Chauffeur Service\n- **Hourly & Daily Disposal**: Hourly & Daily Disposal\n- **SaaS**: It's a software as a service for car owner who can register their car by their price not the platform price.\n- **Currency Converter**: The system support several currency by currency converter api\n- **Multi Language**: Support multi language in entire website and in email as well.\n- **Stripe Connect**: We have used Stripe Connect Api for marketplace payment to disburse payment between the localrydes and localrydes partners (who registered the fleet)",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 12,
+      "name": "Restulator",
+      "slug": "restulator",
+      "tagline": "A complete Restaurant management  system which live kitchen",
+      "summary": "Inspired by a local kitchen and converted their kitchen from paper to digital. previously they use paper to take the order by the waiter and send it to kitchen. \nAfter this software the kitchen automatically get instant notification that they have a dish to cook.\nAlso it's notified the waiter that the dish is cooked and ready to deliver to the table.",
+      "kind": "product",
+      "category": "other",
+      "role": "",
+      "experience": 1,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "CodeCanyon",
+      "technologies": [
+        "laravel",
+        "vue-js",
+        "pusher"
+      ],
+      "colorPrimary": "#B45309",
+      "colorSecondary": "#FCD34D",
+      "coverUrl": null,
+      "liveUrl": "http://restulator.binarycastle.net/",
+      "repoUrl": "",
+      "outcomes": [
+        {
+          "value": "97",
+          "label": "CodeCanyon sales"
+        }
+      ],
+      "stars": 0,
+      "isFeatured": true,
+      "isPublished": true,
+      "order": 3,
+      "sections": [
+        {
+          "id": 37,
+          "heading": "Intro",
+          "body": "I built this software at 2017 and updated it till 2018,\nIt was my first software where i use Laravel Broadcasting and Pusher.\nI've learnt Private Channel and Channel Authentication for this project.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 38,
+          "heading": "My Role & Responsibilities",
+          "body": "This project has been done by me as a solo developer form Backend to Frontend. \nI've designed the database first then started the backend part first to achieve the gole in time. \nThings i've done in order\n\n- Designed the database \n- Implemented Laravel Broadcasting and Pusher Api\n- Develop entire application by all my own\n- Deploy the software in cPanel\n- Keep maintain and supported to the sold items",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 39,
+          "heading": "Features",
+          "body": "- **Easy to install**: It has a build in php installer for non tech person to install in web server.\n- **Live Kitchen**: Real time dish management between waiter, admin and kitchen so everyone know the state of the dish.\n- **Inventory**: Stock and Inventory management system for Restaurant of Restaurant's way.\n- **Dish Management**: Dish with recipe, price, image and dish type.\n- **Order Management**: Waiter submit the order to admin for approve, approved order goes to kitchen screen to cook.\n- **Kitchen Management**: Manage kitchen to whom can cook, whom to change the status of dish.\n- **Waiter Management**: Allocate waiter by table to determine which waiter will be at which table.\n- **Income report**: Calculate income by number of paid sell\n- **Expense Report**: Generate from the stock and date\n- **Dish Report**: Weekly and Yearly Dish report to change the order or Dish and mark which dish is popular.\n- **Waiter Report**: Helps to identify  the best waiter  by the report.\n- **Kitchen Report**: Exportable kitchen report to improve kitchen performance",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 8,
+      "name": "Django Job Board",
+      "slug": "django-job-board",
+      "tagline": "Automatic Job Circular and Recruitment System in Django and Django Rest Framework",
+      "summary": "An open source collaboration on Python, Django. This job board is not just a place where you can how the available vacancies but also you can manage the applicant. \nIt has assessment module to find the best candidate by MCQ, Coding Challenge and Viva. \nYou can create your own assessment to sort your best candidate",
+      "kind": "client",
+      "category": "other",
+      "role": "",
+      "experience": 3,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "django",
+        "django-rest-framework",
+        "django-q",
+        "mysql",
+        "vue-js"
+      ],
+      "colorPrimary": "#166534",
+      "colorSecondary": "#86EFAC",
+      "coverUrl": null,
+      "liveUrl": "https://job.mediusware.com/",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": true,
+      "isPublished": true,
+      "order": 4,
+      "sections": [
+        {
+          "id": 25,
+          "heading": "Introduction",
+          "body": "Started this project to help the HR for remind the candidates that they have an assessment nearby. \nThis project started under Mediusware Ltd. then it's turn into community support and get Open Source.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 26,
+          "heading": "My Role",
+          "body": "I was the solo developer to plan, design and develop this entire application. \nInitially it was part of the Mediusware HR then it's became a part of Open Source Community. \nMy role was \n- Plan\n- Design the Database\n- Implemented Django Admin\n- implemented Django Rest framework to Develop APIs\n- Implemented Swagger UI for REST API documentation\n- Pack into PyPIP to enable others to use it in there django application",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 27,
+          "heading": "Features",
+          "body": "- **MCQ Assessment**: \n- **Coding Challenge**: \n- **Reminder Mail**: \n- **SMS Reminder**: \n- **Auto email after pass**: \n- **Enable Next Step Once Pass**: ",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 1,
+      "name": "XZIT - Social",
+      "slug": "xzit-social",
+      "tagline": "Canada based social media platform startup",
+      "summary": "A convenient app is designed to help you get the most out of your city. Whether you're looking for a great deal, planning a night out or just looking for something new to do, XZIT mobile app is your one-stop-experience.\n\nIt's free to download and use, so you can always stay up-to-date on what's going on with your people and plan the next outing.",
+      "kind": "client",
+      "category": "other",
+      "role": "",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "django",
+        "django-rest-framework",
+        "django-q",
+        "google-auth",
+        "facebook-graph"
+      ],
+      "colorPrimary": "#9D174D",
+      "colorSecondary": "#F9A8D4",
+      "coverUrl": null,
+      "liveUrl": "https://xzitserv.xyz/api-doc/",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 10,
+      "sections": [
+        {
+          "id": 1,
+          "heading": "The History",
+          "body": "Previously this app was build in Laravel. It has very few feature on that time. \nClient comes to me to convert this application in Django and add more feature (he was a big fan of python). \n\nI Started with Social Auth and following the old bd so i can keep as much data as possible because the system has some active user already.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 2,
+          "heading": "My Role & Responsibilities",
+          "body": "Their Focus was Mobile App First approach and i've been hired as Django Backend Developer to Build and Provide APIs that will use for Mobile App. \n\nI started a new fresh project with Django, Django Rest Framework and\n- Build Basic Auth\n- Implemented Social Auth Using Django All Auth plugin\n- Implemented Swager UI for API Documentation\n- Implemented Live Chat Module using PyWebSocket\n- DB migration from Laravel to Django\n- DB modification for new features",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 3,
+          "heading": "Outcomes",
+          "body": "It was took three month to convert the whole application from Laravel to Django\nAfter while implemented new features such as Live Chat, Social Auth and many more.",
+          "imageUrl": null,
+          "order": 2
+        },
+        {
+          "id": 4,
+          "heading": "Deployment",
+          "body": "I used Github Action for CI/CD, \nFor local developed i used Docker.\n\nCurrently it's deployed at Digital Ocean Droplet",
+          "imageUrl": null,
+          "order": 3
+        },
+        {
+          "id": 5,
+          "heading": "Features",
+          "body": "- **Advertisement**: People can boost their business or event\n- **Instant Messaging**: People can chat with each other\n- **Social Auth**: Social auth helps the user a seamless auth without writing email and password and remembering credentials\n- **Merchant**: Merchant panel for Business people\n- **Posts**: Just like facebook post\n- **Stories**: Just like Facebook or Youtube Stories (short time post)\n- **Events & Invitations**: People can create event and reserve hotel/restaurant for it.\n- **Admin Panel**: Customise  Django Admin for flexible and super admin access\n- **OTP & 2FA**: One time password for two factor authentication.\n- **Hotel/ Restaurant Reservation**: Hotel / Restaurant Reservation for an event or invitation for a merchant",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 2,
+      "name": "Amplify",
+      "slug": "amplify",
+      "tagline": "Multi theming e-commerce platform",
+      "summary": "It's a Multi Theming E-Commerce Platform which is behave like a CMS (i.e: Magento) but it's very much light weight then any CMS that currently exist. \n\nThe system is developed for EasyAsk Search (an UK based search engine provider just like Algolia & Elastic Search).",
+      "kind": "client",
+      "category": "ecommerce",
+      "role": "",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "laravel",
+        "laravel-backpack",
+        "vue-js",
+        "stripe",
+        "easyask-search-api"
+      ],
+      "colorPrimary": "#1E40AF",
+      "colorSecondary": "#93C5FD",
+      "coverUrl": null,
+      "liveUrl": "http://18.209.122.163/",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 11,
+      "sections": [
+        {
+          "id": 6,
+          "heading": "History",
+          "body": "The client fast came to build a Magento Product Search Plugin for their clients who choice EasyAsk search for their E-Commerce Search Engine and Magento for E-Commerce Website. \n\nUnfortunately after occupied by Adobe they removed and prevent all other search engine for product search in Magento except Elastic Search.\n\nAfter that EasyAsk decided to build an E-Commerce which must need to be support multiple theme so they can provide a complete e-commerce solution to their clients.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 7,
+          "heading": "Research & Development",
+          "body": "Initially EasyAsk was is very hurry coz they were thought they are running back in e-commerce business. \nThey asked for a rapid development and ask me to find a better tool to reduce our CRUDing time and spend time on the main part of the application.\n\nAfter several days of R&D i found Laravel Backpack is very ideal to build this e-commerce in very significant amount of time. Because Backpack taking all the responsibilities to admin ui and CRUD operation.",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 8,
+          "heading": "My Responsibilities",
+          "body": "I Got a small team to build this application and as a Team lead my Responsibilities was\n- Do all kind of Research for the Amplify\n- Find the cost effective and Flexible solution \n- Talking to the EasyAsk Management and EasyAsk's client's to get their requirements \n- Building Theme for EasyAsk's clients\n- Maintain LAMP stack server (mostly valet rest are in AWS)\n- Writing widget if new requirement comes\n- Writing plugins if client want any\n- Guided Team to do code and give them tasks after client's requirements\n- Log tracking using Slack\n- Server Monitoring",
+          "imageUrl": null,
+          "order": 2
+        },
+        {
+          "id": 9,
+          "heading": "Features",
+          "body": "- **Multi theming**: Support Multi Theme\n- **Interactive Admin Panel**: Highly Flexible and Interactive Admin Panel for handling complex user interaction.\n- **Widget Based**: The white website is based on widget and widgets are kind of same as wordpress widget\n- **Plugin Support**: It's support plugins which can be develop by other developer (under development)\n- **EasyAsk Search**: Using EasyAsk Search as it's primary Search Engine\n- **Laravel Valet**: Maintaining CI/CD using Laravel Valet\n- **Ideal for B2B & B2C**: Ideal for B2B business and B2C business",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 3,
+      "name": "Web Crawling & Screenshot",
+      "slug": "web-crawling-screenshot",
+      "tagline": "MultiSite data crawling and Screenshot",
+      "summary": "will write later",
+      "kind": "client",
+      "category": "other",
+      "role": "",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "python",
+        "selenium"
+      ],
+      "colorPrimary": "#7C2D12",
+      "colorSecondary": "#FDBA74",
+      "coverUrl": null,
+      "liveUrl": "https://github.com/kmrifat/py_selenium_ss_taker",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 12,
+      "sections": [
+        {
+          "id": 10,
+          "heading": "Desccription",
+          "body": "Hello world",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 11,
+          "heading": "Features",
+          "body": "- **Feature One**: will write later",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 4,
+      "name": "Drug Crawling",
+      "slug": "drug-crawling",
+      "tagline": "Crawling drugs data from a medicine website in python & selenium",
+      "summary": "It was one of my Laravel Project where i needed to store or load some drugs for a demo view.",
+      "kind": "client",
+      "category": "other",
+      "role": "",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "python",
+        "selenium"
+      ],
+      "colorPrimary": "#4C1D95",
+      "colorSecondary": "#C4B5FD",
+      "coverUrl": null,
+      "liveUrl": "https://github.com/kmrifat/web_crawling_py_sel",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 13,
+      "sections": [
+        {
+          "id": 12,
+          "heading": "History & Uses",
+          "body": "For some of local clients from BD were looking for all drugs that are available in Bangladesh and put down in their database. \nThey want it because they don't have enough time to copy and paste drug from this medex.com site. \n\nI've started it for full-fill their requirement and i also use the drug list in several different projects.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 13,
+          "heading": "Features",
+          "body": "- **Crawling Pharmaceuticals**: It's call all the Pharmaceuticals form medex.com.bd\n- **Drug Crawling**: It's crawl all companies drugs after crawling the company list.\n- **CSV & SQL**: While crawling it also store the data in MySQL and CSV",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 5,
+      "name": "SB Form",
+      "slug": "sb-form",
+      "tagline": "Dynamic form builder for Vue.js v3",
+      "summary": "Started this open source package to prevent rewriting same code for generating form again and again.\nInitially i was using it inside my personal packages after while i made it open source so other dev can increase their development performance.",
+      "kind": "client",
+      "category": "other",
+      "role": "",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "vue-js"
+      ],
+      "colorPrimary": "#134E4A",
+      "colorSecondary": "#99F6E4",
+      "coverUrl": null,
+      "liveUrl": "https://github.com/kmrifat/sb-form",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 14,
+      "sections": [
+        {
+          "id": 14,
+          "heading": "Brief History",
+          "body": "Started for my person problem solve\nthen i open it in open source community. \nIt has advance feature such as chunk file update what is not available in most of the form builder.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 15,
+          "heading": "Outcomes",
+          "body": "After this package i can able to build application in very good manner of time as because i don't need to write any html code to generate form. Plus it's helps to build my application in significant less build size.",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 16,
+          "heading": "Features",
+          "body": "- **Basic Fields**: Basic input fields such as input, password, select field\n- **Axios support**: Support Axios in first phase\n- **File Manager**: In build file manager to upload and manage files\n- **lazy select**: Select field support lazy loading via api and it's also support on scroll pagination.\n- **Multi Select**: Customise MultiSelect Two box type multi-select\n- **Preloaded Data**: Axios based preloaded support for update from\n- **Proges bar**: build in progress bar which is interact on form behaviour\n- **Validation Support**: Service Side form Validation Support",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 6,
+      "name": "Audio & Video Calling Software",
+      "slug": "audio-video-calling-software",
+      "tagline": "Audio and video calling application in django",
+      "summary": "An Open Source Contribution for Python and Django. Initially i started it as test basis to learn WebRTC then i go further to implement in inside Django.",
+      "kind": "client",
+      "category": "other",
+      "role": "",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "django",
+        "django-rest-framework",
+        "django-channel",
+        "webrtc"
+      ],
+      "colorPrimary": "#374151",
+      "colorSecondary": "#D1D5DB",
+      "coverUrl": null,
+      "liveUrl": "https://github.com/kmrifat/django_chat",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 15,
+      "sections": [
+        {
+          "id": 17,
+          "heading": "Introduction",
+          "body": "I started learning WebRTC to end 2 end communication for video streaming.\nThen i started implementing it inside Django with Django Channel for WebSocket support.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 18,
+          "heading": "Outcomes",
+          "body": "I got a Open Source licence from Jetbrain after submitting this project as my wonderful collaboration, what i'm using for more open source contribution",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 19,
+          "heading": "Features",
+          "body": "- **Live chat**: \n- **1 to 1 Video Call**: \n- **Message Notification**: \n- **Calling Notificaiton**: \n- **Enable Disable Audio / Video**: \n- **Open Source**: ",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 7,
+      "name": "HRM",
+      "slug": "hrm",
+      "tagline": "A Complete Human Resource Management  System in Django",
+      "summary": "A complete ERP solution for Outsource base IT company. \nIt's support the company to hire people and seamless employee payroll and hassle free  management  to get more project and client to grow the business. \n\nThe in build job board does the hiring and hr does the payroll and salary sheet on time.",
+      "kind": "client",
+      "category": "other",
+      "role": "",
+      "experience": 3,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "django",
+        "mysql",
+        "sms-api",
+        "mailgun"
+      ],
+      "colorPrimary": "#9D174D",
+      "colorSecondary": "#F9A8D4",
+      "coverUrl": null,
+      "liveUrl": "https://kmrifat.binarycastle.net/admin/portfolio/project/add/",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 16,
+      "sections": [
+        {
+          "id": 20,
+          "heading": "Introduction",
+          "body": "Plan was to build something for a rapidly growing IT company to smooth hiring process, payroll , increment , taxation, and all the other HR staff can be done without a person rather then it should be run automatically 24/7.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 21,
+          "heading": "My Role & Responsibility",
+          "body": "The company have some confidential intel’s that why don't like to share without anyone then me, \nSo i was the only dev who did all of this all alone. \nit was took near 8 month to finish and i did not focus on the UI, so i picked Django Admin to fast forward development. \n\nI have done\n- Database design\n- Django admin Customization to get appropriate outcomes that the company wants\n- Implement Job board for auto Hire \n- Implement Django Q for message queuing and schedule management \n- Manage LAMP stack in Digital Ocean Droplet\n- Deployment \n- Implement CI/CD using github action\n- Implement Factory Boy for Data seed\n- Query optimisation \n- Printable Report Generation\n- Advance Permission management  such as a user can only able to edit a particular row only in three days from the created date",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 22,
+          "heading": "Outcomes",
+          "body": "Before this software the company has more then 4 HR, one was the HR head three of them was JR.\nAfter this system there is only one HR who is just operating the system and maintain calling.",
+          "imageUrl": null,
+          "order": 2
+        },
+        {
+          "id": 23,
+          "heading": "Deployment",
+          "body": "I used Github Action for CI/CD and it's been deployed in Digital Ocean in LAMP Stack",
+          "imageUrl": null,
+          "order": 3
+        },
+        {
+          "id": 24,
+          "heading": "Features",
+          "body": "- **Job Board**: \n- **Salary Sheet**: \n- **Employee Management**: \n- **Compliance**: \n- **Project Management**: \n- **Employee Skill Management**: \n- **Loan Management**: \n- **Payroll**: \n- **Bonus Management**: \n- **Profit Share**: \n- **Leave Management**: \n- **Overtime Management**: \n- **Tax Management**: ",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 9,
+      "name": "TripleChoice",
+      "slug": "triplechoice",
+      "tagline": "Customize Mechanical Product in Django and DRF",
+      "summary": "The idea was to build a solution for mechanical students who like to build staff in their way for their research project or passion. \nThe person behind this project is an American Researcher who has published many books on Mechanical Engineering.",
+      "kind": "client",
+      "category": "ecommerce",
+      "role": "",
+      "experience": 3,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "django",
+        "django-rest-framework",
+        "django-q",
+        "paypal"
+      ],
+      "colorPrimary": "#7C2D12",
+      "colorSecondary": "#FDBA74",
+      "coverUrl": null,
+      "liveUrl": "http://triplechoice.com/",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 18,
+      "sections": [
+        {
+          "id": 28,
+          "heading": "Introduction",
+          "body": "This project is bridge between the the mechanical product manufacturer and researcher where the researcher can compare the price by asking quotation by given dimension of a mechanical component. \n\nIt's also support to fix any mechanical error on the provided mechanical component design.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 29,
+          "heading": "My Role & Responsibilities",
+          "body": "It was a MVP so we decided keep the Django admin at the first phase,\nBut while we started  we found that we cannot use the default Django Admin. \nWe i use webpack and vue.js to make highly interactive Pages inside Django admin. \nI had a team to built this system and i have done the role down bellow \n\n- Design the database \n- Create project structure with pipenv and django-admin\n- Enable Vue inside Django using webpack \n- Guided the Front end guy to to implement the design using scss in django and django templat e\n- Created API using Django Rest Framework\n- Customise Customer Authentication",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 30,
+          "heading": "Features",
+          "body": "- **Customisable Product**: \n- **Customer Panel**: \n- **Moderator panel**: \n- **Admin**: \n- **Registered Supplier**: \n- **Non Registered Supplier**: \n- **Mailgun mailing**: \n- **SMS notification**: \n- **Customisable Role**: \n- **SEO Friendly E-Commerce**: \n- **Auto sort Supplier**: \n- **Mechanical Design Correction**: ",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 10,
+      "name": "xPOS",
+      "slug": "xpos",
+      "tagline": "Point of sale in Laravel",
+      "summary": "It a no plan software, but i found way too many request form github (where i releases many free desktop app). So i decided to make one.",
+      "kind": "product",
+      "category": "saas",
+      "role": "",
+      "experience": 1,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "CodeCanyon",
+      "technologies": [
+        "laravel",
+        "vue-js"
+      ],
+      "colorPrimary": "#4C1D95",
+      "colorSecondary": "#C4B5FD",
+      "coverUrl": null,
+      "liveUrl": "http://xpos.binarycastle.net/",
+      "repoUrl": "",
+      "outcomes": [
+        {
+          "value": "44",
+          "label": "CodeCanyon sales"
+        }
+      ],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 19,
+      "sections": [
+        {
+          "id": 31,
+          "heading": "Introduction",
+          "body": "This software has been made by me as a solo developer from sketch to finish. \nI have followed MVC and repository pattern to build this software.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 32,
+          "heading": "My Role & Responsibilities",
+          "body": "I have build it as a solo developer, so i have done\n- DB Design\n- Front end Job using Vue.js and jQuery\n- Backend Job using Laravel\n- Installer implementation\n- Finish and deploy",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 33,
+          "heading": "Features",
+          "body": "- **Easy Installer**: Easy installer for non tech person to install smoothly in web server\n- **Multi Outlat**: It's support Multiple Outlet with or without interconnection.\n- **QR code Order**: Customer can order item by scan a QR code of an Outlet\n- **Printable Report**: Easy to generate printable report to keep the lager\n- **Electronic report**: Excel report to data analysis\n- **Easy POS**: Super User Friendly UX for better POS experience",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 11,
+      "name": "CELT LMS",
+      "slug": "celt-lms",
+      "tagline": "Learning management system for CELT",
+      "summary": "CELT is a Azerbaijan base English Learning Coaching Centre who came to us to for a LMS in the period of COVID-19. \nI have build this solution with a small team of 4 member at Mediusware Ltd. It has Advance IELTS Online MCQ questioning such as Matching Video with text, dropdown questioning and many more.",
+      "kind": "client",
+      "category": "education",
+      "role": "",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "laravel",
+        "mysql",
+        "vue-js",
+        "bootstrap",
+        "braincert"
+      ],
+      "colorPrimary": "#134E4A",
+      "colorSecondary": "#99F6E4",
+      "coverUrl": null,
+      "liveUrl": "https://kmrifat.binarycastle.net/admin/portfolio/project/add/",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 20,
+      "sections": [
+        {
+          "id": 34,
+          "heading": "Introduction",
+          "body": "The product owner comes to us to start it because of COVID-19 for lockdown. To continue business in the education era they decided to manage their entire company in online. \nFirstly they was asking for an inbuilt live streaming  system but because of lack of time we had to move to braincert to handle the live streaming.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 35,
+          "heading": "My Role & Responsibilities",
+          "body": "I was leaded a small team of 4 member. My job was to communicate with the client and get the requirement from them, after then i split the requirement into task and distribute it with my team member. \n\nThe initial database design has been made by me, we have a dedicated front end guy here to do the front work but still i had to create the front end architecture with all the necessary tools such as Vue Router, Vuex and Metarial Vue Library.\n\nWe had to follow a very strict deadline because due to covid the client is counting losses. \nsome time we worked more then 8 hours a day to finish it in time. \n\nOur dead line was 4 month and we have made our first launch in 3 and half month. \nwe also provided APIs with sweager ui so our client can create native mobile up for them.\n\nIt was a happy ending.",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 36,
+          "heading": "Features",
+          "body": "- **Class Management**: Hello\n- **Online Exam**: \n- **Admission Management**: \n- **Payment & Due**: \n- **Live Class**: \n- **Teacher Panel**: \n- **Administration**: \n- **Accounts**: ",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 14,
+      "name": "JaadCar",
+      "slug": "jaadcar",
+      "tagline": "A car reservation software to manage JaadCar Internal Car Reservation what they manage in paper before.",
+      "summary": "JaadCar is a vienna based Car Reservation company. In this project i have made their ERP system on Car Reservation. In this software they can provide car price by various services such as Transfer Service, Daily Service and Chaffer Service. \n\nIt's also have feature called Price on Season which mean in the winter it's has less price on car reservation but in summer when tourist comes a lot it will automatically increases the reservation price.",
+      "kind": "client",
+      "category": "other",
+      "role": "",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "laravel",
+        "mysql",
+        "stripe"
+      ],
+      "colorPrimary": "#1E40AF",
+      "colorSecondary": "#93C5FD",
+      "coverUrl": null,
+      "liveUrl": "https://www.jaadcar.com/car-rental/",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 23,
+      "sections": [
+        {
+          "id": 44,
+          "heading": "Introduction",
+          "body": "I was my first ever car reservation ERP that i made with a very tiny team (total 3 member). \nI've started it at 2018 and it was took six month to complete entire staff from start to finish.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 45,
+          "heading": "Role & Responsibilities",
+          "body": "I was leaded a three person team, \nwhere i was responsible to \n- Communicate with jaadcar management to get their requirements \n- Split the requirements into task\n- Distribute the task to my team mates\n- Write and solve complex logic\n- Write features testing using phpunit and laravel test package \n- Create server environment and deploy in server (LAMP stack)",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 46,
+          "heading": "Outcomes",
+          "body": "Before this project i had no idea bout car and tourism in Europe. After this project i knew many staff about tourism in Europe. \nI also solved many complex query as the car price was dynamically allocated by the jaadcar corporation, so i had to do relational and db side calculation to produce right amount of correct data.",
+          "imageUrl": null,
+          "order": 2
+        },
+        {
+          "id": 47,
+          "heading": "Features",
+          "body": "- **Transfer Service**: Just like Uber, you can put your current location and destination to make a transfer.\n- **Chauffeur Service**: It's a rental service which driver\n- **Rental Service**: You can rent a car for daily or hourly basis.\n- **Stripe Payment**: Stripe payment made the payment easy\n- **Season wise price**: The jaddcar corporation can set price by season (i.e: Summer, Spring & Winter)\n- **Insurance**: Support full coverage and half coverage car insurance\n- **Paper Work**: All paper work is Digital, such as car previously damaged or not if damages at where it was damaged.\n- **Chauffeur Panel**: Chauffeur has a separate channel, where they can get notified about the reservation and how much they earned.",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 16,
+      "name": "Dr Assistant",
+      "slug": "dr-assistant",
+      "tagline": "Patient and Prescription Management System in Laravel",
+      "summary": "Designed for doctors, who like to change the habit of writing prescriptions from paper to digital but don't like to stuck in learning curve. \n\nWriting prescription in this software will give you the same feeling as you written in paper and pen.",
+      "kind": "product",
+      "category": "other",
+      "role": "",
+      "experience": 1,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "CodeCanyon",
+      "technologies": [
+        "laravel",
+        "mysql",
+        "vue-js"
+      ],
+      "colorPrimary": "#4C1D95",
+      "colorSecondary": "#C4B5FD",
+      "coverUrl": null,
+      "liveUrl": "http://preview.codecanyon.net/item/drassistant-patient-and-prescription-management-system-in-laravel/full_screen_preview/20260606?_ga=2.132501646.1872835142.1663434602-1569593439.1655694040",
+      "repoUrl": "",
+      "outcomes": [
+        {
+          "value": "104",
+          "label": "CodeCanyon sales"
+        }
+      ],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 25,
+      "sections": [
+        {
+          "id": 52,
+          "heading": "Introduction",
+          "body": "I've started this project almost five years ago, and it was my first ever project that i build with Laravel.\nI was inspired by a local doctor who eagerly liked to have a prescription writing software so he can keep track of his written prescription, as because the patients oftenly forget to bring the old prescriptions on doctors appointment.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 53,
+          "heading": "Challenges",
+          "body": "As i was my first ever project.\nI was suffer with scheduling and appointment.\nstarting with complex Date Time thing was very difficult to me as a newbee.",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 54,
+          "heading": "Outcomes",
+          "body": "I started learning php date function, then found Laravel Carbon which is way more powerful and well documented. \n\nUsing Carbon Library makes my life easy to make the thing done.",
+          "imageUrl": null,
+          "order": 2
+        },
+        {
+          "id": 55,
+          "heading": "Conclusion",
+          "body": "Started it for the local doctors then standardised it for international version, the outcomes was pretty awesome. It my best selling application in codecanyon and i have so many Customization for several customers i have from envato market",
+          "imageUrl": null,
+          "order": 3
+        },
+        {
+          "id": 56,
+          "heading": "Features",
+          "body": "- **Easy Installation**: Build in UI based easy installer\n- **Doctor Website**: In Build Website for Doctor where doctor can show their appointment details\n- **Appointment**: in build Easy appointment and Scheduling System\n- **Medical History**: Doctor can keep patients medical history, such as medical files & prescriptions\n- **Easy Prescription**: Easy to write perspiration, where you can write or use previously written prescription in just a click\n- **Reports**: Nice Reporting on Appointments, Prescriptions, Drugs and many more",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 17,
+      "name": "StoreKeeper",
+      "slug": "storekeeper",
+      "tagline": "Inventory Menagement System in JavaFX, MySql",
+      "summary": "",
+      "kind": "open_source",
+      "category": "tooling",
+      "role": "Author",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "java"
+      ],
+      "colorPrimary": "#15171B",
+      "colorSecondary": "#9A9DA3",
+      "coverUrl": null,
+      "liveUrl": "",
+      "repoUrl": "https://github.com/kmrifat/StoreKeeper",
+      "outcomes": [],
+      "stars": 78,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 66,
+      "sections": [],
+      "screenshots": []
+    },
+    {
+      "id": 18,
+      "name": "django_chat",
+      "slug": "django-chat",
+      "tagline": "Real Time Chat and Video Calling Application in Django",
+      "summary": "",
+      "kind": "open_source",
+      "category": "tooling",
+      "role": "Author",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "vue"
+      ],
+      "colorPrimary": "#15171B",
+      "colorSecondary": "#9A9DA3",
+      "coverUrl": null,
+      "liveUrl": "",
+      "repoUrl": "https://github.com/kmrifat/django_chat",
+      "outcomes": [],
+      "stars": 70,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 67,
+      "sections": [],
+      "screenshots": []
+    },
+    {
+      "id": 19,
+      "name": "pywebview-vue-boilerplate",
+      "slug": "pywebview-vue-boilerplate",
+      "tagline": "",
+      "summary": "",
+      "kind": "open_source",
+      "category": "tooling",
+      "role": "Author",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "python"
+      ],
+      "colorPrimary": "#15171B",
+      "colorSecondary": "#9A9DA3",
+      "coverUrl": null,
+      "liveUrl": "",
+      "repoUrl": "https://github.com/kmrifat/pywebview-vue-boilerplate",
+      "outcomes": [],
+      "stars": 15,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 68,
+      "sections": [],
+      "screenshots": []
+    },
+    {
+      "id": 20,
+      "name": "page-builder",
+      "slug": "page-builder",
+      "tagline": "Vue page builder",
+      "summary": "",
+      "kind": "open_source",
+      "category": "tooling",
+      "role": "Author",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "vue"
+      ],
+      "colorPrimary": "#15171B",
+      "colorSecondary": "#9A9DA3",
+      "coverUrl": null,
+      "liveUrl": "",
+      "repoUrl": "https://github.com/binary-castle/page-builder",
+      "outcomes": [],
+      "stars": 4,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 69,
+      "sections": [],
+      "screenshots": []
+    },
+    {
+      "id": 21,
+      "name": "bc-ui-flutter",
+      "slug": "bc-ui-flutter",
+      "tagline": "Flutter UI kit for BinaryCastle",
+      "summary": "",
+      "kind": "open_source",
+      "category": "tooling",
+      "role": "Author",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "dart"
+      ],
+      "colorPrimary": "#15171B",
+      "colorSecondary": "#9A9DA3",
+      "coverUrl": null,
+      "liveUrl": "",
+      "repoUrl": "https://github.com/binary-castle/bc-ui-flutter",
+      "outcomes": [],
+      "stars": 2,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 70,
+      "sections": [],
+      "screenshots": []
+    },
+    {
+      "id": 22,
+      "name": "vue-html-editor",
+      "slug": "vue-html-editor",
+      "tagline": "A powerful and extensible HTML editor component for Vue 3 with plugin support.",
+      "summary": "",
+      "kind": "open_source",
+      "category": "tooling",
+      "role": "Author",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "vue"
+      ],
+      "colorPrimary": "#15171B",
+      "colorSecondary": "#9A9DA3",
+      "coverUrl": null,
+      "liveUrl": "",
+      "repoUrl": "https://github.com/binary-castle/vue-html-editor",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 71,
+      "sections": [],
+      "screenshots": []
+    }
+  ]
+}

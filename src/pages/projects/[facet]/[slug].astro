@@ -1,0 +1,17 @@
+---
+/**
+ * The 2025 facet landing pages (/projects/tech/django/ and friends). Their
+ * slugs are frozen in src/data/legacy-facets.json; each now lands on the work
+ * list.
+ */
+import type { GetStaticPaths } from 'astro';
+import Redirect from '../../../components/Redirect.astro';
+import legacy from '../../../data/legacy-facets.json';
+
+export const getStaticPaths = (() =>
+  Object.entries(legacy as Record<string, string[]>).flatMap(([facet, slugs]) =>
+    slugs.map((slug) => ({ params: { facet, slug } })),
+  )) satisfies GetStaticPaths;
+---
+
+<Redirect to="/projects/" />
