@@ -43,8 +43,8 @@
         "label": "years shipping software"
       },
       {
-        "value": "4",
-        "label": "AI products built"
+        "value": "6",
+        "label": "AI products built and live"
       },
       {
         "value": "4",
@@ -89,13 +89,13 @@
     },
     {
       "id": 1,
-      "title": "Founder",
+      "title": "Founder (solo studio)",
       "organization": "Binary Castle",
       "organizationUrl": "https://binarycastle.net/",
       "location": "",
       "startDate": "2017-07-01",
       "endDate": null,
-      "summary": "My own company, running since 2017 — the Envato products, client product work, a reusable Laravel and Vue platform stack, and an open-source Flutter design system.",
+      "summary": "My own studio since 2017, before BinaryCastle became a two-founder company: the Envato products, client product work, a reusable Laravel and Vue platform stack, and an open-source Flutter design system. The AI products are under my co-founder role above.",
       "highlights": [
         "The four commercial Envato products — Dr. Assistant, Dr. Assistant PRO, xPOS and Restulator — are built and supported under Binary Castle",
         "Dr Assistant Pro rebuilt as a SaaS, with a separate Laravel API and Vue frontend",
@@ -970,11 +970,15 @@
           "label": "open source"
         },
         {
+          "value": "25",
+          "label": "repositories and packages under the ghurijs org"
+        },
+        {
           "value": "2",
           "label": "products built on it"
         }
       ],
-      "stars": 0,
+      "stars": 1,
       "isFeatured": true,
       "isPublished": true,
       "order": 4,
@@ -1022,8 +1026,8 @@
           "label": "downloads today; the Flutter app also targets Windows, iOS and Android"
         },
         {
-          "value": "MCP",
-          "label": "AI agents use secrets only after you click Allow"
+          "value": "540+",
+          "label": "commits, released as v1.0.0 under Apache 2.0"
         }
       ],
       "stars": 0,
@@ -1094,24 +1098,43 @@
       "stars": 0,
       "isFeatured": false,
       "isPublished": true,
-      "order": 5,
+      "order": 6,
       "sections": [
         {
           "id": 73,
           "heading": "A full photoshoot from one product photo",
-          "body": "Merchants start from what they already have, a flat lay, a packshot or a mannequin shot, and OnShoot turns it into a photoshoot:\n\n- **On a model**, in a studio, a café, a street or the merchant's own location photo\n- **On its own**, against one of 21 backgrounds\n- **Matching sets**: the same model and place across several poses, so a product page looks like one shoot\n- **Beauty labels kept exactly as printed**, for skincare, makeup, fragrance, haircare, nails and body care\n\nIt works for clothing, caps, glasses, bags, shoes and socks as well as beauty products.",
-          "imageUrl": null,
+          "body": "Merchants start from what they already have, a flat lay, a packshot or a mannequin shot, and OnShoot turns it into a photoshoot:\r\n\r\n- **On a model**, in a studio, a café, a street or the merchant's own location photo\r\n- **On its own**, against one of 21 backgrounds\r\n- **Matching sets**: the same model and place across several poses, so a product page looks like one shoot\r\n- **Beauty labels kept exactly as printed**, for skincare, makeup, fragrance, haircare, nails and body care\r\n\r\nIt works for clothing, caps, glasses, bags, shoes and socks as well as beauty products.",
+          "imageUrl": "https://portfolio.binarycastle.net/media/projects/sections/onshoot-scenes.webp",
           "order": 0
         },
         {
           "id": 74,
           "heading": "Straight to the product page, in bulk",
-          "body": "- Runs in bulk across the merchant's Shopify catalogue\n- Checks every photo before keeping it, and refunds the credit when a photo fails\n- Publishes images to the product's media and writes the alt text automatically\n- Photos up to 4K on every plan, from a free tier of 5 photos a month to 300 on Pro\n- Available in 10 languages\n\nI built OnShoot at BinaryCastle as lead engineer, as an embedded Shopify app on the Shopify Admin API.",
-          "imageUrl": null,
+          "body": "- Runs in bulk across the merchant's Shopify catalogue\r\n- Checks every photo before keeping it, and refunds the credit when a photo fails\r\n- Publishes images to the product's media and writes the alt text automatically\r\n- Photos up to 4K on every plan, from a free tier of 5 photos a month to 300 on Pro\r\n- Available in 10 languages\r\n\r\nI built OnShoot at BinaryCastle as lead engineer, as an embedded Shopify app on the Shopify Admin API.",
+          "imageUrl": "https://portfolio.binarycastle.net/media/projects/sections/onshoot-canvas.webp",
           "order": 1
         }
       ],
-      "screenshots": []
+      "screenshots": [
+        {
+          "id": 1,
+          "imageUrl": "https://portfolio.binarycastle.net/media/projects/screens/onshoot-models.webp",
+          "caption": "",
+          "order": 0
+        },
+        {
+          "id": 2,
+          "imageUrl": "https://portfolio.binarycastle.net/media/projects/screens/onshoot-pairs.webp",
+          "caption": "",
+          "order": 0
+        },
+        {
+          "id": 3,
+          "imageUrl": "https://portfolio.binarycastle.net/media/projects/screens/onshoot-pricing.webp",
+          "caption": "",
+          "order": 0
+        }
+      ]
     },
     {
       "id": 29,
@@ -1161,19 +1184,32 @@
         {
           "id": 75,
           "heading": "One size, from a few questions",
-          "body": "MyFit adds a size guide and a fit quiz to the product page, with no theme code. Shoppers answer a few questions about their body and how they like clothes to fit, and the quiz checks the answers against the store's size chart and recommends one size.\n\n- Size charts per product, or one chart reused across similar items\n- Matches the theme's colours and fonts\n- Multiple languages, with metric and imperial units switched automatically\n- Analytics on quiz use for the merchant\n\nIt is rated 5.0 from 6 reviews on the Shopify App Store.",
-          "imageUrl": null,
+          "body": "MyFit adds a size guide and a fit quiz to the product page, with no theme code. Shoppers answer a few questions about their body and how they like clothes to fit, and the quiz checks the answers against the store's size chart and recommends one size.\r\n\r\n- Size charts per product, or one chart reused across similar items\r\n- Matches the theme's colours and fonts\r\n- Multiple languages, with metric and imperial units switched automatically\r\n- Analytics on quiz use for the merchant\r\n\r\nIt is rated 5.0 from 6 reviews on the Shopify App Store.",
+          "imageUrl": "https://portfolio.binarycastle.net/media/projects/sections/myfit-quiz.webp",
           "order": 0
         },
         {
           "id": 76,
           "heading": "My role",
-          "body": "I lead product and engineering on MyFit at RedCircle Digital, a three-person team working alongside AI agents.\n\n- Turn the owner's ideas into specs and ship them through an AI-agent workflow with Claude Code, with designs in Figma via the Figma MCP\n- Architecture for the next version: Hono and Prisma for the app, with a Django superadmin\n- Building an MCP server so merchants can manage MyFit from their AI assistant",
-          "imageUrl": null,
+          "body": "I lead product and engineering on MyFit at RedCircle Digital, a three-person team working alongside AI agents.\r\n\r\n- Turn the owner's ideas into specs and ship them through an AI-agent workflow with Claude Code, with designs in Figma via the Figma MCP\r\n- Architecture for the next version: Hono and Prisma for the app, with a Django superadmin\r\n- Building an MCP server so merchants can manage MyFit from their AI assistant",
+          "imageUrl": "https://portfolio.binarycastle.net/media/projects/sections/myfit-dashboard.webp",
           "order": 1
         }
       ],
-      "screenshots": []
+      "screenshots": [
+        {
+          "id": 4,
+          "imageUrl": "https://portfolio.binarycastle.net/media/projects/screens/myfit-languages.webp",
+          "caption": "",
+          "order": 0
+        },
+        {
+          "id": 5,
+          "imageUrl": "https://portfolio.binarycastle.net/media/projects/screens/myfit-quiz.webp",
+          "caption": "",
+          "order": 0
+        }
+      ]
     },
     {
       "id": 30,
@@ -1221,15 +1257,15 @@
         {
           "id": 77,
           "heading": "The right banner for every visitor",
-          "body": "CookieType shows each visitor the banner their privacy law asks for:\n\n- **Opt-in Accept / Reject** for GDPR and UK GDPR visitors\n- **\"Do not sell or share\"** for CCPA and the other US state laws, with an opt-out confirmation\n- Built for GDPR, UK GDPR, CCPA/CPRA, LGPD, PIPEDA, POPIA, APPI and more\n\nEvery choice syncs to Shopify's Customer Privacy API and to Google Consent Mode v2, and is kept as a consent record the merchant can filter and export to CSV for audits.",
-          "imageUrl": null,
+          "body": "CookieType shows each visitor the banner their privacy law asks for:\r\n\r\n- **Opt-in Accept / Reject** for GDPR and UK GDPR visitors\r\n- **\"Do not sell or share\"** for CCPA and the other US state laws, with an opt-out confirmation\r\n- Built for GDPR, UK GDPR, CCPA/CPRA, LGPD, PIPEDA, POPIA, APPI and more\r\n\r\nEvery choice syncs to Shopify's Customer Privacy API and to Google Consent Mode v2, and is kept as a consent record the merchant can filter and export to CSV for audits.",
+          "imageUrl": "https://portfolio.binarycastle.net/media/projects/sections/cookietype-banner.webp",
           "order": 0
         },
         {
           "id": 78,
           "heading": "Scanner, design and integrations",
-          "body": "- **Cookie scanner** that sorts the store's cookies into categories, on demand or on a daily or weekly schedule\n- **Live preview** of the banner on the store's own theme, with custom fonts, sizes, animations, multilingual text and a reopen button\n- **Integrations**: GA4, Google Ads, Tag Manager, Meta Pixel, TikTok Pixel, Klaviyo, Microsoft Clarity and UET, plus Global Privacy Control\n- Free plan with unlimited banner views; Pro at $4 a month\n\nI lead product and engineering on CookieType at RedCircle Digital. It is built Shopify-first, with the consent logic kept platform-agnostic so it can extend to Wix and WordPress.",
-          "imageUrl": null,
+          "body": "- **Cookie scanner** that sorts the store's cookies into categories, on demand or on a daily or weekly schedule\r\n- **Live preview** of the banner on the store's own theme, with custom fonts, sizes, animations, multilingual text and a reopen button\r\n- **Integrations**: GA4, Google Ads, Tag Manager, Meta Pixel, TikTok Pixel, Klaviyo, Microsoft Clarity and UET, plus Global Privacy Control\r\n- Free plan with unlimited banner views; Pro at $4 a month\r\n\r\nI lead product and engineering on CookieType at RedCircle Digital. It is built Shopify-first, with the consent logic kept platform-agnostic so it can extend to Wix and WordPress.",
+          "imageUrl": "https://portfolio.binarycastle.net/media/projects/sections/cookietype-scanner.webp",
           "order": 1
         }
       ],
@@ -1294,68 +1330,71 @@
       "screenshots": []
     },
     {
-      "id": 1,
-      "name": "XZIT - Social",
-      "slug": "xzit-social",
-      "tagline": "Canada based social media platform startup",
-      "summary": "A convenient app is designed to help you get the most out of your city. Whether you're looking for a great deal, planning a night out or just looking for something new to do, XZIT mobile app is your one-stop-experience.\n\nIt's free to download and use, so you can always stay up-to-date on what's going on with your people and plan the next outing.",
-      "kind": "client",
+      "id": 16,
+      "name": "Dr Assistant",
+      "slug": "dr-assistant",
+      "tagline": "Patient and Prescription Management System in Laravel",
+      "summary": "Designed for doctors, who like to change the habit of writing prescriptions from paper to digital but don't like to stuck in learning curve. \n\nWriting prescription in this software will give you the same feeling as you written in paper and pen.",
+      "kind": "product",
       "category": "other",
       "role": "",
-      "experience": null,
+      "experience": 1,
       "startDate": null,
       "endDate": null,
-      "periodLabel": "",
+      "periodLabel": "CodeCanyon",
       "technologies": [
-        "django",
-        "django-rest-framework",
-        "django-q",
-        "google-auth",
-        "facebook-graph"
+        "laravel",
+        "mysql",
+        "vue-js"
       ],
-      "colorPrimary": "#9D174D",
-      "colorSecondary": "#F9A8D4",
+      "colorPrimary": "#4C1D95",
+      "colorSecondary": "#C4B5FD",
       "coverUrl": null,
-      "liveUrl": "https://xzitserv.xyz/api-doc/",
+      "liveUrl": "http://preview.codecanyon.net/item/drassistant-patient-and-prescription-management-system-in-laravel/full_screen_preview/20260606?_ga=2.132501646.1872835142.1663434602-1569593439.1655694040",
       "repoUrl": "",
-      "outcomes": [],
+      "outcomes": [
+        {
+          "value": "104",
+          "label": "CodeCanyon sales"
+        }
+      ],
       "stars": 0,
       "isFeatured": false,
       "isPublished": true,
-      "order": 10,
+      "order": 9,
       "sections": [
         {
-          "id": 1,
-          "heading": "The History",
-          "body": "Previously this app was build in Laravel. It has very few feature on that time. \nClient comes to me to convert this application in Django and add more feature (he was a big fan of python). \n\nI Started with Social Auth and following the old bd so i can keep as much data as possible because the system has some active user already.",
+          "id": 52,
+          "heading": "Introduction",
+          "body": "I've started this project almost five years ago, and it was my first ever project that i build with Laravel.\nI was inspired by a local doctor who eagerly liked to have a prescription writing software so he can keep track of his written prescription, as because the patients oftenly forget to bring the old prescriptions on doctors appointment.",
           "imageUrl": null,
           "order": 0
         },
         {
-          "id": 2,
-          "heading": "My Role & Responsibilities",
-          "body": "Their Focus was Mobile App First approach and i've been hired as Django Backend Developer to Build and Provide APIs that will use for Mobile App. \n\nI started a new fresh project with Django, Django Rest Framework and\n- Build Basic Auth\n- Implemented Social Auth Using Django All Auth plugin\n- Implemented Swager UI for API Documentation\n- Implemented Live Chat Module using PyWebSocket\n- DB migration from Laravel to Django\n- DB modification for new features",
+          "id": 53,
+          "heading": "Challenges",
+          "body": "As i was my first ever project.\nI was suffer with scheduling and appointment.\nstarting with complex Date Time thing was very difficult to me as a newbee.",
           "imageUrl": null,
           "order": 1
         },
         {
-          "id": 3,
+          "id": 54,
           "heading": "Outcomes",
-          "body": "It was took three month to convert the whole application from Laravel to Django\nAfter while implemented new features such as Live Chat, Social Auth and many more.",
+          "body": "I started learning php date function, then found Laravel Carbon which is way more powerful and well documented. \n\nUsing Carbon Library makes my life easy to make the thing done.",
           "imageUrl": null,
           "order": 2
         },
         {
-          "id": 4,
-          "heading": "Deployment",
-          "body": "I used Github Action for CI/CD, \nFor local developed i used Docker.\n\nCurrently it's deployed at Digital Ocean Droplet",
+          "id": 55,
+          "heading": "Conclusion",
+          "body": "Started it for the local doctors then standardised it for international version, the outcomes was pretty awesome. It my best selling application in codecanyon and i have so many Customization for several customers i have from envato market",
           "imageUrl": null,
           "order": 3
         },
         {
-          "id": 5,
+          "id": 56,
           "heading": "Features",
-          "body": "- **Advertisement**: People can boost their business or event\n- **Instant Messaging**: People can chat with each other\n- **Social Auth**: Social auth helps the user a seamless auth without writing email and password and remembering credentials\n- **Merchant**: Merchant panel for Business people\n- **Posts**: Just like facebook post\n- **Stories**: Just like Facebook or Youtube Stories (short time post)\n- **Events & Invitations**: People can create event and reserve hotel/restaurant for it.\n- **Admin Panel**: Customise  Django Admin for flexible and super admin access\n- **OTP & 2FA**: One time password for two factor authentication.\n- **Hotel/ Restaurant Reservation**: Hotel / Restaurant Reservation for an event or invitation for a merchant",
+          "body": "- **Easy Installation**: Build in UI based easy installer\n- **Doctor Website**: In Build Website for Doctor where doctor can show their appointment details\n- **Appointment**: in build Easy appointment and Scheduling System\n- **Medical History**: Doctor can keep patients medical history, such as medical files & prescriptions\n- **Easy Prescription**: Easy to write perspiration, where you can write or use previously written prescription in just a click\n- **Reports**: Nice Reporting on Appointments, Prescriptions, Drugs and many more",
           "imageUrl": null,
           "order": 99
         }
@@ -1363,29 +1402,87 @@
       "screenshots": []
     },
     {
-      "id": 2,
-      "name": "Amplify",
-      "slug": "amplify",
-      "tagline": "Multi theming e-commerce platform",
-      "summary": "It's a Multi Theming E-Commerce Platform which is behave like a CMS (i.e: Magento) but it's very much light weight then any CMS that currently exist. \n\nThe system is developed for EasyAsk Search (an UK based search engine provider just like Algolia & Elastic Search).",
-      "kind": "client",
-      "category": "ecommerce",
+      "id": 12,
+      "name": "Restulator",
+      "slug": "restulator",
+      "tagline": "A complete Restaurant management  system which live kitchen",
+      "summary": "Inspired by a local kitchen and converted their kitchen from paper to digital. previously they use paper to take the order by the waiter and send it to kitchen. \nAfter this software the kitchen automatically get instant notification that they have a dish to cook.\nAlso it's notified the waiter that the dish is cooked and ready to deliver to the table.",
+      "kind": "product",
+      "category": "other",
       "role": "",
-      "experience": null,
+      "experience": 1,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "CodeCanyon",
+      "technologies": [
+        "laravel",
+        "vue-js",
+        "pusher"
+      ],
+      "colorPrimary": "#B45309",
+      "colorSecondary": "#FCD34D",
+      "coverUrl": null,
+      "liveUrl": "http://restulator.binarycastle.net/",
+      "repoUrl": "",
+      "outcomes": [
+        {
+          "value": "97",
+          "label": "CodeCanyon sales"
+        }
+      ],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 10,
+      "sections": [
+        {
+          "id": 37,
+          "heading": "Intro",
+          "body": "I built this software at 2017 and updated it till 2018,\nIt was my first software where i use Laravel Broadcasting and Pusher.\nI've learnt Private Channel and Channel Authentication for this project.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 38,
+          "heading": "My Role & Responsibilities",
+          "body": "This project has been done by me as a solo developer form Backend to Frontend. \nI've designed the database first then started the backend part first to achieve the gole in time. \nThings i've done in order\n\n- Designed the database \n- Implemented Laravel Broadcasting and Pusher Api\n- Develop entire application by all my own\n- Deploy the software in cPanel\n- Keep maintain and supported to the sold items",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 39,
+          "heading": "Features",
+          "body": "- **Easy to install**: It has a build in php installer for non tech person to install in web server.\n- **Live Kitchen**: Real time dish management between waiter, admin and kitchen so everyone know the state of the dish.\n- **Inventory**: Stock and Inventory management system for Restaurant of Restaurant's way.\n- **Dish Management**: Dish with recipe, price, image and dish type.\n- **Order Management**: Waiter submit the order to admin for approve, approved order goes to kitchen screen to cook.\n- **Kitchen Management**: Manage kitchen to whom can cook, whom to change the status of dish.\n- **Waiter Management**: Allocate waiter by table to determine which waiter will be at which table.\n- **Income report**: Calculate income by number of paid sell\n- **Expense Report**: Generate from the stock and date\n- **Dish Report**: Weekly and Yearly Dish report to change the order or Dish and mark which dish is popular.\n- **Waiter Report**: Helps to identify  the best waiter  by the report.\n- **Kitchen Report**: Exportable kitchen report to improve kitchen performance",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 15,
+      "name": "Localrydes",
+      "slug": "localrydes",
+      "tagline": "Vienna based car reservation SaaS software",
+      "summary": "A Car reservation SaaS software which is build to make a bridge for the tourist who come across to Europe and looking for a reliable car reservation service by comparing the services, features the vehicle have and price. \n\nAlso it's support the car owner to put their own price by the service (where uber fix the price over the fleet).",
+      "kind": "client",
+      "category": "saas",
+      "role": "",
+      "experience": 5,
       "startDate": null,
       "endDate": null,
       "periodLabel": "",
       "technologies": [
         "laravel",
-        "laravel-backpack",
+        "mysql",
         "vue-js",
         "stripe",
-        "easyask-search-api"
+        "google-map"
       ],
-      "colorPrimary": "#1E40AF",
-      "colorSecondary": "#93C5FD",
+      "colorPrimary": "#3730A3",
+      "colorSecondary": "#A5B4FC",
       "coverUrl": null,
-      "liveUrl": "http://18.209.122.163/",
+      "liveUrl": "https://localrydes.com/",
       "repoUrl": "",
       "outcomes": [],
       "stars": 0,
@@ -1394,30 +1491,30 @@
       "order": 11,
       "sections": [
         {
-          "id": 6,
-          "heading": "History",
-          "body": "The client fast came to build a Magento Product Search Plugin for their clients who choice EasyAsk search for their E-Commerce Search Engine and Magento for E-Commerce Website. \n\nUnfortunately after occupied by Adobe they removed and prevent all other search engine for product search in Magento except Elastic Search.\n\nAfter that EasyAsk decided to build an E-Commerce which must need to be support multiple theme so they can provide a complete e-commerce solution to their clients.",
+          "id": 48,
+          "heading": "Introduction",
+          "body": "It was my first ever remote job.\nI was joined as a Team Lead and i have build this software from the sketch to finish with an wonderful small team.",
           "imageUrl": null,
           "order": 0
         },
         {
-          "id": 7,
-          "heading": "Research & Development",
-          "body": "Initially EasyAsk was is very hurry coz they were thought they are running back in e-commerce business. \nThey asked for a rapid development and ask me to find a better tool to reduce our CRUDing time and spend time on the main part of the application.\n\nAfter several days of R&D i found Laravel Backpack is very ideal to build this e-commerce in very significant amount of time. Because Backpack taking all the responsibilities to admin ui and CRUD operation.",
+          "id": 49,
+          "heading": "My Role",
+          "body": "As a team lead,\nMy responsibility was to talk to the project owner the CEO of the company to get the project details, after then i split the requirements into tasks and put the task into jira. \n\nThe conversation was happened twice in a week, the first conversation was for task/features and second conversation was for the update / progress upon the features.",
           "imageUrl": null,
           "order": 1
         },
         {
-          "id": 8,
-          "heading": "My Responsibilities",
-          "body": "I Got a small team to build this application and as a Team lead my Responsibilities was\n- Do all kind of Research for the Amplify\n- Find the cost effective and Flexible solution \n- Talking to the EasyAsk Management and EasyAsk's client's to get their requirements \n- Building Theme for EasyAsk's clients\n- Maintain LAMP stack server (mostly valet rest are in AWS)\n- Writing widget if new requirement comes\n- Writing plugins if client want any\n- Guided Team to do code and give them tasks after client's requirements\n- Log tracking using Slack\n- Server Monitoring",
+          "id": 50,
+          "heading": "What have i achieved",
+          "body": "As my boss was come to me with 50% of idea so after implementing some of the features it's getting change almost every week after showing the outcomes to him. \n\nSo i learned Agile Methodologies to handle the tasks, which is boost up my team and we can make the thing done. We have lunched the software in one year.",
           "imageUrl": null,
           "order": 2
         },
         {
-          "id": 9,
+          "id": 51,
           "heading": "Features",
-          "body": "- **Multi theming**: Support Multi Theme\n- **Interactive Admin Panel**: Highly Flexible and Interactive Admin Panel for handling complex user interaction.\n- **Widget Based**: The white website is based on widget and widgets are kind of same as wordpress widget\n- **Plugin Support**: It's support plugins which can be develop by other developer (under development)\n- **EasyAsk Search**: Using EasyAsk Search as it's primary Search Engine\n- **Laravel Valet**: Maintaining CI/CD using Laravel Valet\n- **Ideal for B2B & B2C**: Ideal for B2B business and B2C business",
+          "body": "- **City Tour**: City Tour\n- **Airport Transfer**: Airport Transfer\n- **Chauffeur Service**: Chauffeur Service\n- **Hourly & Daily Disposal**: Hourly & Daily Disposal\n- **SaaS**: It's a software as a service for car owner who can register their car by their price not the platform price.\n- **Currency Converter**: The system support several currency by currency converter api\n- **Multi Language**: Support multi language in entire website and in email as well.\n- **Stripe Connect**: We have used Stripe Connect Api for marketplace payment to disburse payment between the localrydes and localrydes partners (who registered the fleet)",
           "imageUrl": null,
           "order": 99
         }
@@ -1425,89 +1522,56 @@
       "screenshots": []
     },
     {
-      "id": 3,
-      "name": "Web Crawling & Screenshot",
-      "slug": "web-crawling-screenshot",
-      "tagline": "MultiSite data crawling and Screenshot",
-      "summary": "will write later",
-      "kind": "client",
-      "category": "other",
+      "id": 10,
+      "name": "xPOS",
+      "slug": "xpos",
+      "tagline": "Point of sale in Laravel",
+      "summary": "It a no plan software, but i found way too many request form github (where i releases many free desktop app). So i decided to make one.",
+      "kind": "product",
+      "category": "saas",
       "role": "",
-      "experience": null,
+      "experience": 1,
       "startDate": null,
       "endDate": null,
-      "periodLabel": "",
+      "periodLabel": "CodeCanyon",
       "technologies": [
-        "python",
-        "selenium"
+        "laravel",
+        "vue-js"
       ],
-      "colorPrimary": "#7C2D12",
-      "colorSecondary": "#FDBA74",
+      "colorPrimary": "#4C1D95",
+      "colorSecondary": "#C4B5FD",
       "coverUrl": null,
-      "liveUrl": "https://github.com/kmrifat/py_selenium_ss_taker",
+      "liveUrl": "http://xpos.binarycastle.net/",
       "repoUrl": "",
-      "outcomes": [],
+      "outcomes": [
+        {
+          "value": "44",
+          "label": "CodeCanyon sales"
+        }
+      ],
       "stars": 0,
       "isFeatured": false,
       "isPublished": true,
       "order": 12,
       "sections": [
         {
-          "id": 10,
-          "heading": "Desccription",
-          "body": "Hello world",
+          "id": 31,
+          "heading": "Introduction",
+          "body": "This software has been made by me as a solo developer from sketch to finish. \nI have followed MVC and repository pattern to build this software.",
           "imageUrl": null,
           "order": 0
         },
         {
-          "id": 11,
-          "heading": "Features",
-          "body": "- **Feature One**: will write later",
+          "id": 32,
+          "heading": "My Role & Responsibilities",
+          "body": "I have build it as a solo developer, so i have done\n- DB Design\n- Front end Job using Vue.js and jQuery\n- Backend Job using Laravel\n- Installer implementation\n- Finish and deploy",
           "imageUrl": null,
-          "order": 99
-        }
-      ],
-      "screenshots": []
-    },
-    {
-      "id": 4,
-      "name": "Drug Crawling",
-      "slug": "drug-crawling",
-      "tagline": "Crawling drugs data from a medicine website in python & selenium",
-      "summary": "It was one of my Laravel Project where i needed to store or load some drugs for a demo view.",
-      "kind": "client",
-      "category": "other",
-      "role": "",
-      "experience": null,
-      "startDate": null,
-      "endDate": null,
-      "periodLabel": "",
-      "technologies": [
-        "python",
-        "selenium"
-      ],
-      "colorPrimary": "#4C1D95",
-      "colorSecondary": "#C4B5FD",
-      "coverUrl": null,
-      "liveUrl": "https://github.com/kmrifat/web_crawling_py_sel",
-      "repoUrl": "",
-      "outcomes": [],
-      "stars": 0,
-      "isFeatured": false,
-      "isPublished": true,
-      "order": 13,
-      "sections": [
-        {
-          "id": 12,
-          "heading": "History & Uses",
-          "body": "For some of local clients from BD were looking for all drugs that are available in Bangladesh and put down in their database. \nThey want it because they don't have enough time to copy and paste drug from this medex.com site. \n\nI've started it for full-fill their requirement and i also use the drug list in several different projects.",
-          "imageUrl": null,
-          "order": 0
+          "order": 1
         },
         {
-          "id": 13,
+          "id": 33,
           "heading": "Features",
-          "body": "- **Crawling Pharmaceuticals**: It's call all the Pharmaceuticals form medex.com.bd\n- **Drug Crawling**: It's crawl all companies drugs after crawling the company list.\n- **CSV & SQL**: While crawling it also store the data in MySQL and CSV",
+          "body": "- **Easy Installer**: Easy installer for non tech person to install smoothly in web server\n- **Multi Outlat**: It's support Multiple Outlet with or without interconnection.\n- **QR code Order**: Customer can order item by scan a QR code of an Outlet\n- **Printable Report**: Easy to generate printable report to keep the lager\n- **Electronic report**: Excel report to data analysis\n- **Easy POS**: Super User Friendly UX for better POS experience",
           "imageUrl": null,
           "order": 99
         }
@@ -1742,63 +1806,6 @@
       "screenshots": []
     },
     {
-      "id": 10,
-      "name": "xPOS",
-      "slug": "xpos",
-      "tagline": "Point of sale in Laravel",
-      "summary": "It a no plan software, but i found way too many request form github (where i releases many free desktop app). So i decided to make one.",
-      "kind": "product",
-      "category": "saas",
-      "role": "",
-      "experience": 1,
-      "startDate": null,
-      "endDate": null,
-      "periodLabel": "CodeCanyon",
-      "technologies": [
-        "laravel",
-        "vue-js"
-      ],
-      "colorPrimary": "#4C1D95",
-      "colorSecondary": "#C4B5FD",
-      "coverUrl": null,
-      "liveUrl": "http://xpos.binarycastle.net/",
-      "repoUrl": "",
-      "outcomes": [
-        {
-          "value": "44",
-          "label": "CodeCanyon sales"
-        }
-      ],
-      "stars": 0,
-      "isFeatured": false,
-      "isPublished": true,
-      "order": 19,
-      "sections": [
-        {
-          "id": 31,
-          "heading": "Introduction",
-          "body": "This software has been made by me as a solo developer from sketch to finish. \nI have followed MVC and repository pattern to build this software.",
-          "imageUrl": null,
-          "order": 0
-        },
-        {
-          "id": 32,
-          "heading": "My Role & Responsibilities",
-          "body": "I have build it as a solo developer, so i have done\n- DB Design\n- Front end Job using Vue.js and jQuery\n- Backend Job using Laravel\n- Installer implementation\n- Finish and deploy",
-          "imageUrl": null,
-          "order": 1
-        },
-        {
-          "id": 33,
-          "heading": "Features",
-          "body": "- **Easy Installer**: Easy installer for non tech person to install smoothly in web server\n- **Multi Outlat**: It's support Multiple Outlet with or without interconnection.\n- **QR code Order**: Customer can order item by scan a QR code of an Outlet\n- **Printable Report**: Easy to generate printable report to keep the lager\n- **Electronic report**: Excel report to data analysis\n- **Easy POS**: Super User Friendly UX for better POS experience",
-          "imageUrl": null,
-          "order": 99
-        }
-      ],
-      "screenshots": []
-    },
-    {
       "id": 11,
       "name": "CELT LMS",
       "slug": "celt-lms",
@@ -1913,126 +1920,6 @@
           "id": 43,
           "heading": "Features",
           "body": "- **Multi Doctor**: It's support multiple doctors in a hood\n- **Administration**: It's support admin, assistant and moderator. the admin can control the operations of users.\n- **Patient Refer**: Doctor can refer the patient to another doctor with or without sharing their prescriptions\n- **Paper like Prescription**: Support paper like prescription so doctors don't need to spend time on learning curve\n- **Patient Portal**: Patient can register and track their medical history (no way to loss prescription any more)\n- **Appointment**: Patient / Doctors can create / cancel an Appointment by themself.\nthey can pick there suitable time by checking the available appointment calendar.\n- **Multi Language**: Support Multi Language, and admin can add new language by just couple of step.\n- **Prescription Template**: Prescription template can be use in real prescription to rapidly generate prescription.\n- **Reports**: Highly customize report generation which can be export in excel and pdf.\n- **SEO enable**: It has SEO enable SSR feature that can be use to rank the site in any Search Engine.",
-          "imageUrl": null,
-          "order": 99
-        }
-      ],
-      "screenshots": []
-    },
-    {
-      "id": 15,
-      "name": "Localrydes",
-      "slug": "localrydes",
-      "tagline": "Vienna based car reservation SaaS software",
-      "summary": "A Car reservation SaaS software which is build to make a bridge for the tourist who come across to Europe and looking for a reliable car reservation service by comparing the services, features the vehicle have and price. \n\nAlso it's support the car owner to put their own price by the service (where uber fix the price over the fleet).",
-      "kind": "client",
-      "category": "saas",
-      "role": "",
-      "experience": 5,
-      "startDate": null,
-      "endDate": null,
-      "periodLabel": "",
-      "technologies": [
-        "laravel",
-        "mysql",
-        "vue-js",
-        "stripe",
-        "google-map"
-      ],
-      "colorPrimary": "#3730A3",
-      "colorSecondary": "#A5B4FC",
-      "coverUrl": null,
-      "liveUrl": "https://localrydes.com/",
-      "repoUrl": "",
-      "outcomes": [],
-      "stars": 0,
-      "isFeatured": false,
-      "isPublished": true,
-      "order": 21,
-      "sections": [
-        {
-          "id": 48,
-          "heading": "Introduction",
-          "body": "It was my first ever remote job.\nI was joined as a Team Lead and i have build this software from the sketch to finish with an wonderful small team.",
-          "imageUrl": null,
-          "order": 0
-        },
-        {
-          "id": 49,
-          "heading": "My Role",
-          "body": "As a team lead,\nMy responsibility was to talk to the project owner the CEO of the company to get the project details, after then i split the requirements into tasks and put the task into jira. \n\nThe conversation was happened twice in a week, the first conversation was for task/features and second conversation was for the update / progress upon the features.",
-          "imageUrl": null,
-          "order": 1
-        },
-        {
-          "id": 50,
-          "heading": "What have i achieved",
-          "body": "As my boss was come to me with 50% of idea so after implementing some of the features it's getting change almost every week after showing the outcomes to him. \n\nSo i learned Agile Methodologies to handle the tasks, which is boost up my team and we can make the thing done. We have lunched the software in one year.",
-          "imageUrl": null,
-          "order": 2
-        },
-        {
-          "id": 51,
-          "heading": "Features",
-          "body": "- **City Tour**: City Tour\n- **Airport Transfer**: Airport Transfer\n- **Chauffeur Service**: Chauffeur Service\n- **Hourly & Daily Disposal**: Hourly & Daily Disposal\n- **SaaS**: It's a software as a service for car owner who can register their car by their price not the platform price.\n- **Currency Converter**: The system support several currency by currency converter api\n- **Multi Language**: Support multi language in entire website and in email as well.\n- **Stripe Connect**: We have used Stripe Connect Api for marketplace payment to disburse payment between the localrydes and localrydes partners (who registered the fleet)",
-          "imageUrl": null,
-          "order": 99
-        }
-      ],
-      "screenshots": []
-    },
-    {
-      "id": 12,
-      "name": "Restulator",
-      "slug": "restulator",
-      "tagline": "A complete Restaurant management  system which live kitchen",
-      "summary": "Inspired by a local kitchen and converted their kitchen from paper to digital. previously they use paper to take the order by the waiter and send it to kitchen. \nAfter this software the kitchen automatically get instant notification that they have a dish to cook.\nAlso it's notified the waiter that the dish is cooked and ready to deliver to the table.",
-      "kind": "product",
-      "category": "other",
-      "role": "",
-      "experience": 1,
-      "startDate": null,
-      "endDate": null,
-      "periodLabel": "CodeCanyon",
-      "technologies": [
-        "laravel",
-        "vue-js",
-        "pusher"
-      ],
-      "colorPrimary": "#B45309",
-      "colorSecondary": "#FCD34D",
-      "coverUrl": null,
-      "liveUrl": "http://restulator.binarycastle.net/",
-      "repoUrl": "",
-      "outcomes": [
-        {
-          "value": "97",
-          "label": "CodeCanyon sales"
-        }
-      ],
-      "stars": 0,
-      "isFeatured": false,
-      "isPublished": true,
-      "order": 22,
-      "sections": [
-        {
-          "id": 37,
-          "heading": "Intro",
-          "body": "I built this software at 2017 and updated it till 2018,\nIt was my first software where i use Laravel Broadcasting and Pusher.\nI've learnt Private Channel and Channel Authentication for this project.",
-          "imageUrl": null,
-          "order": 0
-        },
-        {
-          "id": 38,
-          "heading": "My Role & Responsibilities",
-          "body": "This project has been done by me as a solo developer form Backend to Frontend. \nI've designed the database first then started the backend part first to achieve the gole in time. \nThings i've done in order\n\n- Designed the database \n- Implemented Laravel Broadcasting and Pusher Api\n- Develop entire application by all my own\n- Deploy the software in cPanel\n- Keep maintain and supported to the sold items",
-          "imageUrl": null,
-          "order": 1
-        },
-        {
-          "id": 39,
-          "heading": "Features",
-          "body": "- **Easy to install**: It has a build in php installer for non tech person to install in web server.\n- **Live Kitchen**: Real time dish management between waiter, admin and kitchen so everyone know the state of the dish.\n- **Inventory**: Stock and Inventory management system for Restaurant of Restaurant's way.\n- **Dish Management**: Dish with recipe, price, image and dish type.\n- **Order Management**: Waiter submit the order to admin for approve, approved order goes to kitchen screen to cook.\n- **Kitchen Management**: Manage kitchen to whom can cook, whom to change the status of dish.\n- **Waiter Management**: Allocate waiter by table to determine which waiter will be at which table.\n- **Income report**: Calculate income by number of paid sell\n- **Expense Report**: Generate from the stock and date\n- **Dish Report**: Weekly and Yearly Dish report to change the order or Dish and mark which dish is popular.\n- **Waiter Report**: Helps to identify  the best waiter  by the report.\n- **Kitchen Report**: Exportable kitchen report to improve kitchen performance",
           "imageUrl": null,
           "order": 99
         }
@@ -2155,71 +2042,220 @@
       "screenshots": []
     },
     {
-      "id": 16,
-      "name": "Dr Assistant",
-      "slug": "dr-assistant",
-      "tagline": "Patient and Prescription Management System in Laravel",
-      "summary": "Designed for doctors, who like to change the habit of writing prescriptions from paper to digital but don't like to stuck in learning curve. \n\nWriting prescription in this software will give you the same feeling as you written in paper and pen.",
-      "kind": "product",
+      "id": 1,
+      "name": "XZIT - Social",
+      "slug": "xzit-social",
+      "tagline": "Canada based social media platform startup",
+      "summary": "A convenient app is designed to help you get the most out of your city. Whether you're looking for a great deal, planning a night out or just looking for something new to do, XZIT mobile app is your one-stop-experience.\n\nIt's free to download and use, so you can always stay up-to-date on what's going on with your people and plan the next outing.",
+      "kind": "client",
       "category": "other",
       "role": "",
-      "experience": 1,
+      "experience": null,
       "startDate": null,
       "endDate": null,
-      "periodLabel": "CodeCanyon",
+      "periodLabel": "",
       "technologies": [
-        "laravel",
-        "mysql",
-        "vue-js"
+        "django",
+        "django-rest-framework",
+        "django-q",
+        "google-auth",
+        "facebook-graph"
       ],
-      "colorPrimary": "#4C1D95",
-      "colorSecondary": "#C4B5FD",
+      "colorPrimary": "#9D174D",
+      "colorSecondary": "#F9A8D4",
       "coverUrl": null,
-      "liveUrl": "http://preview.codecanyon.net/item/drassistant-patient-and-prescription-management-system-in-laravel/full_screen_preview/20260606?_ga=2.132501646.1872835142.1663434602-1569593439.1655694040",
+      "liveUrl": "https://xzitserv.xyz/api-doc/",
       "repoUrl": "",
-      "outcomes": [
-        {
-          "value": "104",
-          "label": "CodeCanyon sales"
-        }
-      ],
+      "outcomes": [],
       "stars": 0,
       "isFeatured": false,
       "isPublished": true,
-      "order": 25,
+      "order": 30,
       "sections": [
         {
-          "id": 52,
-          "heading": "Introduction",
-          "body": "I've started this project almost five years ago, and it was my first ever project that i build with Laravel.\nI was inspired by a local doctor who eagerly liked to have a prescription writing software so he can keep track of his written prescription, as because the patients oftenly forget to bring the old prescriptions on doctors appointment.",
+          "id": 1,
+          "heading": "The History",
+          "body": "Previously this app was build in Laravel. It has very few feature on that time. \nClient comes to me to convert this application in Django and add more feature (he was a big fan of python). \n\nI Started with Social Auth and following the old bd so i can keep as much data as possible because the system has some active user already.",
           "imageUrl": null,
           "order": 0
         },
         {
-          "id": 53,
-          "heading": "Challenges",
-          "body": "As i was my first ever project.\nI was suffer with scheduling and appointment.\nstarting with complex Date Time thing was very difficult to me as a newbee.",
+          "id": 2,
+          "heading": "My Role & Responsibilities",
+          "body": "Their Focus was Mobile App First approach and i've been hired as Django Backend Developer to Build and Provide APIs that will use for Mobile App. \n\nI started a new fresh project with Django, Django Rest Framework and\n- Build Basic Auth\n- Implemented Social Auth Using Django All Auth plugin\n- Implemented Swager UI for API Documentation\n- Implemented Live Chat Module using PyWebSocket\n- DB migration from Laravel to Django\n- DB modification for new features",
           "imageUrl": null,
           "order": 1
         },
         {
-          "id": 54,
+          "id": 3,
           "heading": "Outcomes",
-          "body": "I started learning php date function, then found Laravel Carbon which is way more powerful and well documented. \n\nUsing Carbon Library makes my life easy to make the thing done.",
+          "body": "It was took three month to convert the whole application from Laravel to Django\nAfter while implemented new features such as Live Chat, Social Auth and many more.",
           "imageUrl": null,
           "order": 2
         },
         {
-          "id": 55,
-          "heading": "Conclusion",
-          "body": "Started it for the local doctors then standardised it for international version, the outcomes was pretty awesome. It my best selling application in codecanyon and i have so many Customization for several customers i have from envato market",
+          "id": 4,
+          "heading": "Deployment",
+          "body": "I used Github Action for CI/CD, \nFor local developed i used Docker.\n\nCurrently it's deployed at Digital Ocean Droplet",
           "imageUrl": null,
           "order": 3
         },
         {
-          "id": 56,
+          "id": 5,
           "heading": "Features",
-          "body": "- **Easy Installation**: Build in UI based easy installer\n- **Doctor Website**: In Build Website for Doctor where doctor can show their appointment details\n- **Appointment**: in build Easy appointment and Scheduling System\n- **Medical History**: Doctor can keep patients medical history, such as medical files & prescriptions\n- **Easy Prescription**: Easy to write perspiration, where you can write or use previously written prescription in just a click\n- **Reports**: Nice Reporting on Appointments, Prescriptions, Drugs and many more",
+          "body": "- **Advertisement**: People can boost their business or event\n- **Instant Messaging**: People can chat with each other\n- **Social Auth**: Social auth helps the user a seamless auth without writing email and password and remembering credentials\n- **Merchant**: Merchant panel for Business people\n- **Posts**: Just like facebook post\n- **Stories**: Just like Facebook or Youtube Stories (short time post)\n- **Events & Invitations**: People can create event and reserve hotel/restaurant for it.\n- **Admin Panel**: Customise  Django Admin for flexible and super admin access\n- **OTP & 2FA**: One time password for two factor authentication.\n- **Hotel/ Restaurant Reservation**: Hotel / Restaurant Reservation for an event or invitation for a merchant",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 2,
+      "name": "Amplify",
+      "slug": "amplify",
+      "tagline": "Multi theming e-commerce platform",
+      "summary": "It's a Multi Theming E-Commerce Platform which is behave like a CMS (i.e: Magento) but it's very much light weight then any CMS that currently exist. \n\nThe system is developed for EasyAsk Search (an UK based search engine provider just like Algolia & Elastic Search).",
+      "kind": "client",
+      "category": "ecommerce",
+      "role": "",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "laravel",
+        "laravel-backpack",
+        "vue-js",
+        "stripe",
+        "easyask-search-api"
+      ],
+      "colorPrimary": "#1E40AF",
+      "colorSecondary": "#93C5FD",
+      "coverUrl": null,
+      "liveUrl": "http://18.209.122.163/",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 31,
+      "sections": [
+        {
+          "id": 6,
+          "heading": "History",
+          "body": "The client fast came to build a Magento Product Search Plugin for their clients who choice EasyAsk search for their E-Commerce Search Engine and Magento for E-Commerce Website. \n\nUnfortunately after occupied by Adobe they removed and prevent all other search engine for product search in Magento except Elastic Search.\n\nAfter that EasyAsk decided to build an E-Commerce which must need to be support multiple theme so they can provide a complete e-commerce solution to their clients.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 7,
+          "heading": "Research & Development",
+          "body": "Initially EasyAsk was is very hurry coz they were thought they are running back in e-commerce business. \nThey asked for a rapid development and ask me to find a better tool to reduce our CRUDing time and spend time on the main part of the application.\n\nAfter several days of R&D i found Laravel Backpack is very ideal to build this e-commerce in very significant amount of time. Because Backpack taking all the responsibilities to admin ui and CRUD operation.",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 8,
+          "heading": "My Responsibilities",
+          "body": "I Got a small team to build this application and as a Team lead my Responsibilities was\n- Do all kind of Research for the Amplify\n- Find the cost effective and Flexible solution \n- Talking to the EasyAsk Management and EasyAsk's client's to get their requirements \n- Building Theme for EasyAsk's clients\n- Maintain LAMP stack server (mostly valet rest are in AWS)\n- Writing widget if new requirement comes\n- Writing plugins if client want any\n- Guided Team to do code and give them tasks after client's requirements\n- Log tracking using Slack\n- Server Monitoring",
+          "imageUrl": null,
+          "order": 2
+        },
+        {
+          "id": 9,
+          "heading": "Features",
+          "body": "- **Multi theming**: Support Multi Theme\n- **Interactive Admin Panel**: Highly Flexible and Interactive Admin Panel for handling complex user interaction.\n- **Widget Based**: The white website is based on widget and widgets are kind of same as wordpress widget\n- **Plugin Support**: It's support plugins which can be develop by other developer (under development)\n- **EasyAsk Search**: Using EasyAsk Search as it's primary Search Engine\n- **Laravel Valet**: Maintaining CI/CD using Laravel Valet\n- **Ideal for B2B & B2C**: Ideal for B2B business and B2C business",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 3,
+      "name": "Web Crawling & Screenshot",
+      "slug": "web-crawling-screenshot",
+      "tagline": "MultiSite data crawling and Screenshot",
+      "summary": "will write later",
+      "kind": "client",
+      "category": "other",
+      "role": "",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "python",
+        "selenium"
+      ],
+      "colorPrimary": "#7C2D12",
+      "colorSecondary": "#FDBA74",
+      "coverUrl": null,
+      "liveUrl": "https://github.com/kmrifat/py_selenium_ss_taker",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 32,
+      "sections": [
+        {
+          "id": 10,
+          "heading": "Desccription",
+          "body": "Hello world",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 11,
+          "heading": "Features",
+          "body": "- **Feature One**: will write later",
+          "imageUrl": null,
+          "order": 99
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": 4,
+      "name": "Drug Crawling",
+      "slug": "drug-crawling",
+      "tagline": "Crawling drugs data from a medicine website in python & selenium",
+      "summary": "It was one of my Laravel Project where i needed to store or load some drugs for a demo view.",
+      "kind": "client",
+      "category": "other",
+      "role": "",
+      "experience": null,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "",
+      "technologies": [
+        "python",
+        "selenium"
+      ],
+      "colorPrimary": "#4C1D95",
+      "colorSecondary": "#C4B5FD",
+      "coverUrl": null,
+      "liveUrl": "https://github.com/kmrifat/web_crawling_py_sel",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 33,
+      "sections": [
+        {
+          "id": 12,
+          "heading": "History & Uses",
+          "body": "For some of local clients from BD were looking for all drugs that are available in Bangladesh and put down in their database. \nThey want it because they don't have enough time to copy and paste drug from this medex.com site. \n\nI've started it for full-fill their requirement and i also use the drug list in several different projects.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 13,
+          "heading": "Features",
+          "body": "- **Crawling Pharmaceuticals**: It's call all the Pharmaceuticals form medex.com.bd\n- **Drug Crawling**: It's crawl all companies drugs after crawling the company list.\n- **CSV & SQL**: While crawling it also store the data in MySQL and CSV",
           "imageUrl": null,
           "order": 99
         }
