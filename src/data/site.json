@@ -1,6 +1,8 @@
 {
   "features": {
-    "chat": null
+    "chat": {
+      "ghuriAiUrl": "https://ai.ghuri.org"
+    }
   },
   "profile": {
     "id": 1,
