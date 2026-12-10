@@ -990,36 +990,6 @@
       "screenshots": []
     },
     {
-      "id": 28,
-      "name": "OnShoot",
-      "slug": "onshoot",
-      "tagline": "Shopify app for bulk AI model and product photoshoots for fashion and beauty merchants",
-      "summary": "Fashion and beauty merchants need on-model and lifestyle photos for every product, which is slow and expensive to shoot. OnShoot generates them with AI, in bulk, straight from the merchant's Shopify catalogue.",
-      "kind": "product",
-      "category": "ecommerce",
-      "role": "Lead engineer",
-      "experience": 7,
-      "startDate": null,
-      "endDate": null,
-      "periodLabel": "Shopify App Store",
-      "technologies": [
-        "shopify",
-        "shopify-admin-api"
-      ],
-      "colorPrimary": "#15171B",
-      "colorSecondary": "#9A9DA3",
-      "coverUrl": null,
-      "liveUrl": "https://apps.shopify.com/onshoot-bulk-ai-photoshoot",
-      "repoUrl": "",
-      "outcomes": [],
-      "stars": 0,
-      "isFeatured": false,
-      "isPublished": true,
-      "order": 5,
-      "sections": [],
-      "screenshots": []
-    },
-    {
       "id": 32,
       "name": "DevVault",
       "slug": "devvault",
@@ -1057,7 +1027,7 @@
         }
       ],
       "stars": 0,
-      "isFeatured": false,
+      "isFeatured": true,
       "isPublished": true,
       "order": 5,
       "sections": [
@@ -1083,6 +1053,36 @@
           "order": 2
         }
       ],
+      "screenshots": []
+    },
+    {
+      "id": 28,
+      "name": "OnShoot",
+      "slug": "onshoot",
+      "tagline": "Shopify app for bulk AI model and product photoshoots for fashion and beauty merchants",
+      "summary": "Fashion and beauty merchants need on-model and lifestyle photos for every product, which is slow and expensive to shoot. OnShoot generates them with AI, in bulk, straight from the merchant's Shopify catalogue.",
+      "kind": "product",
+      "category": "ecommerce",
+      "role": "Lead engineer",
+      "experience": 7,
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Shopify App Store",
+      "technologies": [
+        "shopify",
+        "shopify-admin-api"
+      ],
+      "colorPrimary": "#15171B",
+      "colorSecondary": "#9A9DA3",
+      "coverUrl": null,
+      "liveUrl": "https://apps.shopify.com/onshoot-bulk-ai-photoshoot",
+      "repoUrl": "",
+      "outcomes": [],
+      "stars": 0,
+      "isFeatured": false,
+      "isPublished": true,
+      "order": 5,
+      "sections": [],
       "screenshots": []
     },
     {
