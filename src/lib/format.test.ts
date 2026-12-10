@@ -42,6 +42,20 @@ describe('markdown from the backend', () => {
   });
 });
 
+describe('markdown images', () => {
+  it('renders http(s) images and leaves other schemes as text', () => {
+    expect(
+      markdown(
+        '![Dashboard](https://portfolio.binarycastle.net/media/admin-uploads/2026/12/a.png)',
+      ),
+    ).toBe(
+      '<p><img src="https://portfolio.binarycastle.net/media/admin-uploads/2026/12/a.png" alt="Dashboard" loading="lazy" decoding="async"></p>',
+    );
+    expect(markdown('![x](javascript:alert(1))')).toBe('<p>![x](javascript:alert(1))</p>');
+    expect(markdown('![a" onerror="x](https://e.com/a.png)')).not.toContain('onerror="x"');
+  });
+});
+
 describe('content snapshot', () => {
   it('matches the backend schema the build relies on', () => {
     const site = siteSchema.parse(snapshot);
