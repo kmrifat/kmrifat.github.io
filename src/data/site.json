@@ -1072,17 +1072,45 @@
         "shopify",
         "shopify-admin-api"
       ],
-      "colorPrimary": "#15171B",
-      "colorSecondary": "#9A9DA3",
+      "colorPrimary": "#1F1F24",
+      "colorSecondary": "#E9E4DC",
       "coverUrl": null,
       "liveUrl": "https://apps.shopify.com/onshoot-bulk-ai-photoshoot",
       "repoUrl": "",
-      "outcomes": [],
+      "outcomes": [
+        {
+          "value": "1 photo",
+          "label": "to a full on-model or product photoshoot"
+        },
+        {
+          "value": "4K",
+          "label": "photos on every plan, with alt text written automatically"
+        },
+        {
+          "value": "10",
+          "label": "languages"
+        }
+      ],
       "stars": 0,
       "isFeatured": false,
       "isPublished": true,
       "order": 5,
-      "sections": [],
+      "sections": [
+        {
+          "id": 73,
+          "heading": "A full photoshoot from one product photo",
+          "body": "Merchants start from what they already have, a flat lay, a packshot or a mannequin shot, and OnShoot turns it into a photoshoot:\n\n- **On a model**, in a studio, a café, a street or the merchant's own location photo\n- **On its own**, against one of 21 backgrounds\n- **Matching sets**: the same model and place across several poses, so a product page looks like one shoot\n- **Beauty labels kept exactly as printed**, for skincare, makeup, fragrance, haircare, nails and body care\n\nIt works for clothing, caps, glasses, bags, shoes and socks as well as beauty products.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 74,
+          "heading": "Straight to the product page, in bulk",
+          "body": "- Runs in bulk across the merchant's Shopify catalogue\n- Checks every photo before keeping it, and refunds the credit when a photo fails\n- Publishes images to the product's media and writes the alt text automatically\n- Photos up to 4K on every plan, from a free tier of 5 photos a month to 300 on Pro\n- Available in 10 languages\n\nI built OnShoot at BinaryCastle as lead engineer, as an embedded Shopify app on the Shopify Admin API.",
+          "imageUrl": null,
+          "order": 1
+        }
+      ],
       "screenshots": []
     },
     {
@@ -1106,22 +1134,45 @@
         "shopify-admin-api",
         "mcp"
       ],
-      "colorPrimary": "#15171B",
-      "colorSecondary": "#9A9DA3",
+      "colorPrimary": "#5B4BB7",
+      "colorSecondary": "#EEEBFA",
       "coverUrl": null,
       "liveUrl": "https://apps.shopify.com/myfit-size-recommender-quiz",
       "repoUrl": "",
       "outcomes": [
         {
           "value": "5.0★",
-          "label": "6 reviews on the Shopify App Store"
+          "label": "from 6 reviews on the Shopify App Store"
+        },
+        {
+          "value": "No code",
+          "label": "fit quiz and size chart on the product page"
+        },
+        {
+          "value": "MCP",
+          "label": "server in progress for the next version"
         }
       ],
       "stars": 0,
       "isFeatured": false,
       "isPublished": true,
       "order": 6,
-      "sections": [],
+      "sections": [
+        {
+          "id": 75,
+          "heading": "One size, from a few questions",
+          "body": "MyFit adds a size guide and a fit quiz to the product page, with no theme code. Shoppers answer a few questions about their body and how they like clothes to fit, and the quiz checks the answers against the store's size chart and recommends one size.\n\n- Size charts per product, or one chart reused across similar items\n- Matches the theme's colours and fonts\n- Multiple languages, with metric and imperial units switched automatically\n- Analytics on quiz use for the merchant\n\nIt is rated 5.0 from 6 reviews on the Shopify App Store.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 76,
+          "heading": "My role",
+          "body": "I lead product and engineering on MyFit at RedCircle Digital, a three-person team working alongside AI agents.\n\n- Turn the owner's ideas into specs and ship them through an AI-agent workflow with Claude Code, with designs in Figma via the Figma MCP\n- Architecture for the next version: Hono and Prisma for the app, with a Django superadmin\n- Building an MCP server so merchants can manage MyFit from their AI assistant",
+          "imageUrl": null,
+          "order": 1
+        }
+      ],
       "screenshots": []
     },
     {
@@ -1143,17 +1194,45 @@
         "shopify",
         "shopify-admin-api"
       ],
-      "colorPrimary": "#15171B",
-      "colorSecondary": "#9A9DA3",
+      "colorPrimary": "#1E3A5F",
+      "colorSecondary": "#E6EEF7",
       "coverUrl": null,
       "liveUrl": "https://apps.shopify.com/cookietype-gdpr-cookie-banner",
       "repoUrl": "",
-      "outcomes": [],
+      "outcomes": [
+        {
+          "value": "13",
+          "label": "privacy laws covered, from GDPR to CCPA and LGPD"
+        },
+        {
+          "value": "Consent Mode v2",
+          "label": "and Shopify Customer Privacy API built in"
+        },
+        {
+          "value": "CSV",
+          "label": "export of consent records for audits"
+        }
+      ],
       "stars": 0,
       "isFeatured": false,
       "isPublished": true,
       "order": 7,
-      "sections": [],
+      "sections": [
+        {
+          "id": 77,
+          "heading": "The right banner for every visitor",
+          "body": "CookieType shows each visitor the banner their privacy law asks for:\n\n- **Opt-in Accept / Reject** for GDPR and UK GDPR visitors\n- **\"Do not sell or share\"** for CCPA and the other US state laws, with an opt-out confirmation\n- Built for GDPR, UK GDPR, CCPA/CPRA, LGPD, PIPEDA, POPIA, APPI and more\n\nEvery choice syncs to Shopify's Customer Privacy API and to Google Consent Mode v2, and is kept as a consent record the merchant can filter and export to CSV for audits.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 78,
+          "heading": "Scanner, design and integrations",
+          "body": "- **Cookie scanner** that sorts the store's cookies into categories, on demand or on a daily or weekly schedule\n- **Live preview** of the banner on the store's own theme, with custom fonts, sizes, animations, multilingual text and a reopen button\n- **Integrations**: GA4, Google Ads, Tag Manager, Meta Pixel, TikTok Pixel, Klaviyo, Microsoft Clarity and UET, plus Global Privacy Control\n- Free plan with unlimited banner views; Pro at $4 a month\n\nI lead product and engineering on CookieType at RedCircle Digital. It is built Shopify-first, with the consent logic kept platform-agnostic so it can extend to Wix and WordPress.",
+          "imageUrl": null,
+          "order": 1
+        }
+      ],
       "screenshots": []
     },
     {
@@ -1161,7 +1240,7 @@
       "name": "AccessYes Accessibility ADA",
       "slug": "accessyes",
       "tagline": "Shopify app that improves storefront accessibility with an ADA & WCAG-friendly widget",
-      "summary": "",
+      "summary": "Many shoppers with low vision, dyslexia or motor impairments struggle with online stores, and merchants face WCAG, ADA and EAA expectations. AccessYes adds an accessibility widget that lets each visitor adjust the store to how they browse, without the merchant touching theme code.",
       "kind": "client",
       "category": "ecommerce",
       "role": "Product Manager & Tech Lead",
@@ -1173,17 +1252,45 @@
         "shopify",
         "shopify-admin-api"
       ],
-      "colorPrimary": "#15171B",
-      "colorSecondary": "#9A9DA3",
+      "colorPrimary": "#0F5E57",
+      "colorSecondary": "#E3F2EF",
       "coverUrl": null,
       "liveUrl": "https://apps.shopify.com/accessyes-web-accessibility",
       "repoUrl": "",
-      "outcomes": [],
+      "outcomes": [
+        {
+          "value": "24",
+          "label": "accessibility tools in the free widget"
+        },
+        {
+          "value": "9",
+          "label": "ready-made accessibility profiles"
+        },
+        {
+          "value": "8",
+          "label": "languages"
+        }
+      ],
       "stars": 0,
       "isFeatured": false,
       "isPublished": true,
       "order": 8,
-      "sections": [],
+      "sections": [
+        {
+          "id": 79,
+          "heading": "Every visitor browses their way",
+          "body": "The AccessYes widget gives shoppers 24 tools to adjust the store, including:\n\n- Text to speech, voice and keyboard navigation\n- Font size, text spacing, cursor size and a reading line\n- Contrast, brightness and grayscale\n- Link highlights and tooltips\n\nNine ready-made profiles bundle the right settings in one tap. It supports merchants' WCAG, ADA, AODA and EAA efforts.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
+          "id": 80,
+          "heading": "Built for the merchant too",
+          "body": "- Button and panel styled to the store's brand, with an icon library or a custom icon\n- Built-in translations in 8 languages, with the language chosen by the visitor's country\n- Show or hide the widget by country\n- Analytics on widget use, feature interactions and page views\n- Free plan with the full widget; Pro at $3 a month\n\nI lead product and engineering on AccessYes at RedCircle Digital.",
+          "imageUrl": null,
+          "order": 1
+        }
+      ],
       "screenshots": []
     },
     {
