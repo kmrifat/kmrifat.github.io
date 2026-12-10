@@ -159,3 +159,20 @@ jobs:
           check "/sw.js"            "unregister"
 
           exit $fail
+
+  # GitHub turns scheduled workflows off after 60 days without repository
+  # activity, and a nightly run that finds no content change commits nothing.
+  # That is how this workflow stopped on 16 Oct 2026 and why the next push to
+  # main got no run. Re-enabling it from the scheduled run itself resets the
+  # 60-day clock, so the nightly sync never pauses.
+  keepalive:
+    if: ${{ github.event_name == 'schedule' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: write
+    steps:
+      - name: Keep the schedule enabled
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/deploy.yml/enable"
