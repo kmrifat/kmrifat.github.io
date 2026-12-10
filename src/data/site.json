@@ -808,7 +808,7 @@
       ],
       "colorPrimary": "#E8891B",
       "colorSecondary": "#FFF1DE",
-      "coverUrl": "https://portfolio.binarycastle.net/media/projects/covers/ghuri-commerce.webp",
+      "coverUrl": "https://portfolio.binarycastle.net/media/projects/covers/ghuri-commerce-preview.png",
       "liveUrl": "https://ghuricommerce.com",
       "repoUrl": "",
       "outcomes": [
@@ -837,14 +837,14 @@
         {
           "id": 65,
           "heading": "Just a photo, ready to sell",
-          "body": "The merchant takes a picture of a product. Ghuri AI makes it e-commerce ready:\n\n- **Beautifies the photo**\n- **Writes the description**\n- **Puts it in the right place** in the store: category, brand and the other fields the store uses\n\nThe merchant checks it and confirms, and the product is ready to sell on both channels, the website and Facebook.",
+          "body": "The merchant takes a picture of a product. Ghuri AI makes it e-commerce ready:\r\n\r\n- **Beautifies the photo**\r\n- **Writes the description**\r\n- **Puts it in the right place** in the store: category, brand and the other fields the store uses\r\n\r\nThe merchant checks it and confirms, and the product is ready to sell on both channels, the website and Facebook.",
           "imageUrl": null,
           "order": 0
         },
         {
           "id": 66,
           "heading": "An online store employee",
-          "body": "The goal: you run your own brand, and Ghuri AI does the day-to-day work of the shop.\n\n- **Manages the store** across the website and the Facebook shop\n- **Suggests what to do next** to increase sales\n- **Notifies the merchant** about what needs attention\n- **Checks orders for fraud** and helps approve sales\n- **Agent in the loop with a human** — Ghuri AI prepares the change, the merchant confirms it",
+          "body": "The goal: you run your own brand, and Ghuri AI does the day-to-day work of the shop.\r\n\r\n- **Manages the store** across the website and the Facebook shop\r\n- **Suggests what to do next** to increase sales\r\n- **Notifies the merchant** about what needs attention\r\n- **Checks orders for fraud** and helps approve sales\r\n- **Agent in the loop with a human** — Ghuri AI prepares the change, the merchant confirms it",
           "imageUrl": null,
           "order": 1
         },
@@ -865,7 +865,7 @@
         {
           "id": 60,
           "heading": "Under the hood",
-          "body": "- Merchants build and edit their storefront by chatting with Ghuri AI in Bangla, Banglish or English\n- AI SEO and AEO for every store\n- MCP server so stores can also be run from Claude, ChatGPT, Claude Code or Codex\n- Native apps with Kotlin Multiplatform; backend on GhuriJS (Hono, Drizzle, Cloudflare Workers)",
+          "body": "- Merchants build and edit their storefront by chatting with Ghuri AI in Bangla, Banglish or English\r\n- AI SEO and AEO for every store\r\n- MCP server so stores can also be run from Claude, ChatGPT, Claude Code or Codex\r\n- Native apps with Kotlin Multiplatform; backend on GhuriJS (Hono, Drizzle, Cloudflare Workers)",
           "imageUrl": null,
           "order": 4
         }
