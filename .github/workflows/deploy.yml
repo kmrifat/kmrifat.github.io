@@ -10,13 +10,13 @@ on:
   workflow_dispatch:
     inputs:
       sync:
-        description: 'Pull fresh content from the Django API and GitHub first'
+        description: 'Pull fresh content from the portfolio backend first'
         type: boolean
         default: true
   # Safety net in case a webhook is ever missed.
   schedule:
     - cron: '17 3 * * *'
-  # Fired by the Django admin when project content changes.
+  # Fired by the backend (site_rebuild, from its admin or MCP) when content changes.
   repository_dispatch:
     types: [content-updated]
 
@@ -56,9 +56,13 @@ jobs:
       # Content is refreshed on scheduled and dispatched runs only. A plain code
       # push builds from the committed snapshot, so code changes stay
       # reproducible and never pick up unrelated content drift.
-      - name: Sync content from the Django API and GitHub
+      - name: Sync content from the portfolio backend
         id: sync
-        if: ${{ github.event_name != 'push' && inputs.sync != false }}
+        # Sync on schedule and repository_dispatch, and on a manual run unless its box
+        # is unticked. Not `inputs.sync != false`: outside workflow_dispatch the input
+        # is empty, and the expression language treats '' and false as equal, so the
+        # sync was silently skipped on every scheduled and dispatched run.
+        if: ${{ github.event_name == 'schedule' || github.event_name == 'repository_dispatch' || (github.event_name == 'workflow_dispatch' && inputs.sync) }}
         run: npm run sync
         env:
           # The GhuriJS backend (portfolio-api); its /api/site/ is everything the site shows.
