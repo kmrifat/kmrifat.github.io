@@ -745,7 +745,7 @@
       ],
       "colorPrimary": "#2F5597",
       "colorSecondary": "#DCE6F5",
-      "coverUrl": "https://portfolio.binarycastle.net/media/projects/covers/pdfsifter.webp",
+      "coverUrl": "https://portfolio.binarycastle.net/media/projects/covers/pdfsifter_5DgXYqh.webp",
       "liveUrl": "https://pdfsifter.com",
       "repoUrl": "",
       "outcomes": [
@@ -788,8 +788,8 @@
       "id": 25,
       "name": "Ghuri Commerce",
       "slug": "ghuri-commerce",
-      "tagline": "AI-first headless e-commerce for Bangladesh — build and run your store by chatting, in Bangla or English",
-      "summary": "Many Bangladeshi sellers run their business on Facebook and find e-commerce tools too technical. Ghuri Commerce lets them build, edit and run a store by asking an AI agent, and exposes the whole store to AI assistants through MCP.",
+      "tagline": "AI-native commerce for new entrepreneurs in Bangladesh: snap a product photo and Ghuri AI makes it ready to sell on your website and Facebook, then helps run the store",
+      "summary": "Ghuri Commerce is built so you can start your own online brand while still working a full-time job. Merchants run their website (e-commerce) and their Facebook shop (f-commerce) from one AI-native platform, and Ghuri AI works as their online store employee: it does the work, suggests what to do next and notifies them, with an agent-in-the-loop design where the merchant confirms every change. Everything, including designing the website, can be done from the mobile app.",
       "kind": "product",
       "category": "ecommerce",
       "role": "Co-founder & lead engineer",
@@ -813,6 +813,14 @@
       "repoUrl": "",
       "outcomes": [
         {
+          "value": "1 photo",
+          "label": "to a product ready to sell on the website and Facebook"
+        },
+        {
+          "value": "2 channels",
+          "label": "e-commerce and f-commerce, run from one place"
+        },
+        {
           "value": "3",
           "label": "languages: Bangla, Banglish, English"
         },
@@ -827,11 +835,39 @@
       "order": 2,
       "sections": [
         {
-          "id": 60,
-          "heading": "Highlights",
-          "body": "- Merchants build and edit their storefront by chatting with an AI agent in Bangla, Banglish or English\r\n- Vision AI turns a product photo into a listing; AI handles SEO and AEO\r\n- MCP server so stores can be run from Claude, ChatGPT, Claude Code or Codex\r\n- Native apps with Kotlin Multiplatform; backend on GhuriJS",
+          "id": 65,
+          "heading": "Just a photo, ready to sell",
+          "body": "The merchant takes a picture of a product. Ghuri AI makes it e-commerce ready:\n\n- **Beautifies the photo**\n- **Writes the description**\n- **Puts it in the right place** in the store: category, brand and the other fields the store uses\n\nThe merchant checks it and confirms, and the product is ready to sell on both channels, the website and Facebook.",
           "imageUrl": null,
           "order": 0
+        },
+        {
+          "id": 66,
+          "heading": "An online store employee",
+          "body": "The goal: you run your own brand, and Ghuri AI does the day-to-day work of the shop.\n\n- **Manages the store** across the website and the Facebook shop\n- **Suggests what to do next** to increase sales\n- **Notifies the merchant** about what needs attention\n- **Checks orders for fraud** and helps approve sales\n- **Agent in the loop with a human** — Ghuri AI prepares the change, the merchant confirms it",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 67,
+          "heading": "Facebook ads that spend less",
+          "body": "Ghuri AI helps merchants create Facebook ads. It reads the page's analytics and suggests the audience, the timing and the budget, so the merchant gets more sales for less ad spend.",
+          "imageUrl": null,
+          "order": 2
+        },
+        {
+          "id": 68,
+          "heading": "No desktop needed",
+          "body": "Ghuri Commerce has a mobile app built with Kotlin Multiplatform, with Ghuri AI built in. Merchants set up the whole store from their phone, including designing and decorating their website.",
+          "imageUrl": null,
+          "order": 3
+        },
+        {
+          "id": 60,
+          "heading": "Under the hood",
+          "body": "- Merchants build and edit their storefront by chatting with Ghuri AI in Bangla, Banglish or English\n- AI SEO and AEO for every store\n- MCP server so stores can also be run from Claude, ChatGPT, Claude Code or Codex\n- Native apps with Kotlin Multiplatform; backend on GhuriJS (Hono, Drizzle, Cloudflare Workers)",
+          "imageUrl": null,
+          "order": 4
         }
       ],
       "screenshots": []
@@ -840,8 +876,8 @@
       "id": 26,
       "name": "GoGarage",
       "slug": "gogarage",
-      "tagline": "Bangla-first garage management SaaS — owners run jobs, work orders and payments by talking to an AI agent",
-      "summary": "Garage owners in Bangladesh are busy and not technical. Instead of learning menus, they ask the GoGarage assistant and it creates work orders, records payments and pulls reports for them.",
+      "tagline": "AI-first garage management for Bangladesh: invoices, a garage website, parts catalogs and dues reminders, run by asking an AI assistant in Bangla or English",
+      "summary": "Garage owners in Bangladesh are great at their work but busy and not technical. GoGarage gives them proper invoices, their own website and a parts catalog for each car model. Instead of learning menus, they ask the assistant (powered by Ghuri AI) and it creates work orders, records payments and pulls reports for them.",
       "kind": "product",
       "category": "saas",
       "role": "Lead engineer",
@@ -872,6 +908,10 @@
           "label": "owners chat instead of learning menus"
         },
         {
+          "value": "Bangla + English",
+          "label": "app, invoices and assistant"
+        },
+        {
           "value": "Web + mobile",
           "label": "Nuxt and Flutter"
         }
@@ -882,11 +922,18 @@
       "order": 3,
       "sections": [
         {
-          "id": 61,
-          "heading": "Highlights",
-          "body": "- AI chat that creates work orders, handles payments and pulls reports, powered by Ghuri AI\r\n- MCP server for the product's tools\r\n- Async LLM pipeline on a separate Celery queue with per-tenant rate limiting\r\n- Multi-tenant Django backend, Nuxt web app, Flutter mobile app, bKash subscription billing",
+          "id": 69,
+          "heading": "What a garage gets",
+          "body": "- **Computer-made invoices** — every invoice numbered, in Bangla or English, on A4, a receipt printer or as a PDF, and sent on WhatsApp\n- **The garage's own website** — services, prices and parts in stock, kept up to date automatically, with online booking\n- **A parts catalog for each car model** — new parts shared with the owners of the cars they fit, in one WhatsApp link\n- **A job board, stock, team roles, dues reminders and profit-and-loss reports**\n- **An AI assistant** — owners ask in plain language; it creates work orders, records payments and pulls reports, and asks before it changes anything",
           "imageUrl": null,
           "order": 0
+        },
+        {
+          "id": 61,
+          "heading": "Under the hood",
+          "body": "- AI assistant powered by Ghuri AI, acting through GoGarage's own MCP server\n- AI work runs async (request → 202 → poll or websocket) on a separate Celery queue with per-tenant rate limiting\n- Multi-tenant Django backend with tenant scoping from JWT claims; Nuxt web app; Flutter mobile app\n- bKash subscription billing, handled on the web; DigitalOcean with a hardened deploy setup",
+          "imageUrl": null,
+          "order": 1
         }
       ],
       "screenshots": []
@@ -914,7 +961,7 @@
       ],
       "colorPrimary": "#262626",
       "colorSecondary": "#E8891B",
-      "coverUrl": "https://portfolio.binarycastle.net/media/projects/covers/ghurijs.webp",
+      "coverUrl": "https://portfolio.binarycastle.net/media/projects/covers/ghurijs_AKwFsdP.webp",
       "liveUrl": "",
       "repoUrl": "https://github.com/ghurijs",
       "outcomes": [
