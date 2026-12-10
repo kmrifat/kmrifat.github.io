@@ -673,7 +673,7 @@
       ],
       "colorPrimary": "#BB5A2B",
       "colorSecondary": "#FBEFE8",
-      "coverUrl": "https://portfolio.binarycastle.net/media/projects/covers/ghuri-ai.webp",
+      "coverUrl": "https://portfolio.binarycastle.net/media/projects/covers/ghuri-ai-preview.png",
       "liveUrl": "https://ai.ghuri.org",
       "repoUrl": "",
       "outcomes": [
@@ -698,7 +698,7 @@
         {
           "id": 64,
           "heading": "What it does",
-          "body": "- **One widget, web and mobile** — products add Ghuri AI as a web component on the web and a Kotlin Multiplatform library on mobile, so adding an assistant to a new product is a small job.\n- **RAG and tools** — answers come from the product's own data, and actions go through the product's MCP tools as the signed-in user.\n- **Built to extend** — developers can build their own tools on top, and the assistant picks them up.\n- **Runs the merchant's work** — in Ghuri Commerce, merchants build and edit their store's website, check stock, create offers and manage orders by chatting in Bangla, Banglish or English, on the web dashboard and in the mobile app.\n- **Asks before it changes anything** — reads run straight away; writes such as creating a sale wait for the merchant's approval.",
+          "body": "- **One widget, web and mobile** — products add Ghuri AI as a web component on the web and a Kotlin Multiplatform library on mobile, so adding an assistant to a new product is a small job.\r\n- **RAG and tools** — answers come from the product's own data, and actions go through the product's MCP tools as the signed-in user.\r\n- **Built to extend** — developers can build their own tools on top, and the assistant picks them up.\r\n- **Runs the merchant's work** — in Ghuri Commerce, merchants build and edit their store's website, check stock, create offers and manage orders by chatting in Bangla, Banglish or English, on the web dashboard and in the mobile app.\r\n- **Asks before it changes anything** — reads run straight away; writes such as creating a sale wait for the merchant's approval.",
           "imageUrl": null,
           "order": 0
         },
