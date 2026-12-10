@@ -4,6 +4,7 @@ import Icon from '../components/Icon.astro';
 import JsonLd from '../components/JsonLd.astro';
 import LegacyHashRedirect from '../components/LegacyHashRedirect.astro';
 import MiniCard from '../components/MiniCard.astro';
+import TechIcon from '../components/TechIcon.astro';
 import Base from '../layouts/Base.astro';
 import { emphasis, plain, yearRange } from '../lib/format';
 import { graph, personSchema, websiteSchema } from '../lib/jsonld';
@@ -268,12 +269,12 @@ const schema = graph(
     >
       {
         stackGroups.map((g) => (
-          <div class="reveal border-line bg-surface flex flex-col gap-3.5 rounded-2xl border p-5">
+          <div class="reveal border-line bg-surface flex flex-col gap-3.5 rounded-2xl border px-4 py-5">
             <h3 class="text-faint font-mono text-xs tracking-[0.08em] uppercase">{g.label}</h3>
             <ul class="flex flex-col gap-2.5">
               {g.items.slice(0, 7).map((t) => (
                 <li class="text-ink flex items-center gap-2 text-[15px] font-medium">
-                  <span class="bg-accent size-1.5 rounded-full" />
+                  <TechIcon slug={t.slug} />
                   {t.name}
                 </li>
               ))}

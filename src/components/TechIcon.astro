@@ -1,0 +1,25 @@
+---
+/** A technology's brand logo, or the accent dot when it has none. Decorative: its name stands beside it. */
+import { techIcon } from '../lib/tech-icons';
+
+interface Props {
+  slug: string;
+}
+const icon = techIcon(Astro.props.slug);
+---
+
+<span class="grid size-5 shrink-0 place-items-center" aria-hidden="true">
+  {
+    icon ? (
+      <svg
+        viewBox="0 0 24 24"
+        class="size-5 fill-(--logo) dark:fill-(--logo-dark)"
+        style={`--logo:${icon.light};--logo-dark:${icon.dark}`}
+      >
+        <path d={icon.path} />
+      </svg>
+    ) : (
+      <span class="bg-accent size-1.5 rounded-full" />
+    )
+  }
+</span>
