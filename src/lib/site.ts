@@ -2,19 +2,20 @@ import { SITE_URL } from './site-url.mjs';
 
 export { SITE_URL };
 
+import siteData from '../data/site.json';
+
+const profile = (
+  siteData as { profile: { name: string; shortName?: string; role: string; bio?: string } }
+).profile;
+
+/** Identity comes from the backend's profile, so the admin (or an AI over MCP) can change it. */
 export const SITE = {
   url: SITE_URL,
-  name: 'K M Rifat Ul Alom',
-  shortName: 'K M Rifat',
-  titleSuffix: 'K M Rifat Ul Alom',
-  /**
-   * TODO(rifat): confirm. You were CTO at Mediusware and Tech Lead at Debutify,
-   * and now run Binary Castle — so the 2022 CV's "Senior Software Engineer" is
-   * out of date. This is my best reading of where you actually are.
-   */
-  role: 'Technical Lead & Full-stack Engineer',
-  description:
-    'Ten years building web platforms — medical software, SaaS products and real-time systems in Django and Laravel. Former CTO at Mediusware, Tech Lead at Debutify, now building at Binary Castle.',
+  name: profile.name,
+  shortName: profile.shortName || profile.name,
+  titleSuffix: profile.name,
+  role: profile.role,
+  description: (profile.bio || '').replace(/\s+/g, ' ').trim().slice(0, 300),
   locale: 'en',
   analyticsId: 'G-0V1WVC5SCL',
 } as const;
@@ -63,13 +64,6 @@ export const EMAIL = 'kmrifat@gmail.com';
 export const confirmedSocialUrls = (): string[] =>
   SOCIAL_LINKS.filter((l) => l.confirmed && !l.url.startsWith('mailto:')).map((l) => l.url);
 
-export const NAV_LINKS: ReadonlyArray<{ label: string; href: string }> = [
-  { label: 'Home', href: '/' },
-  { label: 'Journey', href: '/about/' },
-  { label: 'Projects', href: '/projects/' },
-  { label: 'Open source', href: '/open-source/' },
-];
-
 /**
  * The CV.
  *
@@ -86,27 +80,6 @@ export const CV = {
   file: '/cv/K-M-Rifat-Ul-Alom-CV.pdf',
   filename: 'K-M-Rifat-Ul-Alom-CV.pdf',
 } as const;
-
-/**
- * Projects the CV leads with, in order.
- *
- * Chosen by Rifat rather than taken from the catalogue's default recency sort —
- * the newest projects are not the ones worth showing a hiring manager first.
- * Slugs must exist in the Django catalogue; any that don't are reported as a
- * build warning and skipped rather than silently dropped.
- */
-export const CV_PROJECT_SLUGS: readonly string[] = [
-  'dr-assistant-pro',
-  'xzit-social',
-  'ar-proactive', // TODO: not in the Django catalogue yet
-  'debutify-reviews', // TODO: not in the Django catalogue yet
-];
-
-/**
- * Repos pinned to the front of the CV's open-source list.
- * Star counts favour old repos; these are what to lead with now.
- */
-export const CV_FEATURED_REPOS: readonly string[] = ['bc-ui-flutter'];
 
 /**
  * Skills the project taxonomy cannot know about.

@@ -16,11 +16,19 @@ export default defineConfig({
   integrations: [
     react(),
     sitemap({
-      // `/og/` emits PNG endpoints, `/project/` holds the legacy redirect stubs,
-      // and `/cv/` is noindex — listing a noindex page in the sitemap is a
-      // contradiction crawlers report as an error.
-      filter: (page) =>
-        !page.includes('/og/') && !page.endsWith('/cv/') && !/\/project\/[^/]+\/$/.test(page),
+      // Leave out noindex pages: /cv/ and the redirect stubs for old URLs
+      // (/project/<slug>/, /about/, /open-source/, /projects/<facet>/<slug>/).
+      filter: (page) => {
+        const path = new URL(page).pathname;
+        return (
+          !path.startsWith('/og/') &&
+          path !== '/cv/' &&
+          path !== '/about/' &&
+          path !== '/open-source/' &&
+          !/^\/project\/[^/]+\/$/.test(path) &&
+          !/^\/projects\/[^/]+\/[^/]+\/$/.test(path)
+        );
+      },
     }),
   ],
 
@@ -31,9 +39,7 @@ export default defineConfig({
   },
 
   image: {
-    // Build-time optimisation of images pulled from the Django media host. The sync
-    // script downloads them into src/assets/remote/, so this is only a safety net for
-    // anything referenced remotely at render time.
-    remotePatterns: [{ protocol: 'https', hostname: 'kmrifat.binarycastle.net' }],
+    // Project covers and screenshots are served by the backend (R2, via /media/).
+    remotePatterns: [{ protocol: 'https', hostname: 'portfolio.binarycastle.net' }],
   },
 });

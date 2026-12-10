@@ -1,0 +1,62 @@
+---
+import { CATEGORY_LABELS, experienceById, techNames, type Project } from '../lib/site-data';
+import { yearRange } from '../lib/format';
+import Icon from './Icon.astro';
+import ProjectCover from './ProjectCover.astro';
+
+interface Props {
+  project: Project;
+  index: number;
+}
+const { project, index } = Astro.props;
+const exp = project.experience ? experienceById.get(project.experience) : undefined;
+const meta =
+  [project.role || exp?.title, exp?.organization].filter(Boolean).join(' · ') ||
+  CATEGORY_LABELS[project.category];
+const when =
+  yearRange(project.startDate, project.endDate, project.periodLabel) ||
+  yearRange(exp?.startDate ?? null, exp?.endDate ?? null);
+---
+
+<article
+  class="group reveal border-line bg-surface flex flex-col overflow-hidden rounded-[20px] border transition-shadow hover:shadow-[0_20px_50px_-20px_rgba(0,0,0,0.25)]"
+  data-project={project.slug}
+  data-category={project.category}
+  data-kind={project.kind}
+  style={`--p1:${project.colorPrimary};--p2:${project.colorSecondary}`}
+>
+  <a href={`/projects/${project.slug}/`} class="contents">
+    <ProjectCover
+      project={project}
+      class="aspect-[16/9] transition-transform duration-500 ease-[var(--ease-out-quint)] group-hover:scale-[1.015]"
+    />
+  </a>
+  <div class="flex flex-1 flex-col gap-3.5 p-6 sm:p-7">
+    <div class="text-faint flex items-center justify-between gap-4 font-mono text-xs">
+      <span>{String(index).padStart(2, '0')} · {meta}</span>
+      {when && <span class="shrink-0">{when}</span>}
+    </div>
+    <h3 class="display text-ink text-[26px] leading-tight">
+      <a href={`/projects/${project.slug}/`}>{project.name}</a>
+    </h3>
+    <p class="text-muted text-[15px] leading-relaxed">{project.tagline}</p>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-3 pt-1.5">
+      <ul class="flex flex-wrap gap-1.5">
+        {
+          techNames(project.technologies.slice(0, 4)).map((t) => (
+            <li class="border-line bg-page text-muted rounded-full border px-2.5 py-1 text-xs">
+              {t}
+            </li>
+          ))
+        }
+      </ul>
+      <a
+        href={`/projects/${project.slug}/`}
+        class="p-text inline-flex items-center gap-1.5 text-sm font-semibold"
+        aria-label={`Read the ${project.name} case study`}
+      >
+        Read case study <Icon name="arrow-up-right" />
+      </a>
+    </div>
+  </div>
+</article>

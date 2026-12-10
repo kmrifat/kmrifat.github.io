@@ -1,217 +1,268 @@
 ---
+/**
+ * A case study. One layout for every project, worn in the project's own two
+ * colours (colorPrimary / colorSecondary from the backend), so each piece of
+ * work looks like itself without a page designed by hand.
+ */
 import type { GetStaticPaths } from 'astro';
-import Base from '../../layouts/Base.astro';
-import ProjectMedia from '../../components/ProjectMedia.astro';
-import YouTubeLite from '../../components/YouTubeLite.astro';
-import { getProjects } from '../../lib/content';
-import { clampDescription } from '../../lib/seo';
+import Icon from '../../components/Icon.astro';
 import JsonLd from '../../components/JsonLd.astro';
-import { graph, personSchema, projectSchema } from '../../lib/jsonld';
-import { FACET_META, FACET_KEYS, type FacetKey } from '../../lib/types';
-import type { Project } from '../../lib/types';
+import ProjectCover from '../../components/ProjectCover.astro';
+import Base from '../../layouts/Base.astro';
+import { monthRange } from '../../lib/format';
+import { graph, projectSchema } from '../../lib/jsonld';
+import { markdown } from '../../lib/markdown';
+import { clampDescription } from '../../lib/seo';
+import {
+  CATEGORY_LABELS,
+  experienceById,
+  KIND_LABELS,
+  nextProject,
+  projects,
+  techNames,
+  type Project,
+} from '../../lib/site-data';
 
-export const getStaticPaths = (async () => {
-  const projects = await getProjects();
-  return projects.map((project) => ({
+export const getStaticPaths = (() =>
+  projects.map((project) => ({
     params: { slug: project.slug },
     props: { project },
-  }));
-}) satisfies GetStaticPaths;
+  }))) satisfies GetStaticPaths;
 
 const { project } = Astro.props as { project: Project };
+const exp = project.experience ? experienceById.get(project.experience) : undefined;
+const tech = techNames(project.technologies);
+const next = nextProject(project.slug);
+const c1 = project.colorPrimary;
+const c2 = project.colorSecondary;
 
-const description = clampDescription(project.shortDescription ?? project.description);
-const detailSchema = graph(personSchema(), projectSchema(project));
-
-const facetSections = FACET_KEYS.map((key: FacetKey) => ({
-  key,
-  label: FACET_META[key].label,
-  segment: FACET_META[key].segment,
-  terms: project[key],
-})).filter((section) => section.terms.length > 0);
+const timeline =
+  monthRange(project.startDate, project.endDate, project.periodLabel) ||
+  (exp ? monthRange(exp.startDate, exp.endDate) : '');
+const meta = [
+  ['Role', project.role || exp?.title],
+  [
+    'Company',
+    exp
+      ? [exp.organization, exp.location].filter(Boolean).join(' · ')
+      : project.kind === 'open_source'
+        ? 'Open source'
+        : '',
+  ],
+  ['Timeline', timeline],
+  ['Stack', tech.join(' · ')],
+].filter(([, v]) => v) as [string, string][];
+const links = [
+  project.liveUrl && {
+    label: project.liveUrl.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''),
+    href: project.liveUrl,
+  },
+  project.repoUrl && { label: 'Source on GitHub', href: project.repoUrl },
+].filter(Boolean) as { label: string; href: string }[];
+const sections = [...project.sections].sort((a, b) => a.order - b.order);
+const eyebrow = [
+  `Case study`,
+  KIND_LABELS[project.kind],
+  project.category !== 'other' && CATEGORY_LABELS[project.category],
+]
+  .filter(Boolean)
+  .join(' · ');
 ---
 
-<Base title={project.name} description={description} type="article">
-  <JsonLd slot="head" schema={detailSchema} />
-  <article class="py-12 sm:py-16">
-    <nav aria-label="Breadcrumb" class="text-sm">
-      <a
-        href="/projects/"
-        class="text-[var(--text-muted)] transition-colors hover:text-[var(--brand)]"
-      >
-        ← All projects
-      </a>
-    </nav>
+<Base
+  title={project.name}
+  description={clampDescription(project.tagline || project.summary)}
+  type="article"
+  navTone={{ background: c1, ink: '#ffffff' }}
+>
+  <JsonLd slot="head" schema={graph(projectSchema(project, tech))} />
 
-    <header class="mt-6 max-w-3xl">
-      <h1 class="text-4xl font-bold tracking-tight text-balance sm:text-5xl">{project.name}</h1>
-      {
-        project.shortDescription && (
-          <p class="mt-4 text-lg text-pretty text-[var(--text-muted)]">
-            {project.shortDescription}
+  <article style={`--p1:${c1};--p2:${c2}`}>
+    <!-- Hero: the project colour behind the title, the cover overlapping into the page. -->
+    <header
+      class="relative text-white"
+      style="background:linear-gradient(to bottom, var(--p1) 0, var(--p1) calc(100% - 12rem), transparent calc(100% - 12rem))"
+    >
+      <div class="container-page flex flex-col gap-10 pt-14 sm:gap-12 sm:pt-20">
+        <a
+          href="/#work"
+          class="inline-flex w-fit items-center gap-2 text-sm font-medium text-white/80 hover:text-white"
+        >
+          <Icon name="arrow-left" /> All work
+        </a>
+        <div class="flex flex-col gap-5">
+          <p
+            class="font-mono text-xs tracking-[0.08em] uppercase"
+            style="color:color-mix(in oklab, var(--p2) 70%, white)"
+          >
+            {eyebrow}
           </p>
-        )
-      }
+          <h1 class="display max-w-4xl text-[40px] leading-[1.05] sm:text-6xl">{project.name}</h1>
+          {
+            project.tagline && (
+              <p class="max-w-2xl text-lg text-white/85 sm:text-xl">{project.tagline}</p>
+            )
+          }
+        </div>
+        <dl
+          class="grid grid-cols-2 gap-x-6 gap-y-5 lg:grid-cols-[repeat(auto-fit,minmax(150px,1fr))]"
+        >
+          {
+            meta.map(([k, v]) => (
+              <div class="flex flex-col gap-1.5">
+                <dt
+                  class="font-mono text-[11px] tracking-[0.08em] uppercase"
+                  style="color:color-mix(in oklab, var(--p2) 70%, white)"
+                >
+                  {k}
+                </dt>
+                <dd class="text-[15px] font-medium">{v}</dd>
+              </div>
+            ))
+          }
+          {
+            links.length > 0 && (
+              <div class="flex flex-col gap-1.5">
+                <dt
+                  class="font-mono text-[11px] tracking-[0.08em] uppercase"
+                  style="color:color-mix(in oklab, var(--p2) 70%, white)"
+                >
+                  Links
+                </dt>
+                {links.map((l) => (
+                  <dd>
+                    <a
+                      href={l.href}
+                      rel="noopener"
+                      class="inline-flex items-center gap-1 text-[15px] font-medium underline-offset-4 hover:underline"
+                    >
+                      {l.label} <Icon name="arrow-up-right" size={14} />
+                    </a>
+                  </dd>
+                ))}
+              </div>
+            )
+          }
+        </dl>
+        <ProjectCover
+          project={project}
+          size="hero"
+          class="aspect-[16/8] rounded-2xl sm:aspect-[16/7]"
+        />
+      </div>
     </header>
 
     {
-      project.buttons.length > 0 && (
-        <div class="mt-8 flex flex-wrap gap-3">
-          {project.buttons.map((button) => (
-            <a
-              href={button.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex items-center gap-2 rounded-lg border border-[var(--border-subtle)] px-4 py-2.5 text-sm font-medium transition-colors hover:border-[var(--brand)] hover:text-[var(--brand)]"
-            >
-              {button.title}
-              {/*
-                These links are genuinely http:// on the origin. Rewriting them
-                would produce dead links, so they are labelled instead.
-              */}
-              {button.insecure && (
-                <span
-                  class="rounded bg-[var(--surface-sunken)] px-1.5 py-0.5 text-[10px] tracking-wide text-[var(--text-muted)] uppercase"
-                  title="This link is not served over HTTPS"
-                >
-                  http
-                </span>
-              )}
-            </a>
-          ))}
-        </div>
+      project.summary && (
+        <section class="container-page grid gap-6 py-16 sm:py-20 lg:grid-cols-[260px_1fr] lg:gap-20">
+          <h2 class="eyebrow p-text pt-2">The project</h2>
+          <div
+            class="prose-site display text-ink text-[22px] leading-[1.45] font-normal tracking-[-0.01em] sm:text-[26px]"
+            set:html={markdown(project.summary)}
+          />
+        </section>
       )
     }
 
-    <div
-      class="mt-10 overflow-hidden rounded-[var(--radius-card)] border border-[var(--border-subtle)]"
-    >
-      {
-        project.youtubeId ? (
-          <YouTubeLite id={project.youtubeId} title={project.name} />
-        ) : (
-          <div class="aspect-[16/9]">
-            <ProjectMedia
-              image={project.featureImage}
-              slug={project.slug}
-              name={project.name}
-              eager
-              sizes="(min-width: 1024px) 1024px, 100vw"
-            />
-          </div>
-        )
-      }
-    </div>
-
-    <div class="mt-12 grid gap-12 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
-      <div class="space-y-12">
-        {
-          project.description && (
-            <section>
-              <h2 class="text-2xl font-semibold tracking-tight">Overview</h2>
-              <div class="mt-4 space-y-4 leading-relaxed text-[var(--text-muted)]">
-                {project.description
-                  .split(/\n{2,}/)
-                  .filter(Boolean)
-                  .map((paragraph) => (
-                    <p>{paragraph}</p>
-                  ))}
+    {
+      sections.length > 0 && (
+        <section class="container-page flex flex-col gap-16 pb-20 sm:gap-20">
+          {sections.map((s, i) => (
+            <div
+              class:list={[
+                'reveal grid items-center gap-8 lg:grid-cols-2 lg:gap-16',
+                i % 2 === 1 && 'lg:[&>*:first-child]:order-2',
+              ]}
+            >
+              <div class="flex flex-col gap-3.5">
+                <span class="p-text font-mono text-sm">{String(i + 1).padStart(2, '0')}</span>
+                <h2 class="display text-ink text-[28px] leading-tight sm:text-[30px]">
+                  {s.heading}
+                </h2>
+                <div
+                  class="prose-site text-muted text-base leading-relaxed"
+                  set:html={markdown(s.body)}
+                />
               </div>
-            </section>
-          )
-        }
-
-        {
-          project.features.length > 0 && (
-            <section>
-              <h2 class="text-2xl font-semibold tracking-tight">Features</h2>
-              <ul class="mt-6 grid gap-4 sm:grid-cols-2">
-                {project.features.map((feature) => (
-                  <li class="rounded-[var(--radius-card)] border border-[var(--border-subtle)] p-4">
-                    <h3 class="font-medium">{feature.title}</h3>
-                    {feature.description && (
-                      <p class="mt-1.5 text-sm text-[var(--text-muted)]">{feature.description}</p>
-                    )}
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )
-        }
-
-        {
-          project.contexts.length > 0 && (
-            <section>
-              <h2 class="text-2xl font-semibold tracking-tight">Context</h2>
-              <div class="mt-6 space-y-6">
-                {project.contexts.map((context) => (
-                  <div>
-                    <h3 class="font-medium">{context.title}</h3>
-                    {context.description && (
-                      <p class="mt-1.5 leading-relaxed text-[var(--text-muted)]">
-                        {context.description}
-                      </p>
-                    )}
-                  </div>
-                ))}
-              </div>
-            </section>
-          )
-        }
-
-        {
-          project.screenshots.length > 0 && (
-            <section>
-              <h2 class="text-2xl font-semibold tracking-tight">Screenshots</h2>
-              <ul class="mt-6 grid gap-5 sm:grid-cols-2">
-                {project.screenshots.map((shot) => (
-                  <li>
-                    <figure>
-                      <div class="aspect-[16/10] overflow-hidden rounded-[var(--radius-card)] border border-[var(--border-subtle)]">
-                        <ProjectMedia
-                          image={shot.image}
-                          slug={project.slug}
-                          name={shot.title ?? project.name}
-                          sizes="(min-width: 640px) 50vw, 100vw"
-                        />
-                      </div>
-                      {shot.title && (
-                        <figcaption class="mt-2 text-sm text-[var(--text-muted)]">
-                          {shot.title}
-                        </figcaption>
-                      )}
-                    </figure>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )
-        }
-      </div>
-
-      <aside class="space-y-8 lg:sticky lg:top-24 lg:self-start">
-        {
-          facetSections.map((section) => (
-            <div>
-              <h2 class="text-xs font-semibold tracking-wide text-[var(--text-muted)] uppercase">
-                {section.label}
-              </h2>
-              <ul class="mt-3 flex flex-wrap gap-1.5">
-                {section.terms.map((term) => (
-                  <li>
-                    <a
-                      href={`/projects/${section.segment}/${term.slug}/`}
-                      class="inline-block rounded-md border border-[var(--border-subtle)] px-2 py-1 text-xs transition-colors hover:border-[var(--brand)] hover:text-[var(--brand)]"
-                    >
-                      {term.name}
-                    </a>
-                  </li>
-                ))}
-              </ul>
+              {s.imageUrl ? (
+                <img
+                  src={s.imageUrl}
+                  alt=""
+                  loading="lazy"
+                  class="border-line w-full rounded-2xl border"
+                />
+              ) : (
+                <ProjectCover project={project} size="section" class="aspect-[16/10] rounded-2xl" />
+              )}
             </div>
-          ))
-        }
-      </aside>
-    </div>
+          ))}
+        </section>
+      )
+    }
+
+    {
+      project.outcomes.length > 0 && (
+        <section class="container-page pb-20">
+          <dl
+            class="grid gap-8 rounded-3xl p-8 text-white sm:grid-cols-3 sm:p-10"
+            style="background:var(--p1)"
+          >
+            {project.outcomes.map((o) => (
+              <div class="flex flex-col-reverse gap-1.5">
+                <dt class="text-sm" style="color:color-mix(in oklab, var(--p2) 60%, white)">
+                  {o.label}
+                </dt>
+                <dd class="display text-[40px] leading-none sm:text-[44px]">{o.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )
+    }
+
+    {
+      project.screenshots.some((s) => s.imageUrl) && (
+        <section class="container-page grid gap-6 pb-20 sm:grid-cols-2">
+          {project.screenshots
+            .filter((s) => s.imageUrl)
+            .map((s) => (
+              <figure class="flex flex-col gap-2">
+                <img
+                  src={s.imageUrl!}
+                  alt={s.caption || `${project.name} screenshot`}
+                  loading="lazy"
+                  class="border-line w-full rounded-xl border"
+                />
+                {s.caption && <figcaption class="text-muted text-sm">{s.caption}</figcaption>}
+              </figure>
+            ))}
+        </section>
+      )
+    }
   </article>
+
+  {
+    next && (
+      <a
+        href={`/projects/${next.slug}/`}
+        class="group block text-white"
+        style={`background:linear-gradient(120deg, ${next.colorPrimary}, ${next.colorSecondary})`}
+      >
+        <div class="container-page flex items-center justify-between gap-6 py-12 sm:py-14">
+          <div class="flex flex-col gap-2">
+            <span class="font-mono text-xs tracking-[0.08em] text-white/80 uppercase">
+              Next case study
+            </span>
+            <span class="display text-3xl sm:text-[40px]">{next.name}</span>
+          </div>
+          <span
+            class="grid size-14 shrink-0 place-items-center rounded-full bg-white transition-transform group-hover:translate-x-1"
+            style={`color:${next.colorPrimary}`}
+          >
+            <Icon name="arrow-right" size={22} />
+          </span>
+        </div>
+      </a>
+    )
+  }
 </Base>

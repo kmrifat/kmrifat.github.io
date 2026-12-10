@@ -61,18 +61,15 @@ jobs:
         if: ${{ github.event_name != 'push' && inputs.sync != false }}
         run: npm run sync
         env:
-          API_BASE: ${{ vars.API_BASE || 'https://kmrifat.binarycastle.net/api' }}
-          # Without this the open-source sync is unauthenticated: 60 requests an
-          # hour shared across every job on the runner's IP, which rate-limits
-          # in practice. The default token is enough for public reads.
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # The GhuriJS backend (portfolio-api); its /api/site/ is everything the site shows.
+          PORTFOLIO_API: ${{ vars.PORTFOLIO_API || 'https://portfolio.binarycastle.net' }}
 
       - name: Commit refreshed snapshot
         if: ${{ steps.sync.outputs.sync_changed == 'true' }}
         run: |
           git config user.name  'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add src/data src/assets/remote
+          git add src/data
           git commit -m 'chore: sync content from API [skip-deploy]'
           # main may have moved while this run was queued.
           git pull --rebase --autostash origin ${{ github.ref_name }}
@@ -147,8 +144,8 @@ jobs:
 
           check "/"                 "K M Rifat"
           check "/projects/"        "data-project="
-          check "/about/"           "Journey"
-          check "/open-source/"     "github.com"
+          check "/projects/localrydes/" "Case study"
+          check "/about/"           "/#experience"
           check "/cv/"              "Experience"
           check "/sitemap-index.xml" "sitemap"
           check "/robots.txt"       "Sitemap:"

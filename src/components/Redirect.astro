@@ -1,0 +1,31 @@
+---
+/**
+ * A redirect stub for a URL that moved. GitHub Pages cannot send real 301s, so
+ * this is a meta-refresh page with a canonical to the new place; noindex, and
+ * left out of the sitemap.
+ */
+import { SITE } from '../lib/site';
+
+interface Props {
+  to: string;
+  title?: string;
+}
+const { to, title = 'Moved' } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content={`0; url=${to}`} />
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href={new URL(to, SITE.url).href} />
+    <title>{title}</title>
+    <script is:inline define:vars={{ to }}>
+      window.location.replace(to);
+    </script>
+  </head>
+  <body>
+    <p>This page has moved to <a href={to}>{to}</a>.</p>
+  </body>
+</html>
