@@ -1039,7 +1039,7 @@
       ],
       "colorPrimary": "#C8304A",
       "colorSecondary": "#FBE7EB",
-      "coverUrl": null,
+      "coverUrl": "https://portfolio.binarycastle.net/media/projects/covers/devvault-preview.png",
       "liveUrl": "https://devvault.binarycastle.net/",
       "repoUrl": "https://github.com/kmrifat/devvault",
       "outcomes": [
@@ -1064,21 +1064,21 @@
         {
           "id": 70,
           "heading": "Reads the files you already have",
-          "body": "Drop in an Apple auth key (.p8), a certificate (.p12, .cer, .pem), a provisioning profile, an Android keystore, a Firebase config, a Google service account, an OAuth client, an SSH key or a pasted API key. DevVault parses it and stores a **typed record**: the facts read from the file (key ID, team ID, bundle ID, fingerprints, the real expiry date) plus the original file, byte for byte.\n\nThe app only shows facts. Every value says whether it came from the file or from you; nothing is guessed. It reminds you before a certificate or profile expires, and you can search by fingerprint, key ID or bundle ID.",
-          "imageUrl": null,
+          "body": "Drop in an Apple auth key (.p8), a certificate (.p12, .cer, .pem), a provisioning profile, an Android keystore, a Firebase config, a Google service account, an OAuth client, an SSH key or a pasted API key. DevVault parses it and stores a **typed record**: the facts read from the file (key ID, team ID, bundle ID, fingerprints, the real expiry date) plus the original file, byte for byte.\r\n\r\nThe app only shows facts. Every value says whether it came from the file or from you; nothing is guessed. It reminds you before a certificate or profile expires, and you can search by fingerprint, key ID or bundle ID.",
+          "imageUrl": "https://portfolio.binarycastle.net/media/projects/sections/devvault.webp",
           "order": 0
         },
         {
           "id": 71,
           "heading": "AI agents ask first",
-          "body": "DevVault ships an MCP server (`devvault-mcp`) so Claude Code, Cursor and other MCP clients can use credentials without ever seeing them unless you say so:\n\n- `list_items` and `get_item` return metadata only, never secret values\n- `run_with_secrets` runs a command (say, signing an Android release) with the secrets passed as environment variables; the agent gets the exit code and output with values redacted\n- `write_secret_file` and `write_env_file` write 0600 files the agent can use\n- Every secret request shows an approval card in the app with the agent's stated reason: **Deny**, **Allow once** or **Allow for 15 minutes**\n\nThe MCP server never reads the vault itself; it asks the running app over a local socket.",
+          "body": "DevVault ships an MCP server (`devvault-mcp`) so Claude Code, Cursor and other MCP clients can use credentials without ever seeing them unless you say so:\r\n\r\n- `list_items` and `get_item` return metadata only, never secret values\r\n- `run_with_secrets` runs a command (say, signing an Android release) with the secrets passed as environment variables; the agent gets the exit code and output with values redacted\r\n- `write_secret_file` and `write_env_file` write 0600 files the agent can use\r\n- Every secret request shows an approval card in the app with the agent's stated reason: **Deny**, **Allow once** or **Allow for 15 minutes**\r\n\r\nThe MCP server never reads the vault itself; it asks the running app over a local socket.",
           "imageUrl": null,
           "order": 1
         },
         {
           "id": 72,
           "heading": "No server to trust",
-          "body": "- **End-to-end encrypted** with XChaCha20-Poly1305 and Argon2id; only you hold the key\n- **Sync through your own bucket**: Cloudflare R2, AWS S3, Backblaze B2 or MinIO. The bucket only ever holds encrypted objects with random names, and there is no DevVault server\n- **Locks itself** after 5 minutes without use; copied secrets clear from the clipboard after 30 seconds\n- **Open source** (Apache 2.0) with a published vault format, so every claim can be checked\n- Built with Flutter and the bc_ui design system, split into packages for the vault core, credential parsers, S3 sync, the agent bridge and the MCP server",
+          "body": "- **End-to-end encrypted** with XChaCha20-Poly1305 and Argon2id; only you hold the key\r\n- **Sync through your own bucket**: Cloudflare R2, AWS S3, Backblaze B2 or MinIO. The bucket only ever holds encrypted objects with random names, and there is no DevVault server\r\n- **Locks itself** after 5 minutes without use; copied secrets clear from the clipboard after 30 seconds\r\n- **Open source** (Apache 2.0) with a published vault format, so every claim can be checked\r\n- Built with Flutter and the bc_ui design system, split into packages for the vault core, credential parsers, S3 sync, the agent bridge and the MCP server",
           "imageUrl": null,
           "order": 2
         }
