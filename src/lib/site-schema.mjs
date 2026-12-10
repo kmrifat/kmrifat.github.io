@@ -96,7 +96,13 @@ export const projectSchema = z.object({
   screenshots: z.array(screenshotSchema).default([]),
 });
 
+/** What the backend switches on for the site. `chat` is null until Ghuri AI is configured there. */
+export const featuresSchema = z
+  .object({ chat: z.object({ ghuriAiUrl: z.string().url() }).nullable().default(null) })
+  .default({ chat: null });
+
 export const siteSchema = z.object({
+  features: featuresSchema,
   profile: profileSchema,
   experiences: z.array(experienceSchema),
   stack: z.array(technologySchema),

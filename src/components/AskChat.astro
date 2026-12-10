@@ -1,0 +1,149 @@
+---
+/**
+ * "Ask about my work": Ghuri AI answers visitors from the portfolio, through
+ * the backend's public, read-only MCP tools (portfolio-api, src/chat/).
+ *
+ * Shown only when the backend reports the chat as configured (features.chat
+ * in /api/site/). The widget (Lit, ~100 KB) loads on the first click, not
+ * with the page. The backend starts each session; this page only ever holds
+ * Ghuri AI's session token.
+ */
+import { chat } from '../lib/site-data';
+import Icon from './Icon.astro';
+
+// The backend's origin (PUBLIC_PORTFOLIO_API overrides it for local development).
+const api = (import.meta.env.PUBLIC_PORTFOLIO_API || 'https://portfolio.binarycastle.net').replace(
+  /\/+$/,
+  '',
+);
+const config = chat ? { api, ghuriAiUrl: chat.ghuriAiUrl } : null;
+---
+
+{
+  config && (
+    <div class="ask-chat" data-ask-chat data-config={JSON.stringify(config)}>
+      <button
+        type="button"
+        data-ask-open
+        class="bg-ink text-page fixed right-5 bottom-5 z-50 flex items-center gap-2.5 rounded-full py-2 pr-4 pl-2 text-sm font-semibold shadow-[0_12px_32px_rgba(0,0,0,0.25)] transition-transform hover:-translate-y-0.5 sm:right-6 sm:bottom-6"
+        aria-haspopup="dialog"
+      >
+        <span class="bg-accent text-accent-ink grid size-9 place-items-center rounded-full">
+          <Icon name="sparkles" size={17} />
+        </span>
+        Ask about my work
+      </button>
+    </div>
+  )
+}
+
+<style>
+  /* The widget's look, from the site's own tokens (light and dark follow them). */
+  .ask-chat :global(ghuri-chat) {
+    --ghuri-accent: var(--accent);
+    --ghuri-accent-text: var(--accent-ink);
+    --ghuri-accent-soft: var(--accent-soft);
+    --ghuri-accent-soft-text: var(--accent);
+    --ghuri-surface: var(--surface);
+    --ghuri-background: var(--page);
+    --ghuri-muted-surface: var(--page);
+    --ghuri-text: var(--ink);
+    --ghuri-muted: var(--muted);
+    --ghuri-border: var(--line);
+    --ghuri-font: var(--font-sans);
+    --ghuri-radius: 20px;
+    --ghuri-bubble-radius: 14px;
+    /* Status colours mixed into the surface, so their cards stay readable in light and dark. */
+    --ghuri-success: var(--good);
+    --ghuri-warning: #b7791f;
+    --ghuri-warning-soft: color-mix(in oklab, #d69e2e 16%, var(--surface));
+    --ghuri-danger: #d64545;
+    --ghuri-danger-soft: color-mix(in oklab, #e5484d 16%, var(--surface));
+
+    /* The panel layout leaves placement to the page: a floating card bottom right, full screen on phones. */
+    position: fixed;
+    z-index: 60;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    width: min(400px, calc(100vw - 2rem));
+    height: min(640px, calc(100dvh - 3rem));
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+  }
+  .ask-chat :global(ghuri-chat:not([open])) {
+    display: none;
+  }
+  @media (max-width: 640px) {
+    .ask-chat :global(ghuri-chat) {
+      inset: 0;
+      width: 100%;
+      height: 100dvh;
+      border-radius: 0;
+    }
+  }
+</style>
+
+<script>
+  type Config = { api: string; ghuriAiUrl: string };
+
+  const root = document.querySelector<HTMLElement>('[data-ask-chat]');
+  const button = root?.querySelector<HTMLButtonElement>('[data-ask-open]');
+
+  if (root && button) {
+    const config = JSON.parse(root.dataset.config ?? '{}') as Config;
+    let chat: any = null;
+
+    async function call(path: string, method = 'POST') {
+      const res = await fetch(`${config.api}/api/chat/sessions/${path}`, {
+        method,
+        headers: { 'content-type': 'application/json' },
+        body: method === 'POST' ? '{}' : undefined,
+      });
+      // A refused refresh makes the widget start a new session, which is what an ended chat needs.
+      if (!res.ok) throw Object.assign(new Error(`chat ${res.status}`), { status: res.status });
+      return res.status === 204 ? null : res.json();
+    }
+
+    async function open() {
+      if (!chat) {
+        button!.setAttribute('aria-busy', 'true');
+        await import('@ghuri/ai-widget');
+        chat = document.createElement('ghuri-chat');
+        chat.setAttribute('layout', 'panel');
+        root!.append(chat);
+        chat.configure({
+          apiUrl: config.ghuriAiUrl,
+          startSession: () => call(''),
+          refreshUserToken: (id: string) =>
+            call(`${encodeURIComponent(id)}/refresh/`).then(() => undefined),
+          endSession: (id: string) =>
+            call(`${encodeURIComponent(id)}/`, 'DELETE').then(() => undefined),
+          layout: 'panel',
+          title: 'Ask about my work',
+          subtitle: 'Answers from this portfolio',
+          locale: 'en',
+          place: { en: 'portfolio', bn: 'পোর্টফোলিও' },
+          screen: { en: 'site', bn: 'সাইট' },
+          starters: [
+            'Has he built SaaS products with payments?',
+            "What's his experience with Django?",
+            'Is he available for work?',
+          ],
+          toolSteps: 'hide',
+        });
+        chat.addEventListener('ghuri:close', () => (button!.hidden = false));
+        button!.removeAttribute('aria-busy');
+      }
+      chat.show();
+      button!.hidden = true;
+    }
+
+    button.addEventListener('click', () => {
+      open().catch((err) => {
+        button.removeAttribute('aria-busy');
+        console.warn('Ask about my work could not open', err);
+      });
+    });
+  }
+</script>

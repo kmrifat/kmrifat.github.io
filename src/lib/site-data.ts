@@ -17,6 +17,8 @@ export type Project = Site['projects'][number];
 export type Technology = Site['stack'][number];
 
 export const profile = site.profile;
+/** "Ask about my work": Ghuri AI's URL when the backend has the chat on, else null. */
+export const chat = site.features.chat;
 export const lastSyncedAt = (meta as { syncedAt: string }).syncedAt;
 
 /** Current roles first, then the most recent. */
