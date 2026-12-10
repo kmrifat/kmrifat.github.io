@@ -651,8 +651,8 @@
       "id": 23,
       "name": "Ghuri AI",
       "slug": "ghuri-ai",
-      "tagline": "One AI assistant service, embedded in every Ghuri product — Claude agents that act through each product's MCP tools",
-      "summary": "Every product we build needs an AI assistant that can actually *do the work*, not just answer questions. Ghuri AI is one shared service: a product embeds a chat (web widget or mobile library), and the assistant works inside that product by calling the product's own MCP tools as the signed-in user.",
+      "tagline": "One AI assistant for every Ghuri product: a drop-in web and mobile widget with RAG and tools that runs the merchant's work, from building the store to running it",
+      "summary": "Every product we build needs an AI assistant that can actually *do the work*, not just answer questions. Ghuri AI is one shared service: a product drops in the chat widget (a web component on the web, a Kotlin Multiplatform library on mobile), and the assistant works inside that product, using RAG and the product's own MCP tools as the signed-in user. In Ghuri Commerce it runs the whole merchant experience, from building the store's website to stock, offers and orders, on the web dashboard and in the mobile app.",
       "kind": "product",
       "category": "saas",
       "role": "Architect & lead engineer",
@@ -696,18 +696,25 @@
       "order": 0,
       "sections": [
         {
+          "id": 64,
+          "heading": "What it does",
+          "body": "- **One widget, web and mobile** — products add Ghuri AI as a web component on the web and a Kotlin Multiplatform library on mobile, so adding an assistant to a new product is a small job.\n- **RAG and tools** — answers come from the product's own data, and actions go through the product's MCP tools as the signed-in user.\n- **Built to extend** — developers can build their own tools on top, and the assistant picks them up.\n- **Runs the merchant's work** — in Ghuri Commerce, merchants build and edit their store's website, check stock, create offers and manage orders by chatting in Bangla, Banglish or English, on the web dashboard and in the mobile app.\n- **Asks before it changes anything** — reads run straight away; writes such as creating a sale wait for the merchant's approval.",
+          "imageUrl": null,
+          "order": 0
+        },
+        {
           "id": 57,
           "heading": "How a chat turn works",
           "body": "1. **Session** — the product's server opens a session for the user with its app key and passes the user's product token, stored sealed.\r\n2. **Agent** — Ghuri AI lists the product's MCP tools and builds the agent from the app's profile: instructions, MCP URL, read and write tools, model.\r\n3. **Stream** — the answer streams back to the web widget or mobile app (SSE).\r\n4. **Approve** — read tools run directly; write tools pause for the user's approve / deny card before anything changes.\r\n5. **Meter** — every turn records tokens and cost per organization; long chats hand over to a new conversation.",
           "imageUrl": null,
-          "order": 0
+          "order": 1
         },
         {
           "id": 58,
           "heading": "Built so an agent can be trusted with real actions",
           "body": "- **Confirmed writes** — changes need the user's approval by default.\r\n- **Secrets stay secret** — the user's product token is never logged or returned to the client.\r\n- **SSRF protection** — MCP and webhook URLs are treated as untrusted, with a URL guard and capped responses.\r\n- **Prompt-injection order** — platform rules always come before partner-supplied instructions.\r\n- **Tenant isolation** — every query is scoped to the caller's app, tenant and user.\r\n- **Bounded conversations** — a token window with handover keeps cost and context predictable.",
           "imageUrl": null,
-          "order": 1
+          "order": 2
         }
       ],
       "screenshots": []
