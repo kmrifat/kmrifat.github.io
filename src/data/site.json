@@ -673,7 +673,7 @@
       ],
       "colorPrimary": "#BB5A2B",
       "colorSecondary": "#FBEFE8",
-      "coverUrl": null,
+      "coverUrl": "https://portfolio.binarycastle.net/media/projects/covers/ghuri-ai.webp",
       "liveUrl": "https://ai.ghuri.org",
       "repoUrl": "",
       "outcomes": [
@@ -698,14 +698,14 @@
         {
           "id": 57,
           "heading": "How a chat turn works",
-          "body": "1. **Session** — the product's server opens a session for the user with its app key and passes the user's product token, stored sealed.\n2. **Agent** — Ghuri AI lists the product's MCP tools and builds the agent from the app's profile: instructions, MCP URL, read and write tools, model.\n3. **Stream** — the answer streams back to the web widget or mobile app (SSE).\n4. **Approve** — read tools run directly; write tools pause for the user's approve / deny card before anything changes.\n5. **Meter** — every turn records tokens and cost per organization; long chats hand over to a new conversation.",
+          "body": "1. **Session** — the product's server opens a session for the user with its app key and passes the user's product token, stored sealed.\r\n2. **Agent** — Ghuri AI lists the product's MCP tools and builds the agent from the app's profile: instructions, MCP URL, read and write tools, model.\r\n3. **Stream** — the answer streams back to the web widget or mobile app (SSE).\r\n4. **Approve** — read tools run directly; write tools pause for the user's approve / deny card before anything changes.\r\n5. **Meter** — every turn records tokens and cost per organization; long chats hand over to a new conversation.",
           "imageUrl": null,
           "order": 0
         },
         {
           "id": 58,
           "heading": "Built so an agent can be trusted with real actions",
-          "body": "- **Confirmed writes** — changes need the user's approval by default.\n- **Secrets stay secret** — the user's product token is never logged or returned to the client.\n- **SSRF protection** — MCP and webhook URLs are treated as untrusted, with a URL guard and capped responses.\n- **Prompt-injection order** — platform rules always come before partner-supplied instructions.\n- **Tenant isolation** — every query is scoped to the caller's app, tenant and user.\n- **Bounded conversations** — a token window with handover keeps cost and context predictable.",
+          "body": "- **Confirmed writes** — changes need the user's approval by default.\r\n- **Secrets stay secret** — the user's product token is never logged or returned to the client.\r\n- **SSRF protection** — MCP and webhook URLs are treated as untrusted, with a URL guard and capped responses.\r\n- **Prompt-injection order** — platform rules always come before partner-supplied instructions.\r\n- **Tenant isolation** — every query is scoped to the caller's app, tenant and user.\r\n- **Bounded conversations** — a token window with handover keeps cost and context predictable.",
           "imageUrl": null,
           "order": 1
         }
@@ -738,7 +738,7 @@
       ],
       "colorPrimary": "#2F5597",
       "colorSecondary": "#DCE6F5",
-      "coverUrl": null,
+      "coverUrl": "https://portfolio.binarycastle.net/media/projects/covers/pdfsifter.webp",
       "liveUrl": "https://pdfsifter.com",
       "repoUrl": "",
       "outcomes": [
@@ -763,14 +763,14 @@
         {
           "id": 59,
           "heading": "From prompts to examples",
-          "body": "PDFSifter was my first LLM product. Version 1 relied on prompts alone, and results depended on how each user worded the request.\n\nI rebuilt it so users **teach** the extractor: upload 3 input files with the expected output, see the accuracy, then add up to 10 pairs to improve it. The system writes its own extraction instructions from those examples.\n\nIn real use, values below a confidence threshold go to a reviewer. Their corrections are stored as vectors (pgvector) and retrieved on later extractions, so accuracy keeps improving with use instead of depending on prompt wording.",
+          "body": "PDFSifter was my first LLM product. Version 1 relied on prompts alone, and results depended on how each user worded the request.\r\n\r\nI rebuilt it so users **teach** the extractor: upload 3 input files with the expected output, see the accuracy, then add up to 10 pairs to improve it. The system writes its own extraction instructions from those examples.\r\n\r\nIn real use, values below a confidence threshold go to a reviewer. Their corrections are stored as vectors (pgvector) and retrieved on later extractions, so accuracy keeps improving with use instead of depending on prompt wording.",
           "imageUrl": null,
           "order": 0
         },
         {
           "id": 63,
           "heading": "Highlights",
-          "body": "- Every value gets a 0–100 confidence score with its source page and quote\n- Low-confidence values go to human review; corrections improve later extractions\n- OCR for scans, REST API, signed webhooks, CSV/Excel/JSON export\n- Stack: Python, Django REST Framework, Claude, Gemini via OpenRouter, Microsoft MarkItDown, pgvector",
+          "body": "- Every value gets a 0–100 confidence score with its source page and quote\r\n- Low-confidence values go to human review; corrections improve later extractions\r\n- OCR for scans, REST API, signed webhooks, CSV/Excel/JSON export\r\n- Stack: Python, Django REST Framework, Claude, Gemini via OpenRouter, Microsoft MarkItDown, pgvector",
           "imageUrl": null,
           "order": 1
         }
@@ -801,7 +801,7 @@
       ],
       "colorPrimary": "#E8891B",
       "colorSecondary": "#FFF1DE",
-      "coverUrl": null,
+      "coverUrl": "https://portfolio.binarycastle.net/media/projects/covers/ghuri-commerce.webp",
       "liveUrl": "https://ghuricommerce.com",
       "repoUrl": "",
       "outcomes": [
@@ -822,7 +822,7 @@
         {
           "id": 60,
           "heading": "Highlights",
-          "body": "- Merchants build and edit their storefront by chatting with an AI agent in Bangla, Banglish or English\n- Vision AI turns a product photo into a listing; AI handles SEO and AEO\n- MCP server so stores can be run from Claude, ChatGPT, Claude Code or Codex\n- Native apps with Kotlin Multiplatform; backend on GhuriJS",
+          "body": "- Merchants build and edit their storefront by chatting with an AI agent in Bangla, Banglish or English\r\n- Vision AI turns a product photo into a listing; AI handles SEO and AEO\r\n- MCP server so stores can be run from Claude, ChatGPT, Claude Code or Codex\r\n- Native apps with Kotlin Multiplatform; backend on GhuriJS",
           "imageUrl": null,
           "order": 0
         }
@@ -856,7 +856,7 @@
       ],
       "colorPrimary": "#5F6650",
       "colorSecondary": "#EEF0E8",
-      "coverUrl": null,
+      "coverUrl": "https://portfolio.binarycastle.net/media/projects/covers/gogarage.webp",
       "liveUrl": "https://gogarage.app",
       "repoUrl": "",
       "outcomes": [
@@ -877,7 +877,7 @@
         {
           "id": 61,
           "heading": "Highlights",
-          "body": "- AI chat that creates work orders, handles payments and pulls reports, powered by Ghuri AI\n- MCP server for the product's tools\n- Async LLM pipeline on a separate Celery queue with per-tenant rate limiting\n- Multi-tenant Django backend, Nuxt web app, Flutter mobile app, bKash subscription billing",
+          "body": "- AI chat that creates work orders, handles payments and pulls reports, powered by Ghuri AI\r\n- MCP server for the product's tools\r\n- Async LLM pipeline on a separate Celery queue with per-tenant rate limiting\r\n- Multi-tenant Django backend, Nuxt web app, Flutter mobile app, bKash subscription billing",
           "imageUrl": null,
           "order": 0
         }
@@ -907,7 +907,7 @@
       ],
       "colorPrimary": "#262626",
       "colorSecondary": "#E8891B",
-      "coverUrl": null,
+      "coverUrl": "https://portfolio.binarycastle.net/media/projects/covers/ghurijs.webp",
       "liveUrl": "",
       "repoUrl": "https://github.com/ghurijs",
       "outcomes": [
@@ -928,7 +928,7 @@
         {
           "id": 62,
           "heading": "Highlights",
-          "body": "- Models, QuerySets, migrations, admin, REST and GraphQL in TypeScript\n- Runs on Cloudflare Workers (D1, R2, KV) and moves to Postgres/Node without a rewrite\n- `@ghuri/agents` turns models and viewsets into agent tools; `@ghuri/mcp` exposes them as an MCP server\n- Powers Ghuri Commerce and Ghuri AI",
+          "body": "- Models, QuerySets, migrations, admin, REST and GraphQL in TypeScript\r\n- Runs on Cloudflare Workers (D1, R2, KV) and moves to Postgres/Node without a rewrite\r\n- `@ghuri/agents` turns models and viewsets into agent tools; `@ghuri/mcp` exposes them as an MCP server\r\n- Powers Ghuri Commerce and Ghuri AI",
           "imageUrl": null,
           "order": 0
         }
