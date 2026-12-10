@@ -39,9 +39,11 @@ const repos = openSource.slice(0, 4);
   <head>
     <BaseHead title="Résumé" description={`Résumé of ${profile.name}, ${profile.role}.`} noindex />
     <style is:global>
+      /* Margins live on .cv, not @page: headless Chrome's print-to-pdf does not
+         apply @page margins, so the text ran to the paper's edge. */
       @page {
         size: A4;
-        margin: 14mm 15mm;
+        margin: 0;
       }
       @media print {
         html,
@@ -55,8 +57,13 @@ const repos = openSource.slice(0, 4);
         .cv {
           box-shadow: none !important;
           margin: 0 !important;
-          padding: 0 !important;
+          padding: 13mm 15mm !important;
           max-width: none !important;
+          width: 210mm !important;
+          box-sizing: border-box;
+          /* Every page gets the top and bottom margin, not only the first and last. */
+          box-decoration-break: clone;
+          -webkit-box-decoration-break: clone;
         }
       }
     </style>
