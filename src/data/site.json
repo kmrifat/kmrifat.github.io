@@ -651,8 +651,8 @@
       "id": 23,
       "name": "Ghuri AI",
       "slug": "ghuri-ai",
-      "tagline": "One AI assistant for every Ghuri product: a drop-in web and mobile widget with RAG and tools that runs the merchant's work, from building the store to running it",
-      "summary": "Every product we build needs an AI assistant that can actually *do the work*, not just answer questions. Ghuri AI is one shared service: a product drops in the chat widget (a web component on the web, a Kotlin Multiplatform library on mobile), and the assistant works inside that product, using RAG and the product's own MCP tools as the signed-in user. In Ghuri Commerce it runs the whole merchant experience, from building the store's website to stock, offers and orders, on the web dashboard and in the mobile app.",
+      "tagline": "The AI assistant that works inside your product: connect your MCP server, describe the product, drop in the chat widget for web, Android or iOS",
+      "summary": "Every product we build needs an AI assistant that can actually *do the work*, not just answer questions. Ghuri AI is one shared, multi-tenant service: a product connects its MCP server, describes itself in a profile (words, rules, examples), and drops in the chat widget (`@ghuri/ai-widget` on the web, Compose and a Kotlin Multiplatform core on mobile). The assistant then works inside that product as the signed-in user, in Bangla, Banglish or English, and asks before it changes anything. It powers Ghuri Commerce, GoGarageBD and VatMainder.",
       "kind": "product",
       "category": "saas",
       "role": "Architect & lead engineer",
@@ -678,7 +678,7 @@
       "repoUrl": "",
       "outcomes": [
         {
-          "value": "2",
+          "value": "3",
           "label": "products running on it"
         },
         {
@@ -687,7 +687,7 @@
         },
         {
           "value": "Web + mobile",
-          "label": "widget and KMP library"
+          "label": "web widget + KMP library"
         }
       ],
       "stars": 0,
@@ -703,18 +703,32 @@
           "order": 0
         },
         {
+          "id": 81,
+          "heading": "What it can do",
+          "body": "- **Answer from real data** — \"Which products are running low?\" calls the product's own read tools and answers with a table from live data.\n- **Do the daily work** — products, stock, orders and sales, always with a confirm card that shows exactly what will be sent.\n- **Beautify product photos** — a quick phone photo becomes a clean studio shot (28 backgrounds), and it can write a title and description from one photo.\n- **Build a whole website** — a full shop design from one short message.\n- **Make pictures and PDFs** — sale banners, invoices, reports and price lists.\n- **Look things up** — search the web or open a page the user sends.\n- **Presentations** — coming soon.",
+          "imageUrl": null,
+          "order": 1
+        },
+        {
+          "id": 82,
+          "heading": "Partner dashboard and developer experience",
+          "body": "- **Profiles per product, versioned** — each app gets a profile of words, rules and examples plus its MCP tools; profile versions can be tested and rolled forward (Ghuri Commerce runs on version 20, with 45 write tools).\n- **Read vs write tools** — the dashboard splits the product's MCP tools into read tools (run straight away) and write tools (always confirmed).\n- **Backend-started sessions** — the product's backend mints a short-lived MCP user token and starts a session; the widget chats only from allowed sites, so the browser never sees the app key.\n- **Built-in tools** — edit a picture, make a picture, look at a web page, search the web — available to every app next to its own MCP tools.\n- **Your own AI writes the profile** — partners connect Claude Code, Claude, ChatGPT or Cursor to the partner MCP server (`claude mcp add --transport http ghuri-ai https://partner.ghuri.org/mcp`) to write, test and save profiles.\n- **Packages** — `@ghuri/ai-widget` (web + React), `org.ghuri:ai-chat-compose` (Android) and `org.ghuri:ai-chat` (KMP core) on Maven Central.",
+          "imageUrl": null,
+          "order": 2
+        },
+        {
           "id": 57,
           "heading": "How a chat turn works",
           "body": "1. **Session** — the product's server opens a session for the user with its app key and passes the user's product token, stored sealed.\r\n2. **Agent** — Ghuri AI lists the product's MCP tools and builds the agent from the app's profile: instructions, MCP URL, read and write tools, model.\r\n3. **Stream** — the answer streams back to the web widget or mobile app (SSE).\r\n4. **Approve** — read tools run directly; write tools pause for the user's approve / deny card before anything changes.\r\n5. **Meter** — every turn records tokens and cost per organization; long chats hand over to a new conversation.",
           "imageUrl": null,
-          "order": 1
+          "order": 3
         },
         {
           "id": 58,
           "heading": "Built so an agent can be trusted with real actions",
           "body": "- **Confirmed writes** — changes need the user's approval by default.\r\n- **Secrets stay secret** — the user's product token is never logged or returned to the client.\r\n- **SSRF protection** — MCP and webhook URLs are treated as untrusted, with a URL guard and capped responses.\r\n- **Prompt-injection order** — platform rules always come before partner-supplied instructions.\r\n- **Tenant isolation** — every query is scoped to the caller's app, tenant and user.\r\n- **Bounded conversations** — a token window with handover keeps cost and context predictable.",
           "imageUrl": null,
-          "order": 2
+          "order": 4
         }
       ],
       "screenshots": []
