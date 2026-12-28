@@ -211,9 +211,9 @@
       "organization": "Mediusware Ltd",
       "organizationUrl": "",
       "location": "Dhaka, Bangladesh",
-      "startDate": "2020-10-01",
-      "endDate": "2022-09-01",
-      "summary": "Promoted to CTO after four months. Owned technical direction across the agency's client portfolio and built its internal ERP from scratch.",
+      "startDate": "2020-06-01",
+      "endDate": "2022-12-01",
+      "summary": "Owned technical direction across the agency's client portfolio and built its internal ERP from scratch.",
       "highlights": [
         "Built the Mediusware ERP from scratch in Django — accounts, compliance, payroll, leave, loans, invoicing, assets, profit/loss and project management",
         "Built Django Job Board, an automated recruiting system, and released it as an installable pip package",
@@ -233,37 +233,12 @@
       "order": 3
     },
     {
-      "id": 4,
-      "title": "Senior Software Engineer",
-      "organization": "Mediusware Ltd",
-      "organizationUrl": "",
-      "location": "Dhaka, Bangladesh",
-      "startDate": "2020-05-01",
-      "endDate": "2020-09-01",
-      "summary": "Joined a Dhaka agency working mainly with US clients, across Django, Laravel, Vue, React and Angular.",
-      "highlights": [
-        "Took requirements directly from clients and turned them into tasks for the team",
-        "Maintained CI/CD with GitHub Actions, plus server setup and maintenance",
-        "Wrote both technical and user-facing project documentation"
-      ],
-      "technologies": [
-        "laravel",
-        "django",
-        "python",
-        "vue-js",
-        "react",
-        "angular"
-      ],
-      "isPublished": true,
-      "order": 4
-    },
-    {
       "id": 5,
-      "title": "Technical Lead",
+      "title": "IT Project Manager / Team Lead",
       "organization": "Localrydes GmbH",
       "organizationUrl": "",
       "location": "Vienna, Austria (remote)",
-      "startDate": "2018-09-01",
+      "startDate": "2018-03-01",
       "endDate": "2020-04-01",
       "summary": "Led engineering on a Vienna-based car reservation SaaS where providers set their own transfer, daily and hourly pricing.",
       "highlights": [
